@@ -49,7 +49,7 @@ const FIT = [
 
 const FAQS: [string, string][] = [
   ["Do I have to join anything to come to the brunch?", "Not at all, babe. Anyone can grab a $49 ticket for the Baddie Brunch, no membership and nothing to cancel."],
-  ["When is the first Baddie Brunch?", "Saturday 5th of December, 11:30am to 1:30pm, hosted by Sublime Luv, our LA Head Baddie. Tickets are $49 and booking closes Sunday 29th of November."],
+  ["When is the first Baddie Brunch?", "Saturday 5th of December, 11:30am to 1:30pm, hosted by Sublime Luv, our LA Head Baddie. Tickets are $49 and booking stays open until all 9 seats are taken."],
   ["Where in LA is it?", "The first Baddie Brunch is at Bacari Silver Lake, 3626 Sunset Blvd, on their gorgeous tree-shaded patio."],
   ["Will there be more?", "YESSS. This is the first LA Baddie Brunch, and there'll be one every season, plus dinners, workshops and magical gatherings. Join the LA list at the bottom of this page to hear first."],
   ...BRUNCH_FAQS,

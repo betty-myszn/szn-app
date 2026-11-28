@@ -106,7 +106,7 @@ export default function BaddieBrunch({ hero = false, afterHero, middle }: { hero
               Two hours of astrology, manifestation, journaling, delicious food and meeting your new baddie besties at Bacari Silver Lake, 11:30am to 1:30pm, with a printed astrology guide written from YOUR birth chart.
             </p>
             {/* Ticket only (Betty, 25 Nov 2026): one price, one button, and the real deadline + seat cap
-                from the posts (the Payment Link closes itself at 12 sales). */}
+                from the posts (the Payment Link closes itself at 9 sales, cut from 12 by Betty on 28 Nov). */}
             <div className="flex flex-wrap items-stretch gap-3" style={{ marginTop: 24, maxWidth: 560 }}>
               <div style={{ ...frame, padding: "14px 18px" }}>
                 <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>your seat</div>
@@ -114,9 +114,9 @@ export default function BaddieBrunch({ hero = false, afterHero, middle }: { hero
                 <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>no membership needed</div>
               </div>
               <div style={{ ...frame, padding: "14px 18px", background: "var(--dark)", color: "#fff", flex: "1 1 220px" }}>
-                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)" }}>⏳ booking closes</div>
-                <div className="display" style={{ fontSize: 26, lineHeight: 1.1, marginTop: 8 }}>Sunday 29th of November</div>
-                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>only 12 seats at the table 🪩</div>
+                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)" }}>⏳ booking open</div>
+                <div className="display" style={{ fontSize: 26, lineHeight: 1.1, marginTop: 8 }}>until the table&apos;s full</div>
+                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>only 9 seats at the table 🪩</div>
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-3" style={{ marginTop: 22 }}>
@@ -205,7 +205,7 @@ export default function BaddieBrunch({ hero = false, afterHero, middle }: { hero
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
               <p style={{ margin: "0 0 14px", fontWeight: 800 }}>Hosted brunch + your personalised printed astrology guide + journaling + new baddie besties.</p>
               <p style={{ margin: "0 0 14px" }}>Pop your details in, pay securely with Stripe and Betty starts writing your guide from your chart. 💜</p>
-              <p style={{ margin: 0, fontWeight: 800 }}>⏳ Booking closes Sunday 29th of November, and there are only 12 seats at the table.</p>
+              <p style={{ margin: 0, fontWeight: 800 }}>⏳ Booking stays open right up until the brunch, but there are only 9 seats at the table, so grab yours before they&apos;re gone.</p>
               <p id="member" style={{ margin: "14px 0 0", fontSize: 15 }}>Already in the LA coven? Your seat is free, so{" "}
                 <a href={UPGRADE_MAIL.replace("Upgrade%20me%20to%20the%20LA%20coven", "Save%20my%20brunch%20seat")} style={{ color: "#fff", fontWeight: 800, textDecoration: "underline" }}>email us</a> and we&apos;ll save it for you. 🌴</p>
             </div>

@@ -70,7 +70,7 @@ export const EVENTS: CosmicEvent[] = [
   // The first LA Baddie Brunch (set by Betty 17 Nov 2026), hosted by Sublime Luv, LA Head Baddie. Lives on
   // the LA coven page (#brunch). Free for in-person coven members ($88/month, one brunch a month);
   // everyone else, $44 online members included, pays $49.
-  // The $49 Payment Link closes itself after 12 sales. Food and drinks are paid at the restaurant.
+  // The $49 Payment Link closes itself after 9 sales (was 12, Betty 28 Nov). Food and drinks are paid at the restaurant.
   {
     slug: "baddie-brunch",
     href: "/baddie-coven/la#brunch",
