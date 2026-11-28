@@ -7,6 +7,7 @@ import CovenCountdown from "@/components/CovenCountdown";
 import CovenJoinCta from "@/components/CovenJoinCta";
 import CovenOpenSwitch from "@/components/CovenOpenSwitch";
 import CovenStickyBar from "@/components/CovenStickyBar";
+import CovenNextClassBanner from "@/components/CovenNextClassBanner";
 import { MEMBER_QUOTES } from "@/lib/member-quotes";
 import { OFFERS, PODCAST, type OfferSlug } from "@/lib/offers";
 
@@ -340,6 +341,8 @@ function MoreMySzn() {
 export default function BaddieCovenPage() {
   return (
     <>
+      <CovenNextClassBanner />
+
       {/* 01 · The hero */}
       <OfferHero
         offer="baddie-coven"
