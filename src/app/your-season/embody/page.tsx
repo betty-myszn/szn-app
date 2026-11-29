@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useMember } from "@/lib/use-member";
 import { useChart } from "@/lib/use-chart";
 import { useSeason } from "@/lib/use-season";
-import { HOUSE_MEANINGS, ordinalHouse, houseForSign } from "@/lib/interpretations";
+import { HOUSE_MEANINGS, ordinalHouse, houseForSign, houseForLongitude } from "@/lib/interpretations";
 import { addJournalEntry } from "@/lib/journal-store";
 import {
   getSeasonEmbodiment,
@@ -23,6 +23,8 @@ import {
   type ReceivingExercise,
   type RetireExercise,
   type TappingExercise,
+  type PromptsExercise,
+  type BlueprintExercise,
 } from "@/lib/season-embodiment";
 import type { ChartData } from "@/types/chart";
 
@@ -289,6 +291,12 @@ function Hero({ set, houseLine }: { set: SeasonEmbodiment; houseLine: string }) 
                   <span style={{ ...eyebrow, fontSize: 9, color: "rgba(255,255,255,0.55)" }}>{ex.minutes} min</span>
                 </a>
               ))}
+              {set.masterclass && (
+                <a href="#masterclass" className="no-underline flex items-center gap-4" style={{ padding: "13px 22px", borderTop: DARK_RULE, background: "var(--pink)", color: "var(--dark)" }}>
+                  <span style={{ fontSize: 18 }}>🏹</span>
+                  <span style={{ ...smallCaps, flex: 1, color: "var(--dark)" }}>+ {set.masterclass.exercises.length} exercises from the masterclass ↓</span>
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -937,7 +945,7 @@ function Tapping({ ex, index, sign }: { ex: TappingExercise; index: number; sign
       : after < before
         ? `${before - after} ${before - after === 1 ? "point" : "points"} lighter. Your nervous system just made room for more.`
         : after === before
-          ? "No shift yet, so run the three rounds once more, slower, and rate it again."
+          ? "No shift yet, so run the rounds once more, slower, and rate it again."
           : "Louder usually means you've found the real one. Go again on round one until it softens.";
 
   const save = () => {
@@ -1019,7 +1027,7 @@ function Tapping({ ex, index, sign }: { ex: TappingExercise; index: number; sign
           <div style={{ ...eyebrow, fontSize: 9, marginBottom: 8 }}>the setup · on the karate chop, three times</div>
           <p style={{ margin: 0, fontFamily: poppins, fontSize: 16, fontWeight: 700, color: "var(--pink)", lineHeight: 1.45 }}>{ex.setup}</p>
         </div>
-        <div className="grid md:grid-cols-3" style={{ border: RULE, background: "#fff" }}>
+        <div className={`grid ${ex.rounds.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`} style={{ border: RULE, background: "#fff" }}>
           {ex.rounds.map((r, i) => (
             <div
               key={r.name}
@@ -1071,6 +1079,217 @@ function Tapping({ ex, index, sign }: { ex: TappingExercise; index: number; sign
         </div>
       </Slide>
     </>
+  );
+}
+
+// ── Masterclass: journal prompts + the blueprint ─────────────────────────────────────────────
+
+/** The houses a sign covers in her chart: the one its first degree falls in, plus every house whose
+ *  cusp sits inside the sign. Usually one or two, sometimes three. */
+function housesForSign(sign: string, cusps: number[]): number[] {
+  const idx = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"].indexOf(sign);
+  if (idx < 0 || cusps.length !== 12) return [];
+  const start = idx * 30;
+  const out = [houseForLongitude(start + 0.01, cusps)];
+  cusps.forEach((c, i) => {
+    const d = (((c - start) % 360) + 360) % 360;
+    if (d > 0 && d < 30 && !out.includes(i + 1)) out.push(i + 1);
+  });
+  return out;
+}
+
+function MasterclassIntro({ mc }: { mc: NonNullable<SeasonEmbodiment["masterclass"]> }) {
+  return (
+    <section id="masterclass" className="px-5 md:px-8" style={{ background: "var(--dark)", color: "#fff", paddingTop: 48, paddingBottom: 48, scrollMarginTop: 64 }}>
+      <div className="max-w-6xl mx-auto grid md:grid-cols-[1.3fr_1fr] gap-8 items-end">
+        <div>
+          <div style={{ ...eyebrow, marginBottom: 12 }}>🏹 from the live masterclass</div>
+          <h2 style={headline(true)}>
+            {mc.title}
+            <br />
+            <span style={{ color: "var(--pink)" }}>the exercises.</span>
+          </h2>
+          <p style={{ ...body(true), marginTop: 14 }}>{mc.lede}</p>
+        </div>
+        <div className="flex gap-3 flex-wrap md:justify-end">
+          <Link href={mc.replayHref} className="btn-pink">watch the replay</Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Prompts({ ex, index, sign, houses }: { ex: PromptsExercise; index: number; sign: string; houses: number[] }) {
+  const [answers, setAnswers] = useState<string[]>(() => ex.prompts.map(() => ""));
+  const [rating, setRating] = useState<number | null>(null);
+  const setAnswer = (i: number, v: string) => setAnswers((a) => a.map((x, j) => (j === i ? v : x)));
+  const myHouses = ex.byHouse ? houses.filter((h) => ex.byHouse![h]) : [];
+  const filled = answers.some((a) => a.trim());
+
+  const save = () => {
+    const lines = ex.prompts.flatMap((p, i) => (answers[i].trim() ? [`${p} ${answers[i].trim()}`] : []));
+    if (ex.rate && rating !== null) lines.push(`${ex.rate} ${rating}/10`);
+    if (ex.journal) addJournalEntry({ type: ex.journal.type, prompt: ex.journal.prompt, content: lines.join("\n\n"), season: sign });
+  };
+
+  return (
+    <Slide id={ex.id} ticker={ex.ticker} band={ex.band} bg={index % 2 ? LILAC : "#fff"}>
+      <div className="grid md:grid-cols-[1fr_1.2fr] gap-8 md:gap-12">
+        <div>
+          <ExerciseHead ex={ex} index={index} />
+          <p style={{ ...body(), marginBottom: 18 }}>{ex.intro}</p>
+          {myHouses.length > 0 && (
+            <div style={{ border: RULE, background: "#fff", marginBottom: 18 }}>
+              {myHouses.map((h, i) => (
+                <div key={h} style={{ padding: "14px 18px", borderTop: i ? RULE : "none" }}>
+                  <div style={{ ...eyebrow, marginBottom: 4 }}>your {ordinalHouse(h)} house · {HOUSE_MEANINGS[h - 1].title}</div>
+                  <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55 }}>{ex.byHouse![h]}</p>
+                </div>
+              ))}
+            </div>
+          )}
+          {ex.tip && (
+            <div style={{ background: "var(--pink)", color: "#fff", padding: "12px 16px", fontFamily: poppins, fontWeight: 800, fontSize: 14, marginBottom: 18 }}>✦ {ex.tip}</div>
+          )}
+          {ex.examples && (
+            <div style={{ border: RULE, background: "#fff" }}>
+              {ex.examples.map((e, i) => (
+                <div key={e.old} style={{ padding: "14px 18px", borderTop: i ? RULE : "none" }}>
+                  <div style={{ ...eyebrow, fontSize: 9 }}>the old story</div>
+                  <p style={{ margin: "2px 0 8px", fontSize: 14, textDecoration: "line-through" }}>“{e.old}”</p>
+                  <div style={{ ...eyebrow, fontSize: 9 }}>the new story</div>
+                  <p style={{ margin: "2px 0 0", fontFamily: poppins, fontWeight: 800, fontSize: 15, color: "var(--pink)" }}>“{e.new}”</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div>
+          {ex.chips && (
+            <div style={{ marginBottom: 18 }}>
+              <div style={{ ...eyebrow, marginBottom: 10 }}>{ex.chips.label}</div>
+              <div className="flex flex-wrap gap-2">
+                {ex.chips.options.map((o) => {
+                  const on = answers[0] === o;
+                  return (
+                    <button
+                      key={o}
+                      type="button"
+                      onClick={() => setAnswer(0, on ? "" : o)}
+                      aria-pressed={on}
+                      style={{ border: RULE, background: on ? "var(--dark)" : "#fff", color: on ? "#fff" : "var(--dark)", padding: "8px 12px", fontSize: 13, fontWeight: 700, cursor: "pointer", textAlign: "left" }}
+                    >
+                      “{o}”
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+          <div style={{ border: RULE, background: "#fff", padding: "18px 20px 8px" }}>
+            <div style={{ ...eyebrow, marginBottom: 12 }}>📓 journal it</div>
+            {ex.prompts.map((p, i) => (
+              <label key={p} className="block" style={{ marginBottom: 16 }}>
+                <span className="flex gap-3" style={{ fontFamily: poppins, fontSize: 14, fontWeight: 700 }}>
+                  <span style={{ color: "var(--pink)" }}>{i + 1}</span>
+                  <span>{p}</span>
+                </span>
+                <textarea rows={2} value={answers[i]} onChange={(e) => setAnswer(i, e.target.value)} style={{ ...field, marginTop: 4 }} />
+              </label>
+            ))}
+          </div>
+          {ex.rate && (
+            <div style={{ marginTop: 18 }}>
+              <div style={{ ...eyebrow, marginBottom: 10 }}>{ex.rate}</div>
+              <Rating value={rating} onChange={setRating} />
+            </div>
+          )}
+          <div style={{ marginTop: 18 }}>
+            <SaveToJournal disabled={!filled} onSave={save} />
+          </div>
+        </div>
+      </div>
+    </Slide>
+  );
+}
+
+function Blueprint({ ex, index, sign }: { ex: BlueprintExercise; index: number; sign: string }) {
+  const [priorities, setPriorities] = useState<string[]>(() => Array.from({ length: ex.priorities }, () => ""));
+  const [money, setMoney] = useState("");
+  const [leap, setLeap] = useState("");
+  const [step, setStep] = useState("");
+  const [when, setWhen] = useState(ex.firstStep.deadlineIso);
+  const dateLabel = when ? new Date(`${when}T12:00:00`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) : "";
+
+  const save = () => {
+    const content = [
+      "My three priorities for 2027:",
+      ...priorities.map((p, i) => `${i + 1}. ${p.trim()}`),
+      `${ex.moneyLabel}: $${money.trim()}`,
+      `${ex.leapLabel}: ${leap.trim()}`,
+      `${ex.firstStep.label}, ${ex.firstStep.deadline}: ${step.trim()}${dateLabel ? ` (doing it on ${dateLabel})` : ""}`,
+    ].join("\n");
+    if (ex.journal) addJournalEntry({ type: ex.journal.type, prompt: ex.journal.prompt, content, season: sign });
+  };
+
+  const box: React.CSSProperties = { border: RULE, background: "#fff", padding: "16px 20px", marginBottom: 14 };
+
+  return (
+    <Slide id={ex.id} ticker={ex.ticker} band={ex.band} bg="var(--pink-bg)">
+      <div className="grid md:grid-cols-[1fr_1.2fr] gap-8 md:gap-12">
+        <div>
+          <ExerciseHead ex={ex} index={index} />
+          <p style={{ ...body(), marginBottom: 18 }}>{ex.intro}</p>
+          <div style={{ background: "var(--dark)", color: "#fff", padding: "16px 18px" }}>
+            <div style={{ ...eyebrow, marginBottom: 6 }}>one leap. one date.</div>
+            <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55 }}>Your first step gets done {ex.firstStep.deadline}. Pick one below or write your own, then put it in your calendar with a time.</p>
+          </div>
+        </div>
+        <div>
+          <div style={box}>
+            <div style={{ ...eyebrow, marginBottom: 8 }}>my three priorities for 2027</div>
+            {priorities.map((p, i) => (
+              <div key={i} className="flex gap-3 items-baseline">
+                <span style={{ fontFamily: poppins, fontWeight: 800, color: "var(--pink)" }}>{i + 1}.</span>
+                <input value={p} onChange={(e) => setPriorities((a) => a.map((x, j) => (j === i ? e.target.value : x)))} style={field} />
+              </div>
+            ))}
+          </div>
+          <div style={box}>
+            <div style={{ ...eyebrow, marginBottom: 4 }}>{ex.moneyLabel}</div>
+            <div className="flex gap-2 items-baseline">
+              <span style={{ fontFamily: poppins, fontWeight: 800, fontSize: 22 }}>$</span>
+              <input value={money} onChange={(e) => setMoney(e.target.value)} inputMode="decimal" placeholder="the real number" style={{ ...field, fontFamily: poppins, fontWeight: 800, fontSize: 20 }} />
+            </div>
+          </div>
+          <div style={box}>
+            <div style={{ ...eyebrow, marginBottom: 4 }}>{ex.leapLabel}</div>
+            <input value={leap} onChange={(e) => setLeap(e.target.value)} placeholder="the brave one" style={field} />
+          </div>
+          <div style={box}>
+            <div style={{ ...eyebrow, marginBottom: 10 }}>{ex.firstStep.label} · {ex.firstStep.deadline}</div>
+            <div className="flex flex-wrap gap-2" style={{ marginBottom: 10 }}>
+              {ex.firstStep.options.map((o) => {
+                const on = step === o;
+                return (
+                  <button key={o} type="button" onClick={() => setStep(on ? "" : o)} aria-pressed={on}
+                    style={{ ...smallCaps, fontSize: 11, border: RULE, padding: "7px 11px", cursor: "pointer", background: on ? "var(--dark)" : "#fff", color: on ? "#fff" : "var(--dark)" }}>
+                    {o}
+                  </button>
+                );
+              })}
+            </div>
+            <input value={step} onChange={(e) => setStep(e.target.value)} placeholder="I will…" style={field} />
+            <label className="flex gap-3 items-center" style={{ marginTop: 12, fontFamily: poppins, fontSize: 14, fontWeight: 700 }}>
+              📅 doing it on
+              <input type="date" value={when} max={ex.firstStep.deadlineIso} onChange={(e) => setWhen(e.target.value)} style={{ border: RULE, padding: "6px 8px", fontFamily: "inherit" }} />
+            </label>
+          </div>
+          <SaveToJournal disabled={!leap.trim() || !step.trim()} onSave={save} />
+        </div>
+      </div>
+    </Slide>
   );
 }
 
@@ -1188,27 +1407,40 @@ export default function EmbodyPage() {
   const dialMax = dialWe.length ? Math.max(...dialWe.map((a) => dial[a])) : 0;
   const startWith = dialWe.filter((a) => dial[a] === dialMax);
 
+  const sagHouses = housesForSign(set.sign, cusps);
+  const renderExercise = (ex: EmbodimentExercise, i: number) => {
+    switch (ex.kind) {
+      case "dial":
+        return <Dial key={ex.id} ex={ex} index={i} value={dial} onChange={setDial} />;
+      case "audit":
+        return <Audit key={ex.id} ex={ex} index={i} sign={set.sign} startWith={startWith} />;
+      case "venus":
+        return <Venus key={ex.id} ex={ex} index={i} sign={set.sign} chart={chart} />;
+      case "receiving":
+        return <Receiving key={ex.id} ex={ex} index={i} chart={chart} />;
+      case "retire":
+        return <Retire key={ex.id} ex={ex} index={i} sign={set.sign} name={name} />;
+      case "tapping":
+        return <Tapping key={ex.id} ex={ex} index={i} sign={set.sign} />;
+      case "prompts":
+        return <Prompts key={ex.id} ex={ex} index={i} sign={set.sign} houses={sagHouses} />;
+      case "blueprint":
+        return <Blueprint key={ex.id} ex={ex} index={i} sign={set.sign} />;
+    }
+  };
+
   return (
     <>
       <Hero set={set} houseLine={houseLine} />
       {set.spells && <Spells spells={set.spells} exercises={set.exercises} sign={set.sign} house={ordinalHouse(activatedHouse)} title={houseMeaning.title} />}
       <Arrive set={set} />
-      {set.exercises.map((ex, i) => {
-        switch (ex.kind) {
-          case "dial":
-            return <Dial key={ex.id} ex={ex} index={i} value={dial} onChange={setDial} />;
-          case "audit":
-            return <Audit key={ex.id} ex={ex} index={i} sign={set.sign} startWith={startWith} />;
-          case "venus":
-            return <Venus key={ex.id} ex={ex} index={i} sign={set.sign} chart={chart} />;
-          case "receiving":
-            return <Receiving key={ex.id} ex={ex} index={i} chart={chart} />;
-          case "retire":
-            return <Retire key={ex.id} ex={ex} index={i} sign={set.sign} name={name} />;
-          case "tapping":
-            return <Tapping key={ex.id} ex={ex} index={i} sign={set.sign} />;
-        }
-      })}
+      {set.exercises.map((ex, i) => renderExercise(ex, i))}
+      {set.masterclass && (
+        <>
+          <MasterclassIntro mc={set.masterclass} />
+          {set.masterclass.exercises.map((ex, i) => renderExercise(ex, i))}
+        </>
+      )}
       <section className="px-5 md:px-8 py-10" style={{ background: "var(--dark)" }}>
         <div className="max-w-6xl mx-auto flex items-center justify-between gap-5 flex-wrap">
           <p style={{ margin: 0, fontSize: 14, color: "rgba(255,255,255,0.75)", maxWidth: 520 }}>

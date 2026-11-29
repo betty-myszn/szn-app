@@ -74,7 +74,32 @@ export interface TappingExercise extends ExerciseBase {
   rounds: { name: string; lines: string[] }[];
 }
 
+/** A page of journal prompts, from a workshop slide that said "journal it". Optional extras: sentences
+ *  to pick from for the first answer, a 0 to 10 rating, old-story/new-story examples, and a line
+ *  per house for the houses the season's sign covers in her chart. */
+export interface PromptsExercise extends ExerciseBase {
+  kind: "prompts";
+  prompts: string[];
+  chips?: { label: string; options: string[] };
+  rate?: string;
+  examples?: { old: string; new: string }[];
+  byHouse?: Record<number, string>;
+  /** Shown above the prompts in a pink box, e.g. "I live in…" not "one day I'd like to…". */
+  tip?: string;
+}
+
+/** The one-page plan: priorities, a money goal, one leap and a dated first step. */
+export interface BlueprintExercise extends ExerciseBase {
+  kind: "blueprint";
+  priorities: number;
+  moneyLabel: string;
+  leapLabel: string;
+  firstStep: { label: string; deadline: string; deadlineIso: string; options: string[] };
+}
+
 export type EmbodimentExercise =
+  | PromptsExercise
+  | BlueprintExercise
   | DialExercise
   | AuditExercise
   | VenusExercise
@@ -114,6 +139,8 @@ export interface SeasonEmbodiment {
     band: string;
   };
   exercises: EmbodimentExercise[];
+  /** Exercises from the season's live masterclass, shown after the season set with the replay. */
+  masterclass?: { title: string; replayHref: string; lede: string; exercises: EmbodimentExercise[] };
   /** Dated spells for the season, shown straight after the hero. */
   spells?: Spell[];
 }
@@ -501,6 +528,178 @@ const SAGITTARIUS_SPELLS: Spell[] = [
   },
 ];
 
+
+// Sagittarius in each house, from slide 14 of the Sag Szn masterclass deck.
+const SAG_BY_HOUSE: Record<number, string> = {
+  1: "Your whole vibe. You ARE the adventure, so reinvent how you show up and take up more room.",
+  2: "Your money and worth. Your earning has no ceiling here, so raise the number and back yourself.",
+  3: "Your voice. Say the big thing out loud: post it, pitch it, write it, teach it.",
+  4: "Home and roots. Dream bigger about where you live: the move, the view, the home that fits the big life.",
+  5: "Joy, romance, creativity. Play bigger, flirt harder, make the thing just because it lights you up.",
+  6: "Your days. Build a daily life with freedom in it, work you love and rituals that grow you.",
+  7: "Partners and clients. Your big life comes through who you say yes to, so aim higher.",
+  8: "Shared money and deep magic. Investments, deals and other people's resources want to back you.",
+  9: "Sag's home turf. Travel, study, teach, publish, believe. This season goes EXTRA hard for you.",
+  10: "Career and reputation. Go public with the big goal and get known for your thing.",
+  11: "Community and online. Your audience, your circle and your wildest wishes all want MORE.",
+  12: "Intuition and the unseen. The big dream grows in your inner world first: dreams, retreats, spirit.",
+};
+
+// The five exercises from the live Sag Szn masterclass (29 Nov 2026), plus its bonus shadow page,
+// rebuilt from the deck (sag-masterclass-deck.html). The tapping script is the one used live.
+const SAG_MASTERCLASS: EmbodimentExercise[] = [
+  {
+    kind: "prompts",
+    id: "mc-sag-in-your-chart",
+    label: "sag szn in your chart",
+    minutes: 4,
+    ticker: ["the masterclass", "exercise 1", "sag szn in your chart", "every house it touches", "go further"],
+    eyebrow: "sag szn in your chart",
+    title: ["where your season", "goes big."],
+    intro: "Any sign can stretch across two or even three houses, depending on your chart. These are the houses Sagittarius touches in YOURS, so together they're the part of your life this season wants to grow the most.",
+    byHouse: SAG_BY_HOUSE,
+    prompts: [
+      "Sagittarius is in my house(s) of… which is all about…",
+      "The place in this part of my life that feels too small is…",
+      "If I gave myself total freedom here, I would…",
+      "The adventure I keep saying \"one day\" to is…",
+    ],
+    band: "this is where you dream bigger first.",
+    journal: { prompt: "Sag szn in my chart: where my season goes big.", type: "reflection" },
+  },
+  {
+    kind: "prompts",
+    id: "mc-uncensored-dream",
+    label: "the uncensored dream",
+    minutes: 6,
+    ticker: ["the masterclass", "exercise 2", "the uncensored dream", "present tense", "full detail"],
+    eyebrow: "your bigggg life vision",
+    title: ["write the", "whole thing."],
+    intro: "Present tense. Full detail. If nobody could judge you and money was no object, this is your life. The version you'd never say out loud at a family dinner.",
+    tip: "\"I live in…\" not \"one day I'd like to…\"",
+    prompts: [
+      "Where do you wake up, and who's next to you (if anyone, babe)?",
+      "What do you do all day, and what are you known for?",
+      "What does your home look like, and where else do you have one?",
+      "Where have you travelled this year, and how did you fly?",
+      "Who's at your table, and who have you stopped making room for?",
+      "How do you feel in your body, your clothes and your bank account?",
+    ],
+    band: "no sensible versions. write the big one.",
+    journal: { prompt: "The uncensored dream: my bigggg life, written like it's already happening.", type: "manifestation" },
+  },
+  {
+    kind: "prompts",
+    id: "mc-catch-your-sentence",
+    label: "catch your sentence",
+    minutes: 4,
+    ticker: ["the masterclass", "exercise 3", "shadow work", "catch it in the act", "go deeeep"],
+    eyebrow: "shadow work",
+    title: ["catch it", "in the act."],
+    intro: "These are the sentences that shrink your dreams, and most of them aren't even yours. You picked them up from your mum, your school, your ex, your culture. Name the ONE that's been running your life the most, in the exact words your head uses.",
+    chips: {
+      label: "sound familiar? tap yours or write your own",
+      options: ["Who do I think I am to want that.", "Money never comes easily to me.", "I should be grateful for what I've got.", "That life is for other people.", "It's too late for me to start now."],
+    },
+    prompts: [
+      "The sentence that shrinks my dreams the most is…",
+      "Whose voice does it sound like, and how old was I when I first heard it?",
+      "What has believing it cost me: money, love, adventures, years?",
+      "What has it been protecting me from?",
+    ],
+    rate: "how much do you believe it right now, 0 to 10?",
+    band: "keep your number. you'll need it for the tapping.",
+    journal: { prompt: "Catch your sentence: the story that's been shrinking my dreams.", type: "shadow work" },
+  },
+  {
+    kind: "tapping",
+    id: "mc-astrotapping",
+    label: "astrotapping™",
+    minutes: 10,
+    ticker: ["the masterclass", "exercise 4", "astrotapping™", "clear the story", "watch it drop"],
+    eyebrow: "astrotapping™",
+    title: ["tap along", "with me."],
+    intro: "Tap your sentence out of your body. Rate how much you believe it first (your number from the last exercise), run both rounds, then rate it again and watch it drop.",
+    howItWorks: "Two fingers. Gentle, steady taps, about seven on each point. Say each line out loud and breathe between rounds. The replay has me tapping with you, if you'd rather follow along.",
+    points: [
+      { name: "side of the hand", where: "The setup, three times" },
+      { name: "eyebrow", where: "Where your brow begins" },
+      { name: "side of the eye", where: "On the bone, outer corner" },
+      { name: "under the eye", where: "On the cheekbone" },
+      { name: "under the nose", where: "Above your top lip" },
+      { name: "chin", where: "The crease below your lip" },
+      { name: "collarbone", where: "Just below the collarbone" },
+      { name: "under the arm", where: "A hand below the armpit" },
+      { name: "top of the head", where: "The crown of your head" },
+    ],
+    script: { ticker: ["astrotapping™", "the script", "say it after me", "let it out", "the jupiter round"], title: "say it after me." },
+    setup: "“Even though part of me believes [your sentence], I love and accept myself, and I'm choosing to want it anyway.”",
+    rounds: [
+      { name: "let it out", lines: ["This old story…", "Who do I think I am…", "It's not safe to want this much…", "I learned this sooo young…"] },
+      { name: "the jupiter round", lines: ["I'm allowed to want more…", "Luck is literally built into my chart…", "My big life is available to me…", "I choose the big version…"] },
+    ],
+    band: "0 to 10 before. 0 to 10 after. watch it drop.",
+    journal: { prompt: "Astrotapping™ my sentence: where it started and where it landed.", type: "win" },
+  },
+  {
+    kind: "prompts",
+    id: "mc-new-story",
+    label: "write the new story",
+    minutes: 3,
+    ticker: ["the masterclass", "bye bye, old story", "cross it out", "write the new one", "live by it"],
+    eyebrow: "bye bye, old story",
+    title: ["write the", "new one."],
+    intro: "Cross the old sentence out, properly, with a big dramatic line through it. Underneath, write the sentence the big-life version of you lives by.",
+    examples: [
+      { old: "Who do I think I am to want that.", new: "I'm exactly who gets to want that." },
+      { old: "Money never comes easily to me.", new: "Money loves finding me, and I'm sooo ready to receive it." },
+    ],
+    prompts: ["My old story (cross it out, babe):", "My new story, the one I live by now:"],
+    band: "say it out loud every morning this szn.",
+    journal: { prompt: "My new story: the sentence the big-life version of me lives by.", type: "manifestation" },
+  },
+  {
+    kind: "blueprint",
+    id: "mc-big-life-blueprint",
+    label: "your big life blueprint",
+    minutes: 8,
+    ticker: ["the masterclass", "exercise 5", "your 2027", "on one page", "one leap. one date."],
+    eyebrow: "your big life blueprint 2027",
+    title: ["your 2027,", "on one page."],
+    intro: "Pull from everything: your dream, your Sag houses, your Jupiter and your new story. Three priorities, your money goal and the ONE big leap you're taking first, with a real date on the first step. Small is fine. Real is the rule.",
+    priorities: 3,
+    moneyLabel: "my money goal for 2027",
+    leapLabel: "my one big leap",
+    firstStep: {
+      label: "my first step",
+      deadline: "before the new moon in Sagittarius on the 9th of December",
+      deadlineIso: "2026-12-08",
+      options: ["book it.", "raise your prices.", "pitch it.", "apply.", "open the account.", "ask for the money.", "announce it.", "buy the domain.", "say yes.", "say no."],
+    },
+    band: "put it in your calendar right now, with a time.",
+    journal: { prompt: "My Big Life Blueprint for 2027: three priorities, my money goal, one leap and my first step.", type: "manifestation" },
+  },
+  {
+    kind: "prompts",
+    id: "mc-fear-of-getting-it",
+    label: "bonus: the fear of getting it",
+    minutes: 6,
+    ticker: ["the masterclass", "bonus shadow work", "the fear of getting it", "give her a page", "she's been protecting you"],
+    eyebrow: "bonus shadow work",
+    title: ["the fear of", "actually getting it."],
+    intro: "Sometimes the thing standing between you and the big life is a part of you that's terrified of getting it. Being seen, being judged, outgrowing people, losing your excuse. Give her a page this week. She's been protecting you for years.",
+    tip: "Every time I've levelled up, a part of me was scared of who I'd lose. The ones who were meant to stay, stayed. 💜 Betty",
+    prompts: [
+      "If I had my big life tomorrow, the scariest part would be…",
+      "The person I'm afraid of outgrowing or upsetting is…",
+      "Staying small has been keeping me safe from…",
+      "What I need to feel safe being that big is…",
+    ],
+    band: "the ones who are meant to stay, stay.",
+    journal: { prompt: "The fear of actually getting it: what staying small has been keeping me safe from.", type: "shadow work" },
+  },
+];
+
 // Sagittarius's set was written for Big Dream SZN (SZN-THEMES-Q4-2026.md), not taken from a
 // workshop. Same four kinds as Scorpio: how much she's editing each dream down, the dreams she shrank
 // and what that costs her, the realist who kept her safe, and the "unrealistic" feeling that shows
@@ -508,6 +707,12 @@ const SAGITTARIUS_SPELLS: Spell[] = [
 const SAGITTARIUS: SeasonEmbodiment = {
   sign: "Sagittarius",
   spells: SAGITTARIUS_SPELLS,
+  masterclass: {
+    title: "Sag Szn: Big Dreams, Biiiiigggg $$$ and Big Life",
+    replayHref: "/events/replays#coven-sag-masterclass",
+    lede: "Every exercise from the live Sag Szn masterclass, rebuilt so you can do them any day of the szn. Work through them in order, the way we did live, and save each one to your journal. The replay walks you through all of them with me.",
+    exercises: SAG_MASTERCLASS,
+  },
   ticker: ["sagittarius szn", "big dream szn", "full size", "no more editing", "astrotapping™"],
   title: ["dream it full size.", "then go get it."],
   lede:
