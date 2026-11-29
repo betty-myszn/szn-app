@@ -5,6 +5,7 @@ import type { ChartData } from "@/types/chart";
 import ChartResults from "@/components/ChartResults";
 import HumanDesignReading from "@/components/HumanDesignReading";
 import ResultsUpsell from "@/components/ResultsUpsell";
+import SaveCharts from "@/components/SaveCharts";
 import { track, EVENTS } from "@/lib/analytics";
 
 const poppins = "var(--font-poppins), Poppins, sans-serif";
@@ -100,11 +101,21 @@ export default function ChartSwitcher({ chart }: { chart: ChartData }) {
           <TabButton active={tab === "hd"} onClick={() => select("hd")}>
             ◈ your human design
           </TabButton>
+          {chart.birthData && (
+            <a
+              href="#save-charts"
+              onClick={() => track(EVENTS.CTA_CLICK, { label: "jump_to_save", location: "results_tabs" })}
+              style={{ fontFamily: poppins, fontSize: 12, fontWeight: 800, letterSpacing: "0.04em", textTransform: "uppercase", color: "#fff", textDecoration: "underline", textUnderlineOffset: 4, padding: "12px 6px", whiteSpace: "nowrap" }}
+            >
+              ♡ save them
+            </a>
+          )}
         </div>
       </div>
 
       {/* The active reading, rendered inline. Only the selected one mounts, so the page stays light. */}
       {tab === "astro" ? <ChartResults chart={chart} /> : <HumanDesignReading />}
+      {chart.birthData && <SaveCharts birthData={chart.birthData} />}
       <ResultsUpsell name={name} />
     </>
   );

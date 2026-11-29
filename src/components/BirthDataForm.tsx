@@ -96,6 +96,11 @@ export default function BirthDataForm({
 
     setLoading(true);
 
+    // Remembered so the "save my charts" box on the results page is already filled in.
+    if (email) {
+      try { localStorage.setItem("myszn_lead_email", email.trim()); } catch {}
+    }
+
     // Fired here rather than on first keystroke: this is the moment she's committed to the form,
     // and it's the denominator for every completion rate below it. Nothing identifying goes in,
     // only whether she gave an exact birth time and whether she opted in to email.
