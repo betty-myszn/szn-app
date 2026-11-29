@@ -26,6 +26,21 @@ export interface TappingSession {
 
 export const TAPPING: TappingSession[] = [
   {
+    slug: "tapping-to-go-big",
+    title: "Tapping to go big",
+    theme: "big dreams",
+    purpose: "For when the voice in your head says who do you think you are, and you want to choose the big version anyway.",
+    minutes: 9,
+    from: "Sag Szn: Big Dreams, Biiiiigggg $$$ and Big Life",
+    cover: "/sag-masterclass-cover.jpg",
+    inside: [
+      "The setup: the old sentence that shrinks your dreams, and choosing to want it anyway",
+      "Letting out the old story: who do I think I am, and it not feeling safe to want this much",
+      "Where you learned it, and how young you were",
+      "The Jupiter round: you're allowed to want more, luck is built into your chart and the big life is available to you",
+    ],
+  },
+  {
     slug: "tapping-to-be-seen",
     title: "Tapping to be seen",
     theme: "confidence",

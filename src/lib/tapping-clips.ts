@@ -10,6 +10,8 @@ if (typeof window !== "undefined") {
 }
 
 const CLIPS: Record<string, { workshopId: string; start: number; end: number }> = {
+  // 70:28 to 79:12 in the Sag Szn masterclass, the two rounds tapped live (no transcript yet, timed from the video)
+  "tapping-to-go-big": { workshopId: "coven-sag-masterclass", start: 4228, end: 4752 },
   // 31:32 to 39:03 in Visible AF
   "tapping-to-be-seen": { workshopId: "leo-szn-workshop-2", start: 1892, end: 2343 },
   // 39:05 to 42:20, the last round of the same session
