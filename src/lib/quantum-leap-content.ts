@@ -73,7 +73,6 @@ export const DAYS: LeapDay[] = [
       "Find three pieces of real-life evidence against each, from your own life or someone you know.",
     ],
     prompt: "The three beliefs that make my dream feel impossible, andddd the evidence against each one…",
-    link: ["tap them out with me", "/tapping/tapping-to-go-big"],
   },
   {
     n: 5,
@@ -174,6 +173,7 @@ export const DAYS: LeapDay[] = [
       "Send it today and log it in your evidence, whatever the answer.",
     ],
     prompt: "What I asked for, who I asked and what happened…",
+    link: ["tap it out with me first", "/tapping/tapping-to-go-big"],
   },
   {
     n: 12,
