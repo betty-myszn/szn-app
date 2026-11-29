@@ -559,7 +559,7 @@ const SAG_MASTERCLASS: EmbodimentExercise[] = [
     intro: "Any sign can stretch across two or even three houses, depending on your chart. These are the houses Sagittarius touches in YOURS, so together they're the part of your life this season wants to grow the most.",
     byHouse: SAG_BY_HOUSE,
     prompts: [
-      "Sagittarius is in my house(s) of… which is all about…",
+      "Sagittarius is in my ___ house(s), which is all about…",
       "The place in this part of my life that feels too small is…",
       "If I gave myself total freedom here, I would…",
       "The adventure I keep saying \"one day\" to is…",
