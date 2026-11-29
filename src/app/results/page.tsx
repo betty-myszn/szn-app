@@ -2,7 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState, Suspense } from "react";
-import { decodeBirthData, saveBirthData, savePlacements, placementsFromChart } from "@/lib/url-params";
+import { decodeBirthData, encodeBirthData, getSavedBirthData, saveBirthData, savePlacements, placementsFromChart } from "@/lib/url-params";
 import { syncBirthDataToSupabase, syncChartToSupabase } from "@/lib/chart-sync";
 import ChartSwitcher from "@/components/ChartSwitcher";
 import type { ChartData } from "@/types/chart";
@@ -20,8 +20,14 @@ function ResultsContent() {
       setLoading(false);
       return;
     }
+    // Only write to a logged-in member's account when these are HER details: the chart form saves
+    // them on this device just before it opens this page, so a match means she just typed them. A
+    // saved or shared /results link (a friend's chart, or her own test) must never replace the
+    // chart on whoever happens to be logged in, which it used to.
+    const prev = getSavedBirthData();
+    const own = !!prev && encodeBirthData(prev) === encodeBirthData(birthData);
     saveBirthData(birthData);
-    syncBirthDataToSupabase(birthData);
+    if (own) syncBirthDataToSupabase(birthData);
 
     fetch("/api/calculate", {
       method: "POST",
@@ -37,7 +43,7 @@ function ResultsContent() {
         // Save key placements for personalisation across the site
         const placements = placementsFromChart(data);
         savePlacements(placements);
-        syncChartToSupabase(data, placements);
+        if (own) syncChartToSupabase(data, placements);
       })
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
