@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useMember } from "@/lib/use-member";
 import { useChart } from "@/lib/use-chart";
 import { mountPowerPlaces } from "@/lib/astrocartography/mount";
-import BestieForm from "./BestieForm";
+import BestieForm, { type CrewMember } from "./BestieForm";
 import { loadSznPicks } from "@/lib/szn-picks-store";
 
 // Customise my szn life areas mapped to the astro map's goals.
@@ -16,7 +16,7 @@ const PICK_TO_GOAL: Record<string, string> = {
 };
 import "./places.css";
 
-type Mounted = (() => void) & { setBestie?: (chart: unknown, name: string) => void; bestieSlot?: HTMLElement | null };
+type Mounted = (() => void) & { setBestie?: (chart: unknown, name: string) => void; setCrew?: (crew: CrewMember[]) => void; bestieSlot?: HTMLElement | null };
 
 // Your power places: astrocartography for the member's own chart. Where to live, where to travel and
 // where to go to switch on love, money, career and the rest. Lines are computed in the browser from
@@ -78,7 +78,7 @@ export default function PowerPlacesPage() {
   return (
     <>
       <div className="acg" ref={rootRef} />
-      {api?.bestieSlot && createPortal(<BestieForm onChart={(c, n) => api.setBestie?.(c, n)} />, api.bestieSlot)}
+      {api?.bestieSlot && createPortal(<BestieForm onCrew={(crew) => api.setCrew?.(crew)} />, api.bestieSlot)}
     </>
   );
 }

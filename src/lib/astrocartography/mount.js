@@ -124,9 +124,9 @@ const TEMPLATE = `<section class="hero">
 <section class="members">
   <div class="wrap">
     <div class="block">
-      <div class="tag">trip planner · your bestie or your partner</div>
+      <div class="tag">trip planner · your bestie, your partner or the whole group chat</div>
       <h2 class="h2" style="margin-top:8px">where you glow <span class="holo-text">together.</span></h2>
-      <p class="lede">Add your bestie's or your partner's birth details, pick the vibe (girls' trip, couples trip, honeymoon energy and more), and we find the places that light up BOTH of your charts, plus the dates when you're both lit up, so the trip is magic for each of you.</p>
+      <p class="lede">Add your bestie, your partner or up to five of your people, pick the vibe (girls' trip, couples trip, honeymoon energy and more), and we find the places that light up ALL of your charts, plus the dates when you're all lit up, so the trip is magic for every single one of you.</p>
     </div>
     <div class="bestie" id="bestieSlot"></div>
     <div class="cards" id="bestieOut"></div>
@@ -390,7 +390,7 @@ function renderTab(fly) {
   $("goals").querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.goal === S.goal)));
   syncWant();
   const goal = GOALS.find((g) => g.id === S.goal);
-  const copy = trip ? { tag: "girls' trip planner", head: `your trip with ${bestie.name}, MAPPED.`, lede: `Pink and black are your lines, purple are ${bestie.name}'s. The pins are the places that light you BOTH up. Tap live, travel or activate to go back to just you.` }
+  const copy = trip ? { tag: "trip planner", head: `your trip with ${bestie.name}, MAPPED.`, lede: `Pink and black are your lines, purple are ${bestie.crew.length > 1 ? "everyone else's" : `${bestie.name}'s`}. The pins are the places that light you ${bestie.crew.length > 1 ? "ALL" : "BOTH"} up. Tap live, travel or activate to go back to just you.` }
     : S.tab === "activate" ? { tag: `go here to activate · ${goal.label}`, head: `where to go ${goal.head}.`, lede: GOAL_LEDE[S.goal] } : TAB_COPY[S.tab];
   $("tabTag").textContent = PICK && !trip && ((S.tab === "activate" && S.goal === PICK) || (PICK === "live" && S.tab === "live")) ? `✨ you said you want more of this · ${copy.tag}` : copy.tag;
   $("tabHead").innerHTML = esc(copy.head).replace(/([A-Z]{2,})/g, '<span class="holo-text">$1</span>');
@@ -857,74 +857,109 @@ $("bigMap").addEventListener("click", () => setBig(!root.querySelector(".mapcard
 window.addEventListener("keydown", (e) => { if (e.key === "Escape" && root.querySelector(".mapcard.full")) setBig(false); }, { signal });
 $("timing").addEventListener("click", (e) => { const b = e.target.closest("[data-open-city]"); if (b) openCity(b.dataset.openCity); });
 
-// ── girls' trip planner: places that light up both charts ──
-// Pick the vibe of the trip, see the places that light you BOTH up, and the dates when both of your
-// lines are switched on at once (her timing comes from the same /api/power-places maths as yours).
+// ── trip planner: places that light up you AND your people (a bestie, a partner, or the whole group chat) ──
+// Up to five people. A place has to light up you plus most of them (all of them for two or three of
+// you), and it is ranked by the geometric mean of everyone's score so nobody gets a dud trip. Each
+// person's timing comes from the same /api/power-places maths as yours, so we can say when you're ALL lit up.
 const VIBES = [["girlstrip", "🍸 girls' trip"], ["honeymoon", "💞 couples trip"], ["glow", "✨ glow-up trip"], ["money", "💸 rich b*tch retreat"], ["peace", "🕊️ peace + reset"], ["adventure", "🌍 adventure"], ["business", "💻 business retreat"], ["power", "🔥 power trip"]];
-let bestie = null;
+const CREW_MAX = 5;
+let bestie = null; // { crew: [{ name, lines, hits, timing }], name, vibe, top }
+const crewCache = new Map();
+const joinNames = (ns) => (ns.length <= 1 ? ns[0] || "" : `${ns.slice(0, -1).join(", ")} + ${ns[ns.length - 1]}`);
+const needOf = (n) => (n <= 2 ? n : n - Math.floor(n / 3)); // how many of your people a place must light up
 const winFor = (tm, hs, W) => {
-  if (!tm) return null;
+  if (!tm || !hs) return null;
   const ps = new Set(hs.filter((h) => h.d < 900 && (W[h.key] || 0) > 0).map((h) => h.line.planet));
   const ws = tm.windows.filter((w) => ps.has(w.natal));
   if (!ws.length) return null;
   const rank = (w) => (w.start <= tm.today ? 0 : 10) + (w.transit === "Jupiter" ? 0 : 1);
   return ws.slice().sort((x, y) => rank(x) - rank(y) || x.start.localeCompare(y.start))[0];
 };
-// Best dates for the two of you: the overlap of your windows if there is one, otherwise each of yours.
+// Best dates for the trip: the overlap of everyone's windows if there is one, otherwise yours.
 function tripWhen(c, W) {
-  const a = winFor(timing, c.hits, W), b2 = winFor(bestie.timing, bestie.hits.get(c), W), nm = bestie.name;
-  if (a && b2) {
-    const st = a.start > b2.start ? a.start : b2.start, en = a.end < b2.end ? a.end : b2.end;
-    if (st <= en) return `${st <= (timing?.today || st) ? `now until the ${britishDate(en)}` : `the ${britishDate(st)} to the ${britishDate(en)}`}, when BOTH of your lines are lit up 🔥`;
-    return `yours: ${windowText(a)}. ${nm}'s: the ${britishDate(b2.start)} to the ${britishDate(b2.end)}`;
+  const all = [{ who: "you", w: winFor(timing, c.hits, W) }, ...bestie.crew.map((m) => ({ who: m.name, w: winFor(m.timing, m.hits.get(c), W) }))].filter((x) => x.w);
+  const total = bestie.crew.length + 1, word = total === 2 ? "BOTH" : `ALL ${total}`;
+  if (all.length >= 2) {
+    const st = all.map((x) => x.w.start).sort().pop(), en = all.map((x) => x.w.end).sort()[0];
+    if (st <= en) {
+      const when = st <= (timing?.today || st) ? `now until the ${britishDate(en)}` : `the ${britishDate(st)} to the ${britishDate(en)}`;
+      return `${when}, when ${all.length === total ? `${word} of you are` : `${all.length} of you are`} lit up 🔥`;
+    }
   }
-  if (a) return `${windowText(a)}`;
-  if (b2) return `the ${britishDate(b2.start)} to the ${britishDate(b2.end)}, while ${b2.transit} is ${TRANSIT_VERB[b2.transit]} ${nm}'s ${b2.natal} lines`;
-  return "any time this year, nothing big is pulling on these lines for either of you";
+  const mine = all.find((x) => x.who === "you");
+  if (mine) return windowText(mine.w);
+  if (all[0]) return `the ${britishDate(all[0].w.start)} to the ${britishDate(all[0].w.end)}, while ${all[0].w.transit} is ${TRANSIT_VERB[all[0].w.transit]} ${all[0].who}'s ${all[0].w.natal} lines`;
+  return "any time this year, nothing big is pulling on these lines for any of you";
 }
 function bestieRank() {
-  const W = SCORES[bestie.vibe], hits = bestie.hits;
+  const W = SCORES[bestie.vibe], crew = bestie.crew, need = needOf(crew.length);
   const sc = (hs) => hs.reduce((t, h) => t + (W[h.key] || 0) * prox(h.d), 0);
   const polarB = (lat) => (Math.abs(lat) <= 55 ? 1 : Math.max(0.3, 1 - (Math.abs(lat) - 55) / 20));
-  const scored = cities.filter(pickable).map((c) => { const a = sc(c.hits), b = sc(hits.get(c)); return { c, a, b, score: a > 0 && b > 0 ? (c.extended ? EXT : 1) * polarB(c.lat) * Math.sqrt(a * b) : 0 }; }).filter((r) => r.score > 0.3).sort((x, y) => y.score - x.score);
+  const scored = cities.filter(pickable).map((c) => {
+    const me = sc(c.hits), them = crew.map((m) => sc(m.hits.get(c)));
+    const yes = them.filter((v) => v > 0).length;
+    if (me <= 0 || yes < need) return { c, score: 0, yes };
+    const vals = [me, ...them].map((v) => Math.max(v, 0.05));
+    const gm = Math.exp(vals.reduce((t, v) => t + Math.log(v), 0) / vals.length);
+    return { c, yes, score: (c.extended ? EXT : 1) * polarB(c.lat) * gm };
+  }).filter((r) => r.score > 0.3).sort((x, y) => y.score - x.score || y.yes - x.yes);
   const top = [];
   for (const r of scored) { if (top.some((o) => gcKm(o.c, r.c) < 700)) continue; top.push(r); if (top.length === 5) break; }
   bestie.top = top;
 }
 function renderBestie() {
-  const W = SCORES[bestie.vibe], hits = bestie.hits, nm = esc(bestie.name), top = bestie.top;
-  const lead = (hs) => hs.filter((h) => (W[h.key] || 0) > 0).sort((x, y) => W[y.key] * prox(y.d) - W[x.key] * prox(x.d))[0];
+  const W = SCORES[bestie.vibe], crew = bestie.crew, top = bestie.top, total = crew.length + 1;
+  const lead = (hs) => (hs || []).filter((h) => (W[h.key] || 0) > 0).sort((x, y) => W[y.key] * prox(y.d) - W[x.key] * prox(x.d))[0];
+  const row = (who, h, cls) => h ? `<span class="${cls}"><b>${esc(who)}</b> ${GLYPH[h.line.planet]} ${h.line.planet} ${ANGLE_LINE[h.line.angle]} · ${esc(READINGS[h.key].nick)}</span>` : `<span class="${cls}"><b>${esc(who)}</b> an easy, neutral place, along for the ride</span>`;
+  const vibeName = VIBES.find((v) => v[0] === bestie.vibe)[1].replace(/^\S+ /, "");
   const vibes = `<div class="tag" style="margin-top:6px">pick the vibe of the trip</div><div class="wantmore" id="vibes">${VIBES.map(([id, l]) => `<button class="chip" data-vibe="${id}" aria-pressed="${id === bestie.vibe}">${l}</button>`).join("")}</div>`;
-  $("bestieOut").innerHTML = vibes + (top.length ? `<div class="bhead"><b>your ${esc(VIBES.find((v) => v[0] === bestie.vibe)[1].replace(/^\S+ /, ""))}, for you + ${nm}</b><button class="region" id="bestieMap">show ${nm}'s lines on the map</button></div>` + top.map((r, i) => {
-    const a = lead(r.c.hits), b = lead(hits.get(r.c));
+  $("bestieOut").innerHTML = vibes + (top.length ? `<div class="bhead"><b>your ${esc(vibeName)}, for you + ${esc(bestie.name)}</b><button class="region" id="bestieMap">show ${crew.length > 1 ? "everyone's" : `${esc(bestie.name)}'s`} lines on the map</button></div>` + top.map((r, i) => {
     return `<button class="card ${i === 0 ? "top" : ""}" data-bcity="${esc(r.c.name)}">
-      ${i === 0 ? '<span class="acg-sticker">your trip</span>' : ""}
+      ${i === 0 ? `<span class="acg-sticker">${total > 2 ? "the group trip" : "your trip"}</span>` : ""}
       <span class="rank ${i === 0 ? "holo" : ""}">${i + 1}</span>
-      <span style="display:block;min-width:0"><h3>${esc(r.c.name)}</h3>${r.c.country !== r.c.name ? `<div class="country">${esc(r.c.country)}</div>` : ""}
-        <span class="duo"><span><b>you</b> ${GLYPH[a.line.planet]} ${a.line.planet} ${ANGLE_LINE[a.line.angle]} · ${esc(READINGS[a.key].nick)}</span><span class="b"><b>${nm}</b> ${GLYPH[b.line.planet]} ${b.line.planet} ${ANGLE_LINE[b.line.angle]} · ${esc(READINGS[b.key].nick)}</span></span>
+      <span style="display:block;min-width:0"><h3>${esc(r.c.name)}</h3>${r.c.country !== r.c.name ? `<div class="country">${esc(r.c.country)}${total > 2 ? ` · lights up ${r.yes + 1 === total ? `ALL ${total}` : `${r.yes + 1} of ${total}`} of you` : ""}</div>` : ""}
+        <span class="duo">${row("you", lead(r.c.hits), "")}${crew.map((m) => row(m.name, lead(m.hits.get(r.c)), "b")).join("")}</span>
         <span class="lit"><b>⏳ when:</b> ${esc(tripWhen(r.c, W))}</span>
         <span class="more">read it →</span></span></button>`;
-  }).join("") : `<p class="lede">Your charts pull in different directions for this vibe, so there is no city that lights you both up strongly. Try another vibe above.</p>`);
-  // her lines in lavender, only the ones behind your shared top five
-  const rel = new Set(top.flatMap((r) => hits.get(r.c).filter((h) => (W[h.key] || 0) > 0 && h.d < 900).map((h) => h.key)));
+  }).join("") : `<p class="lede">Your charts pull in different directions for this vibe, so there is no city that lights you ${total > 2 ? "all" : "both"} up strongly. Try another vibe above.</p>`);
+  // their lines in lavender, only the ones behind the shared top five
   let g = "";
-  for (const l of bestie.lines) { if (!rel.has(keyOf(l))) continue; const d = pathOf(l); for (const o of OFFS) g += `<path d="${d}" ${o ? `transform="translate(${o} 0)"` : ""} fill="none" stroke="#9C72FC" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke" ${l.angle === "IC" || l.angle === "DSC" ? 'stroke-dasharray="2 5"' : ""}/>`; }
+  for (const m of crew) {
+    const rel = new Set(top.flatMap((r) => (m.hits.get(r.c) || []).filter((h) => (W[h.key] || 0) > 0 && h.d < 900).map((h) => h.key)));
+    for (const l of m.lines) { if (!rel.has(keyOf(l))) continue; const d = pathOf(l); for (const o of OFFS) g += `<path d="${d}" ${o ? `transform="translate(${o} 0)"` : ""} fill="none" stroke="#9C72FC" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke" ${l.angle === "IC" || l.angle === "DSC" ? 'stroke-dasharray="2 5"' : ""}/>`; }
+  }
   $("blines").innerHTML = g;
   if (S.trip) renderTab(false);
 }
-function setBestie(chart, name) {
+// list: [{ chart, name }] for everyone she is planning with (empty clears the planner).
+function setCrew(list) {
   $("blines").innerHTML = "";
   root.querySelector(".legend .bl")?.remove();
-  if (!chart) { bestie = null; $("bestieOut").innerHTML = ""; if (S.trip) { S.trip = false; renderTab(false); } return; }
-  const bl = computeLines(chart.julianDay, chart.planets);
-  bestie = { name: name || "your bestie", lines: bl, hits: new Map(cities.map((c) => [c, hitsAt(c.lat, c.lon, bl)])), top: [], vibe: bestie?.vibe || "girlstrip", timing: null };
+  const people = (list || []).filter((x) => x && x.chart).slice(0, CREW_MAX);
+  if (!people.length) { bestie = null; $("bestieOut").innerHTML = ""; if (S.trip) { S.trip = false; renderTab(false); } return; }
+  const crew = people.map(({ chart, name }, i) => {
+    const nm = (name || "").trim() || (people.length > 1 ? `bestie ${i + 1}` : "your bestie");
+    const key = `${nm}|${chart.julianDay}`;
+    let m = crewCache.get(key);
+    if (!m) {
+      const ls = computeLines(chart.julianDay, chart.planets);
+      m = { name: nm, lines: ls, hits: new Map(cities.map((c) => [c, hitsAt(c.lat, c.lon, ls)])), timing: null, planets: chart.planets.filter((p) => PLANETS.includes(p.name)).map((p) => ({ name: p.name, longitude: p.longitude, house: p.house })) };
+      crewCache.set(key, m);
+    }
+    return m;
+  });
+  bestie = { crew, name: joinNames(crew.map((m) => m.name)), top: [], vibe: bestie?.vibe || "girlstrip" };
   bestieRank(); renderBestie();
-  $("blines").style.display = "none";
-  root.querySelector(".legend").insertAdjacentHTML("beforeend", `<span class="bl" hidden><svg width="26" height="8"><line x1="1" y1="4" x2="25" y2="4" stroke="#9C72FC" stroke-width="3" stroke-linecap="round"/></svg>${esc(bestie.name)}'s lines</span>`);
-  const mine = bestie, bp = chart.planets.filter((p) => PLANETS.includes(p.name)).map((p) => ({ name: p.name, longitude: p.longitude, house: p.house }));
-  fetch("/api/power-places", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "timing", planets: bp }), signal })
-    .then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((j) => { if (bestie === mine) { bestie.timing = j; renderBestie(); } }).catch(() => {});
+  $("blines").style.display = S.trip ? "" : "none";
+  root.querySelector(".legend").insertAdjacentHTML("beforeend", `<span class="bl" ${S.trip ? "" : "hidden"}><svg width="26" height="8"><line x1="1" y1="4" x2="25" y2="4" stroke="#9C72FC" stroke-width="3" stroke-linecap="round"/></svg>${crew.length > 1 ? "your people's lines" : `${esc(crew[0].name)}'s lines`}</span>`);
+  const mine = bestie;
+  for (const m of crew) {
+    if (m.timing) continue;
+    fetch("/api/power-places", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "timing", planets: m.planets }), signal })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((j) => { m.timing = j; if (bestie === mine) renderBestie(); }).catch(() => {});
+  }
 }
+const setBestie = (chart, name) => setCrew(chart ? [{ chart, name }] : []);
 $("bestieOut").addEventListener("click", (e) => {
   if (!bestie) return;
   const v = e.target.closest("[data-vibe]");
@@ -935,11 +970,11 @@ $("bestieOut").addEventListener("click", (e) => {
     return;
   }
   const b = e.target.closest("[data-bcity]"); if (!b) return;
-  const c = findCity(b.dataset.bcity), W = SCORES[bestie.vibe], nm = esc(bestie.name);
-  const rows = (hs, who) => hs.filter((h) => h.d < 900 && (W[h.key] || 0) > 0).slice(0, 3).map((h) => { const [lab, cls] = strength(h.d); return `<div class="hitrow"><div class="hithead"><b>${who} · ${lineName(h.key)}</b><span class="strength ${cls}">${lab} · ${km(h.d)}</span></div><p style="font-family:var(--font-poppins),Poppins,sans-serif;font-weight:800;font-size:15px">${esc(READINGS[h.key].nick)}</p><p>${esc(READINGS[h.key].short)}</p></div>`; }).join("");
+  const c = findCity(b.dataset.bcity), W = SCORES[bestie.vibe];
+  const rows = (hs, who) => (hs || []).filter((h) => h.d < 900 && (W[h.key] || 0) > 0).slice(0, 3).map((h) => { const [lab, cls] = strength(h.d); return `<div class="hitrow"><div class="hithead"><b>${esc(who)} · ${lineName(h.key)}</b><span class="strength ${cls}">${lab} · ${km(h.d)}</span></div><p style="font-family:var(--font-poppins),Poppins,sans-serif;font-weight:800;font-size:15px">${esc(READINGS[h.key].nick)}</p><p>${esc(READINGS[h.key].short)}</p></div>`; }).join("") || `<p class="lede" style="margin-top:8px">An easy, neutral place for ${esc(who === "you" ? "you" : who)}, no big lines pulling either way, so the people around them set the vibe.</p>`;
   const lead = c.hits.filter((h) => (W[h.key] || 0) > 0).sort((x, y) => W[y.key] * prox(y.d) - W[x.key] * prox(x.d))[0];
   const prac = `<div class="prac"><div><b>⏳ best time to go together</b><span>${esc(tripWhen(c, W))}</span></div>${lead ? `<div><b>🧳 how long</b><span>${esc(HOW_LONG[lead.line.angle])}</span></div><div><b>🌟 plan it around</b><span>${esc(READINGS[lead.key].use)}</span></div>` : ""}</div>`;
-  openSheet(`<div class="tag">${esc(c.country)} · your trip together</div><h2><span class="holo-text">${esc(c.name)}.</span></h2>${prac}<div class="tag" style="margin-top:22px">what it does for you</div>${rows(c.hits, "you")}<div class="tag" style="margin-top:22px">what it does for ${nm}</div>${rows(bestie.hits.get(c), nm)}`);
+  openSheet(`<div class="tag">${esc(c.country)} · your trip together</div><h2><span class="holo-text">${esc(c.name)}.</span></h2>${prac}<div class="tag" style="margin-top:22px">what it does for you</div>${rows(c.hits, "you")}${bestie.crew.map((m) => `<div class="tag" style="margin-top:22px">what it does for ${esc(m.name)}</div>${rows(m.hits.get(c), m.name)}`).join("")}`);
 });
 
 // ── birthday trip: where to be for her solar return ──
@@ -1096,6 +1131,7 @@ if (!FREE) { renderResult(); renderDecode(); loadTiming(); loadSR(); }
     root.innerHTML = "";
   };
   cleanup.setBestie = setBestie;
+  cleanup.setCrew = setCrew;
   cleanup.bestieSlot = FREE ? null : $("bestieSlot");
   return cleanup;
 }
