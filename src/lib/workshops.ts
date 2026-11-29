@@ -221,8 +221,8 @@ export const WORKSHOPS: Workshop[] = [
     durationMinutes: 90,
     location: "live on zoom, join from here or from the link in your email",
     hasJoinLink: true,
-    hasReplay: false,
-    replayPublishedAt: null,
+    hasReplay: true,
+    replayPublishedAt: "2026-11-29",
     paragraphs: [
       "Your BIGGGG life vision, priced up in actual dollars a month, and your Jupiter expansion blueprint: where luck already flows in YOUR chart.",
       "Then live shadow work with astrotapping™ to clear everything that's been holding you back, and you leave with your Big Life Blueprint for 2027. 💸✨",
