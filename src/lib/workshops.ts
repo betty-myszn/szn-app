@@ -38,6 +38,9 @@ export interface Workshop {
   /** Cover image for the workshop card/carousel (path under /public). Optional; cards fall back to
    *  a gradient when there's no cover yet. */
   coverImage?: string;
+  /** Extra places to go once the replay is up (the class's exercises, its tapping), shown as
+   *  buttons under the new-replay spotlight on the season home. */
+  followUps?: { label: string; href: string }[];
 }
 
 export const WORKSHOPS: Workshop[] = [
@@ -229,6 +232,10 @@ export const WORKSHOPS: Workshop[] = [
     ],
     callout: null,
     coverImage: "/sag-masterclass-cover.jpg",
+    followUps: [
+      { label: "📓 do the exercises", href: "/your-season/embody#masterclass" },
+      { label: "🫶 tapping to go big", href: "/tapping/tapping-to-go-big" },
+    ],
   },
 ];
 

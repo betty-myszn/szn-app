@@ -123,6 +123,21 @@ export default function ReplayHighlight() {
               </span>
             </div>
           </Link>
+          {replay.followUps && replay.followUps.length > 0 && (
+            <div className="flex flex-wrap items-center gap-3 p-5 md:px-10" style={{ border: "var(--border)", borderTop: "none", background: "#fff" }}>
+              <span style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--dark)", marginRight: 4 }}>then keep going:</span>
+              {replay.followUps.map((f) => (
+                <Link
+                  key={f.href}
+                  href={f.href}
+                  className="no-underline"
+                  style={{ fontFamily: poppins, fontSize: 12, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", color: "#fff", background: "var(--dark)", padding: "10px 16px" }}
+                >
+                  {f.label} →
+                </Link>
+              ))}
+            </div>
+          )}
         </div>
       </section>
     );
