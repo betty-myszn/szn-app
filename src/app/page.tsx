@@ -208,6 +208,15 @@ export default function Home() {
             what you get every month
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 14, marginTop: 14 }}>
+            {/* NEW: the astro map, full width so the six monthly tiles still sit in even rows. */}
+            <Link href="/baddie-coven" className="no-underline" style={{ gridColumn: "1 / -1", background: "var(--pink)", border: "var(--border)", boxShadow: "6px 6px 0 var(--dark)", padding: "20px 20px 22px", color: "var(--dark)", display: "block" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
+                <span style={{ fontSize: 24, lineHeight: 1 }}>🌍</span>
+                <span className="holo-sticker" style={{ fontSize: 11 }}>✨ new</span>
+              </div>
+              <div style={{ fontSize: 18, fontWeight: 800, marginTop: 10, lineHeight: 1.25 }}>your astro map</div>
+              <div style={{ fontSize: 15.5, lineHeight: 1.55, marginTop: 6, fontWeight: 600 }}>Where in the world you make money, get famous, fall in love and take the girls&apos; trip, plus your birthday trip and group trips for you and your besties.</div>
+            </Link>
             {[
               ["🕯️", "one live coven circle", "The whole coven gathers live with me, every single month."],
               ["📱", "your personalised platform", "Your season and the astrology of the month, written for YOUR chart and Human Design."],

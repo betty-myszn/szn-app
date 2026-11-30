@@ -157,10 +157,18 @@ const FAQS = [
   ["When can I join?", "Right now, babe! The coven is open until midnight UK on Christmas Eve, and that's the LAST day to lock in the $44 founding price, because it goes up after that and it's not coming back. Our FIRST EVER coven event was the 11/11 manifestation workshop, and the full replay is waiting inside for you the moment you join. 🪄"],
 ];
 
+// 04: the astro map, three things it does beyond the ranked list.
+const ASTRO_MAP = [
+  ["🎂", "your birthday trip", "Where to spend your birthday so the whole year ahead starts in the right place for you."],
+  ["💞", "group trips", "Add up to five besties and it finds the places that light ALL of you up, plus the dates that work for everyone."],
+  ["🗓️", "the right dates", "See when each place switches on for you, so you book the trip in its moment."],
+];
+
 // The offer block: everything in one list, so she never has to piece the membership together.
 const EVERYTHING = [
   "A LIVE workshop with me every month.",
   "Your own personalised astrology platform.",
+  "Your astro map: where in the world you make money, get famous, fall in love and take the girls' trip.",
   "Full + new moon rituals created for YOUR chart.",
   "Astrotapping™ + shadow work exercises.",
   "Private chat rooms to find your new besties.",
@@ -417,9 +425,43 @@ export default function BaddieCovenPage() {
         <Statement>Your inner child, teenage witch and future rich b*tch are ALL invited. ✨</Statement>
       </Section>
 
-      {/* 04 · The philosophy: the soul blueprint. */}
+      {/* 04 · NEW: the astro map, the feature the launch carousel sends people here for. */}
+      <Section bg="#fff">
+        <div className="grid grid-cols-1 md:grid-cols-[1.05fr_0.95fr] gap-12 items-center">
+          <div>
+            <Head n="04" tag="new · your astro map 🌍" title="a map to your" accent="big f*cking life." />
+            <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>Your birth chart laid over the whole world. Pick what you want MORE of, from rich b*tch money and main character energy to fame, a girls&apos; trip or total peace, and your map ranks every place on earth for it, with the why in plain words.</p>
+            <p style={copy}>Plan your holidays, business retreats, girls&apos; trips and your next big international move with your own astrology in mind. THE POSSIBILITIESSSS.</p>
+            <div className="grid gap-3" style={{ marginTop: 22 }}>
+              {ASTRO_MAP.map(([e, t, b]) => (
+                <div key={t} className="flex items-start gap-4" style={{ ...card, padding: "16px 18px", boxShadow: "5px 5px 0 var(--dark)" }}>
+                  <FoilEmoji e={e} />
+                  <div>
+                    <div style={{ fontFamily: pp, fontSize: 17, fontWeight: 800, lineHeight: 1.2 }}>{t}</div>
+                    <p style={{ ...copy, fontSize: 15, lineHeight: 1.55, margin: "4px 0 0" }}>{b}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div style={{ position: "relative", paddingBottom: "34%" }}>
+            <div style={{ width: "74%", marginLeft: "auto" }}>
+              <Pic src="/coven/astro-map-picker.jpg" ratio="780 / 1089" label="✨ new in the coven" />
+            </div>
+            <div style={{ position: "absolute", left: 0, bottom: 0, width: "58%", transform: "rotate(-3deg)", zIndex: 6 }}>
+              <div className="holo-edge" style={{ border: "var(--border)", borderRadius: 18, overflow: "hidden", background: "#fff", boxShadow: "8px 8px 0 var(--dark)" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/coven/astro-map-lines.jpg" alt="An astro map with money lines running through Santa Teresa and the Whitsundays" style={{ width: "100%", display: "block" }} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <Statement>The world is your playground, b*tch. 💖</Statement>
+      </Section>
+
+      {/* 05 · The philosophy: the soul blueprint. */}
       <Section bg="var(--dark)" ink="#fff">
-        <Head n="04" tag="the bad b*tch coven philosophy" title="your soul blueprint is the" accent="assignment." />
+        <Head n="05" tag="the bad b*tch coven philosophy" title="your soul blueprint is the" accent="assignment." />
         <p style={{ ...copy, marginTop: 24, fontSize: 18, fontWeight: 700, maxWidth: 820 }}>We&apos;re bringing together astrology, Human Design, manifestation, shadow work, creativity, witchcraft and a fabulous community of women to help you discover your unique soul blueprint and become MORE of who you truly are.</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4" style={{ marginTop: 26 }}>
           {BLUEPRINT.map(([t, b]) => (
@@ -434,13 +476,13 @@ export default function BaddieCovenPage() {
 
       {/* 05 · The six pillars, one tabbed panel. */}
       <Section bg="#fff">
-        <Head n="05" tag="inside the coven 🪄" title="choose what you" accent="need, baddie." />
+        <Head n="06" tag="inside the coven 🪄" title="choose what you" accent="need, baddie." />
         <CovenExplorer items={PILLARS} />
       </Section>
 
       {/* 06 · What a month inside holds. */}
       <Section bg="var(--lav-light)">
-        <Head n="06" tag="every month inside" title="your monthly" accent="dose of magic." />
+        <Head n="07" tag="every month inside" title="your monthly" accent="dose of magic." />
         {/* The first big event, now a replay inside the coven (workshop ran 11 Nov). */}
         <div className="holo-edge grid grid-cols-1 md:grid-cols-[auto_1fr] gap-6 items-center" style={{ ...card, marginTop: 30, padding: "26px 28px", background: "var(--dark)", color: "#fff", boxShadow: "8px 8px 0 var(--pink)", position: "relative" }}>
           <div className="hd-foil" style={{ position: "relative", border: "var(--border)", borderRadius: 18, padding: "16px 22px", textAlign: "center", color: "var(--dark)", transform: "rotate(-3deg)", boxShadow: "4px 4px 0 #fff", justifySelf: "start" }}>
@@ -483,7 +525,7 @@ export default function BaddieCovenPage() {
         <div className="grid grid-cols-1 md:grid-cols-[0.85fr_1.15fr] gap-10 items-center">
           <Pic src={PICS.people} label="🪩 your people" />
           <div>
-            <Head n="07" tag="sisterhood" title="find your" accent="new bffs." />
+            <Head n="08" tag="sisterhood" title="find your" accent="new bffs." />
             <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>Imagine being able to tell a group of women that you&apos;ve just manifested a new client, pulled the Tower card three times in a week, booked a solo adventure or decided to completely reinvent your life.</p>
             <p style={copy}>They celebrate with you, share their own experiences and encourage you to keep going.</p>
             <p style={copy}>The Bad B*tch Coven is a place for conversations, creativity, laughter, connection and women who genuinely want to see each other happy.</p>
@@ -516,7 +558,7 @@ export default function BaddieCovenPage() {
 
       {/* 08 · The checklist. */}
       <Section bg="#fff">
-        <Head n="08" tag="you'll fit right in if" title="this coven has your name written" accent="ALL over it." />
+        <Head n="09" tag="you'll fit right in if" title="this coven has your name written" accent="ALL over it." />
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3" style={{ marginTop: 32 }}>
           {FIT.map((f) => {
             const [emoji, ...rest] = f.split(" ");
@@ -539,7 +581,7 @@ export default function BaddieCovenPage() {
         <div className="grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] gap-10 items-center">
           <Pic src={PICS.betty} label="🔮 your head witch" />
           <div>
-            <Head n="09" tag="meet your head witch" title="hi, i'm" accent="betty. 🔮" />
+            <Head n="10" tag="meet your head witch" title="hi, i'm" accent="betty. 🔮" />
             <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>I&apos;ve spent nearly two decades obsessed with astrology, manifestation, shadow work and the deliciously witchy art of becoming yourself, and I&apos;ve written two published books about it along the way.</p>
             <p style={copy}>The biggest project I&apos;ve ever worked on wasn&apos;t my business. It was me. I spent years rebuilding my self-worth from the ground up, learning to love myself, building confidence, creating a business and healing things I didn&apos;t even know were broken.</p>
             <p style={copy}>Now my whole mission is helping women become more powerful, more prosperous and more FREE, using their astrology, their Human Design and a whole lot of magic, and the Bad B*tch Coven is where I get to do that with alllll of you at once.</p>
@@ -555,7 +597,7 @@ export default function BaddieCovenPage() {
 
       {/* 10 · Proof, clearly labelled as coming from MY SZN, not the coven. */}
       <Section bg="#fff">
-        <Head n="10" tag="real women, real results" title="the magic is" accent="already happening." />
+        <Head n="11" tag="real women, real results" title="the magic is" accent="already happening." />
         <p style={{ ...copy, marginTop: 20, maxWidth: 760 }}>These are from women inside MY SZN, my membership and coaching programmes, so think of them as a little taste of what happens when women start working with their blueprint.</p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginTop: 24 }}>
           {QUOTES.map((id) => MEMBER_QUOTES[id]).filter(Boolean).map((q) => (
@@ -575,7 +617,7 @@ export default function BaddieCovenPage() {
       <Section bg="var(--pink-light)">
         <div className="grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] gap-10 items-start">
           <div>
-            <Head n="11" tag="faqs" title="a few witchy" accent="details." />
+            <Head n="12" tag="faqs" title="a few witchy" accent="details." />
           </div>
           <div className="grid gap-3">
             {FAQS.map(([q, a]) => (
