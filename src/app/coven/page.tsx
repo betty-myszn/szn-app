@@ -176,9 +176,14 @@ export default function CovenHomePage() {
                   <div style={{ fontSize: 15, lineHeight: 1.45, fontWeight: 600, marginTop: 6 }}>30 days of breaking through limiting beliefs, receiving MORE and taking BOLD action. Your small-life era is officially over, baddieeee.</div>
                 </Link>
                 <div style={{ background: "#fff", borderRadius: 18, padding: "16px 20px", border: "var(--border)", boxShadow: "5px 5px 0 var(--dark)" }}>
-                  <div style={{ fontFamily: pp, fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>💖 live on zoom · sunday 29th of november, 7pm uk</div>
-                  <div className="display" style={{ fontSize: "clamp(22px, 2.6vw, 28px)", lineHeight: 1.05, marginTop: 4 }}>the sag szn masterclass: big dreams, biiiiigggg $$$ and big life</div>
-                  <div style={{ fontSize: 15, lineHeight: 1.45, fontWeight: 600, marginTop: 6 }}>Your BIGGGG life vision, your Jupiter blueprint and live shadow work to clear what&apos;s been holding you back.</div>
+                  <div style={{ fontFamily: pp, fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>🎬 the replay is up · plus the exercises + the tapping</div>
+                  <Link href="/events/replays#coven-sag-masterclass" className="no-underline display" style={{ display: "block", fontSize: "clamp(22px, 2.6vw, 28px)", lineHeight: 1.05, marginTop: 4, color: "var(--dark)" }}>the sag szn masterclass: big dreams, biiiiigggg $$$ and big life →</Link>
+                  <div style={{ fontSize: 15, lineHeight: 1.45, fontWeight: 600, marginTop: 6 }}>Missed it, or want to go again? Press play, then do every exercise from the night in your own time and tap it out with me.</div>
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 12 }}>
+                    <Link href="/events/replays#coven-sag-masterclass" className="no-underline" style={{ background: "var(--pink)", color: "#fff", borderRadius: 999, padding: "8px 14px", fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" }}>▶ watch the replay</Link>
+                    <Link href="/your-season/embody#masterclass" className="no-underline" style={{ background: "var(--dark)", color: "#fff", borderRadius: 999, padding: "8px 14px", fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" }}>📓 do the exercises</Link>
+                    <Link href="/tapping/tapping-to-go-big" className="no-underline" style={{ background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 999, padding: "8px 14px", fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" }}>🫶 tapping to go big</Link>
+                  </div>
                 </div>
                 <Link href="/dashboard" className="no-underline" style={{ fontFamily: pp, fontSize: 13, fontWeight: 800, textDecoration: "underline", color: "var(--dark)", marginTop: 4 }}>🪐 open your sagittarius szn, written for your chart →</Link>
               </div>

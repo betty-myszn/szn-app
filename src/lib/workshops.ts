@@ -224,11 +224,11 @@ export const WORKSHOPS: Workshop[] = [
     hasReplay: true,
     replayPublishedAt: "2026-11-29",
     paragraphs: [
-      "Your BIGGGG life vision, priced up in actual dollars a month, and your Jupiter expansion blueprint: where luck already flows in YOUR chart.",
+      "Your BIGGGG life vision written out uncensored, every house Sagittarius touches in YOUR chart and your Jupiter: where luck already flows for you.",
       "Then live shadow work with astrotapping™ to clear everything that's been holding you back, and you leave with your Big Life Blueprint for 2027. 💸✨",
     ],
     callout: null,
-    coverImage: "/sagittarius-unicorn.webp",
+    coverImage: "/sag-masterclass-cover.jpg",
   },
 ];
 
