@@ -148,9 +148,9 @@ export const OFFERS: Record<OfferSlug, Offer> = {
   "sag-workshop": {
     slug: "sag-workshop",
     emoji: "♐",
-    name: "The Free Sag SZN Workshop",
+    name: "The Free Sag Baddies Workshop",
     href: "/sag-workshop",
-    line: "a free live Sagittarius season workshop with Betty, Sunday 6th of December",
+    line: "a free live workshop for every Sag placement with Betty, Sunday 6th of December",
     price: null,
     brevoEnv: "BREVO_LIST_SAG_WORKSHOP",
     brevoList: 0,

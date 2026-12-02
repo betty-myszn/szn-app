@@ -101,11 +101,11 @@ const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]
     ],
   },
   "sag-workshop": {
-    subject: "Your spot is saved for the Free Sag SZN Workshop ♐ Sunday 6th of December",
-    heading: "your big life starts sunday",
+    subject: "Your spot is saved, Sag baddie ♐ Free workshop, Sunday 6th of December",
+    heading: "sag baddie, this one's for you",
     body: [
-      "You just saved your spot for my free Sagittarius season workshop on Sunday 6th of December, and I am SOOOO excited to have you there, because Sag SZN is the luckiest, most expansive time of the whole year to decide how big you want your life to get.",
-      "We're finding where Sagittarius lives in your birth chart, reading Jupiter (your luck planet), clearing the belief that keeps your big dream on hold and writing your big life vision for 2027 together, live.",
+      "You just saved your spot for my free workshop for Sag baddies on Sunday 6th of December, and I am SOOOO excited to have you there, whatever Sagittarius placement brought you to me.",
+      "We're looking at your Sagittarius shadow, what you actually need to create a BIG life, then doing live hypnosis to reprogram you, so you can step into your bad b*tch life for real. Find somewhere comfy where you won't be disturbed.",
       "We go live on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York, 11:30pm UK and 10:30am Monday in Sydney. Your joining link comes to this inbox before we start, so keep an eye out for me.",
     ],
   },

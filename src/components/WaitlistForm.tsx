@@ -54,7 +54,7 @@ const CONFIRM: Record<OfferSlug, { title: string; body: string }> = {
   },
   "sag-workshop": {
     title: "YESSS, your spot is saved ♐",
-    body: "See you on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York or 11:30pm UK, babe. Your joining link is on its way to your inbox, so bring a notebook and your biggest, wildest dream.",
+    body: "See you on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York or 11:30pm UK, babe. Your joining link is on its way to your inbox, so find somewhere comfy for the hypnosis, Sag baddie.",
   },
 };
 
