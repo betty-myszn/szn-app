@@ -6,7 +6,7 @@
 // Prices are Betty's confirmed numbers only. Nothing here invents dates, locations or availability:
 // every upcoming offer is waitlist-only until she says it's launching.
 
-export type OfferSlug = "mastermind" | "rich-btch-rising" | "rich-btch-rising-programme" | "bad-btch-report" | "baddie-coven" | "baddie-coven-la" | "baddie-coven-nyc" | "retreat" | "book" | "money-workshop";
+export type OfferSlug = "mastermind" | "rich-btch-rising" | "rich-btch-rising-programme" | "bad-btch-report" | "baddie-coven" | "baddie-coven-la" | "baddie-coven-nyc" | "retreat" | "book" | "money-workshop" | "sag-workshop";
 
 export interface Offer {
   slug: OfferSlug;
@@ -141,6 +141,19 @@ export const OFFERS: Record<OfferSlug, Offer> = {
     price: null,
     brevoEnv: "BREVO_LIST_MONEY_WORKSHOP",
     brevoList: 32,
+    cta: "save my free spot",
+  },
+  // The free live Sag SZN workshop, Sunday 6th of December 2026, 5:30pm Mexico City. A one-off free
+  // sales workshop, so it stays out of the OfferCards grid; signups land on Solstral (no Brevo list).
+  "sag-workshop": {
+    slug: "sag-workshop",
+    emoji: "♐",
+    name: "The Free Sag SZN Workshop",
+    href: "/sag-workshop",
+    line: "a free live Sagittarius season workshop with Betty, Sunday 6th of December",
+    price: null,
+    brevoEnv: "BREVO_LIST_SAG_WORKSHOP",
+    brevoList: 0,
     cta: "save my free spot",
   },
 };

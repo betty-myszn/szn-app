@@ -160,6 +160,36 @@ export const EVENTS: CosmicEvent[] = [
     cta: "JOIN THE COVEN 🪄",
     collectsBirth: false,
   },
+  // The free Sag SZN workshop has its own page and signup at /sag-workshop (waitlist offer
+  // "sag-workshop"). 5:30pm Mexico City (UTC-6) = 23:30 UTC on Sun 6 Dec 2026.
+  {
+    slug: "sag-workshop",
+    href: "/sag-workshop",
+    title: "The Free Sag SZN Workshop",
+    subtitle: "Your Big Life Starts Here",
+    edition: "Sagittarius SZN",
+    badge: "Free Live Sag SZN Workshop",
+    kind: "class",
+    status: "published",
+    dateLabel: "Sunday 6 December 2026 · 3:30pm LA",
+    startsAt: "2026-12-06T23:30:00Z",
+    localTimes: [
+      "🇺🇸 Los Angeles: Sun 6 Dec, 3:30pm",
+      "🇲🇽 Mexico City: Sun 6 Dec, 5:30pm",
+      "🇺🇸 New York: Sun 6 Dec, 6:30pm",
+      "🇬🇧 UK: Sun 6 Dec, 11:30pm",
+      "🇦🇺 Sydney: Mon 7 Dec, 10:30am",
+    ],
+    price: 0,
+    format: "Live online workshop + big life vision exercise",
+    image: "/sagittarius-unicorn.webp",
+    imageAlt: "A pink-maned unicorn with the Sagittarius glyph on her hip",
+    imagePosition: "50% 30%",
+    shortDescription:
+      "Where you're built to go BIG in your birth chart, Jupiter your luck planet, your 2027 lucky zone and a live exercise to write your big life vision for 2027.",
+    cta: "SAVE MY FREE SPOT ♐",
+    collectsBirth: true,
+  },
   // The free money workshop has its own page and signup at /money-workshop (waitlist offer
   // "money-workshop"); this entry just lists it on /events. 6pm UK = 18:00 GMT on 15 Nov 2026.
   {

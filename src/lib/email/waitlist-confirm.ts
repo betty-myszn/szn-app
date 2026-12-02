@@ -100,6 +100,15 @@ const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]
       "We go live on Sunday 15 November at 6pm UK, 1pm New York, 10am LA and 5am Monday in Sydney. Your joining link comes to this inbox before we start, so keep an eye out for me.",
     ],
   },
+  "sag-workshop": {
+    subject: "Your spot is saved for the Free Sag SZN Workshop ♐ Sunday 6th of December",
+    heading: "your big life starts sunday",
+    body: [
+      "You just saved your spot for my free Sagittarius season workshop on Sunday 6th of December, and I am SOOOO excited to have you there, because Sag SZN is the luckiest, most expansive time of the whole year to decide how big you want your life to get.",
+      "We're finding where Sagittarius lives in your birth chart, reading Jupiter (your luck planet), clearing the belief that keeps your big dream on hold and writing your big life vision for 2027 together, live.",
+      "We go live on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York, 11:30pm UK and 10:30am Monday in Sydney. Your joining link comes to this inbox before we start, so keep an eye out for me.",
+    ],
+  },
 };
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
