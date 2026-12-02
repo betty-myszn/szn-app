@@ -58,6 +58,7 @@ const FIT = [
 const FAQS = [
   ["Is it really free?", "Totally free, babe. Save your spot with your details and your joining link comes straight to your inbox."],
   ["What time is it?", `Sunday 6th of December at ${TIMES}. Your joining link comes by email before we go live.`],
+  ["Will there be a replay?", "Yes, babe. Save your spot and the replay comes to your inbox after we go live, so you won't miss a thing even if you can't make it on Sunday."],
   ["Do I need Sag placements?", "Sagittarius suns, moons, risings and stelliums, this is your workshop, and anybody who wants to tap into that big Jupiter energy is sooo welcome too."],
   ["How do I know if I have Sag placements?", "Grab your free birth chart on MY SZN. It takes seconds, and it shows every sign your planets are in, so you can see your Sag placements before Sunday."],
   ["What happens in the hypnosis?", "I guide you into a deeply relaxed state and talk you through new beliefs about yourself and your life. You stay aware and in control the whole time, so just find somewhere comfy where you won't be disturbed (and please not while driving, babe)."],
