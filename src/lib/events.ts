@@ -166,7 +166,7 @@ export const EVENTS: CosmicEvent[] = [
     slug: "sag-workshop",
     href: "/sag-workshop",
     title: "The Free Sag Baddies Workshop",
-    subtitle: "Sag Baddies, This One's For You",
+    subtitle: "Calling All Sagi Baddies",
     edition: "Sagittarius SZN",
     badge: "Free Live Sag SZN Workshop",
     kind: "class",
@@ -186,7 +186,7 @@ export const EVENTS: CosmicEvent[] = [
     imageAlt: "A pink-maned unicorn with the Sagittarius glyph on her hip",
     imagePosition: "50% 30%",
     shortDescription:
-      "For every Sag placement: your Sagittarius shadow, what you need to create a BIG life and live hypnosis to reprogram you into your bad b*tch life.",
+      "A free manifestation workshop on how to create your best f*cking life: bigger dreams, more money, more freedom, identity shifts, shadow work and live hypnosis.",
     cta: "SAVE MY FREE SPOT ♐",
     collectsBirth: true,
   },

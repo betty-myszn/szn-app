@@ -9,12 +9,12 @@ import { OfferHero, Band, WaitlistBand, HeroArt } from "@/components/Offer";
 // LA, 6:30pm New York, 11:30pm UK, 10:30am Monday in Sydney.
 
 export const metadata: Metadata = {
-  title: "The Free Sag Baddies Workshop with Betty, Sunday 6th of December",
+  title: "Calling All Sagi Baddies: Free Manifestation Workshop with Betty, Sunday 6th of December",
   description:
-    "A free live workshop for anyone with Sagittarius placements, with Betty Andrews on Sunday 6th of December at 3:30pm LA / 6:30pm New York / 11:30pm UK: your Sag shadow, what you need to create a BIG life and a live hypnosis session to step into your bad b*tch life. Save your free spot.",
+    "A free live manifestation workshop for Sagittarius suns, moons, risings, stelliums and anyone who wants big Jupiter energy, with Betty Andrews on Sunday 6th of December at 3:30pm LA / 6:30pm New York / 11:30pm UK: bigger dreams, more money, more freedom, identity shifts and live hypnosis. Save your free spot.",
   alternates: { canonical: "/sag-workshop" },
   openGraph: {
-    title: "Sag baddies, this one's for you ♐ Free workshop, Sunday 6th of December",
+    title: "Calling all Sagi baddies 🏹 Free manifestation workshop, Sunday 6th of December",
     description: "A free live workshop for every Sag placement, with Betty. Save your spot.",
     url: "/sag-workshop",
     type: "website",
@@ -28,36 +28,37 @@ const TIMES = "3:30pm LA · 5:30pm Mexico City · 6:30pm New York · 11:30pm UK 
 
 // What we cover live. Each card does its own job, so no two read alike.
 const COVER = [
-  ["♐", "Your Sag placements, decoded", "A Sag sun wants freedom in who she IS, a Sag Venus wants it in love and a Sag Mars chases it in everything she goes after. We read what your Sagittarius placement means for you specifically, so you finally get why you're built the way you are."],
-  ["🖤", "Your Sagittarius shadow", "The restlessness, the bolting the second something gets too real, the big plans you abandon halfway through and the habit of saying yes to everything except the dream that actually scares you. We get honest about how your Sag shadow shows up, with love."],
-  ["🍀", "What you need for a BIG life", "Sagittarius is ruled by Jupiter, the planet of luck and expansion, so you need freedom, adventure, meaning and room to grow to feel alive. We name exactly what yours needs, so you stop trying to squeeze a huge spirit into a tiny life."],
-  ["🌀", "Live hypnosis to reprogram you", "Then we go under. A guided hypnosis session, live, to reprogram the subconscious beliefs that keep you playing small, so the bigger version of you becomes your normal instead of a someday fantasy."],
-  ["👑", "Step into your bad b*tch life", "We finish by stepping into her: the Sag baddie living the big, free, abundant life she came here for, with your next moves clear before Sag SZN ends."],
+  ["🏹", "Bigger dreams", "Sagittarius season is the universe handing you permission to dream waaaay bigger, so we stop limiting your future based on your past and write the vision you've been too polite to say out loud."],
+  ["💸", "More money", "Sagittarius is ruled by Jupiter, the planet of abundance, so we look at how to let more money in and stop flinching every time you ask for it."],
+  ["✈️", "More freedom + adventure", "The trips, the moves, the life that doesn't need anybody's permission. We get clear on the freedom you're craving and how to start building it now."],
+  ["🦋", "Identity shifts", "Your next life needs a next-level you, so we work on becoming her: how she thinks, what she says yes to and what she's sooo done tolerating."],
+  ["🖤", "Your Sagittarius shadow", "The restlessness, the bolting the second something gets real and the big plans you abandon halfway through. We get honest about what's been holding you back, with love."],
+  ["🌀", "Live hypnosis", "Then we go under: a guided hypnosis session, live, to reprogram the beliefs that keep you playing small, so you can step into your bad b*tch life for real."],
 ];
 
 // What she walks away with.
 const GET = [
-  ["Your Sag placements, explained", "What your Sagittarius sun, moon, rising, Venus, Mars or Mercury means for your life, in plain English."],
-  ["Your shadow, named", "The exact pattern that's been keeping your big dream on hold, so you can see it coming next time."],
-  ["Your big life needs", "What your chart says you need to feel free, lucky and fully alive."],
-  ["A live hypnosis session", "To reprogram your subconscious for the bigger life, done together, live."],
-  ["Your free birth chart", "On MY SZN, so you can see every Sag placement you have and follow along."],
-  ["Your Sag baddie crew", "Live with me and a room full of Sag baddies who want BIG lives too."],
+  ["Your big dream, out loud", "A vision for 2027 that's actually as big as you are."],
+  ["Your money mindset shift", "A new relationship with receiving, starting Sunday night."],
+  ["Your shadow, named", "The exact pattern that's been keeping your best life on hold."],
+  ["A live hypnosis session", "To reprogram your subconscious for the bigger life, done together."],
+  ["Your free birth chart", "On MY SZN, so you can see your Sag placements and your Jupiter."],
+  ["Your Sagi baddie crew", "Live with me and a room full of women going into 2027 with AUDACITYYYYY."],
 ];
 
 // She should see herself in at least three of these.
 const FIT = [
-  "You've got Sagittarius somewhere in your chart and you've always felt too big for the life you're in.",
-  "You get bored, restless or itchy the moment life feels too small, safe or predictable.",
-  "You start things with SO much fire, then lose interest before they're finished.",
-  "You know you're meant for more freedom, more adventure and waaaay more abundance.",
-  "You're ready to reprogram the beliefs that keep you small and walk into your bad b*tch life.",
+  "You're a Sag sun, moon, rising or stellium, or you just want that big Jupiter energy in your life.",
+  "You want bigger dreams, more money, more freedom and a LOT more adventure.",
+  "You keep limiting what's possible for your future based on what happened in your past.",
+  "You're ready to go after everything you desire instead of waiting for perfect timing.",
+  "You want to walk into 2027 with AUDACITYYYYY.",
 ];
 
 const FAQS = [
   ["Is it really free?", "Totally free, babe. Save your spot with your details and your joining link comes straight to your inbox."],
   ["What time is it?", `Sunday 6th of December at ${TIMES}. Your joining link comes by email before we go live.`],
-  ["Which Sag placements count?", "All of them. Sag sun, moon, rising, Venus, Mars, Mercury, a whole stellium, whatever you've got. If Sagittarius is anywhere in your big three or your personal planets, this workshop is for you."],
+  ["Do I need Sag placements?", "Sagittarius suns, moons, risings and stelliums, this is your workshop, and anybody who wants to tap into that big Jupiter energy is sooo welcome too."],
   ["How do I know if I have Sag placements?", "Grab your free birth chart on MY SZN. It takes seconds, and it shows every sign your planets are in, so you can see your Sag placements before Sunday."],
   ["What happens in the hypnosis?", "I guide you into a deeply relaxed state and talk you through new beliefs about yourself and your life. You stay aware and in control the whole time, so just find somewhere comfy where you won't be disturbed (and please not while driving, babe)."],
   ["Why do you ask for my birth details?", "So I can show you where your Sagittarius placements sit in YOUR chart. They're stored privately and never shown anywhere public."],
@@ -73,15 +74,15 @@ export default function SagWorkshopPage() {
         offer="sag-workshop"
         art={<HeroArt src="/sagittarius-unicorn.webp" />}
         tone="pink"
-        kicker="free live workshop · sunday 6th of december"
-        title="sag baddies,"
-        accent="this one's for you."
+        kicker="free manifestation workshop · sunday 6th of december"
+        title="calling all sagi"
+        accent="baddiesssss. 🏹"
         intro={
           <>
-            <p style={{ margin: "0 0 12px" }}>Sag sun, Sag moon, Sag rising, Sag Venus, Sag Mars, whatever Sagittarius placement you&apos;ve got, this is the workshop made just for you, right in the middle of your season.</p>
-            <p style={{ margin: 0, fontWeight: 500 }}>We&apos;re looking at your Sagittarius shadow, what you actually need to create a BIG life, then doing live hypnosis to reprogram you, so you can step into your bad b*tch life for real.</p>
+            <p style={{ margin: "0 0 12px" }}>Sagittarius suns, moons, risings, stelliums and anyone who wants to tap into that big Jupiter energy, this one is for YOU.</p>
+            <p style={{ margin: 0, fontWeight: 500 }}>I&apos;m hosting a FREE manifestation workshop this Sunday on how to create your best f*cking life: bigger dreams, more money, more freedom, more adventure, identity shifts, shadow work and live hypnosis to reprogram you into your bad b*tch life.</p>
             <div className="flex flex-wrap gap-3" style={{ marginTop: 20 }}>
-              {["✨ 100% free", "♐ every sag placement", "🌀 live hypnosis", "💻 live online"].map((t) => (
+              {["✨ 100% free", "🏹 sagi baddies", "🪐 big jupiter energy", "🌀 live hypnosis", "💻 live online"].map((t) => (
                 <span key={t} className="holo-sticker">{t}</span>
               ))}
             </div>
@@ -93,14 +94,14 @@ export default function SagWorkshopPage() {
         }
       />
 
-      <Band tag="sound familiar" title="you were born for a big life," accent="you can feel it.">
-        <p>Sagittarius energy is the biggest in the zodiac: the wanderer, the truth-teller, the one who wants to see the whole world and feel EVERYTHING, so a small, careful life was never going to fit you.</p>
-        <p>Somewhere along the way you learned to shrink that fire to keep everybody comfortable, or you kept chasing the next exciting thing so you never had to sit with what you really want.</p>
-        <p><strong>On Sunday we look at that shadow, find what your chart says you need and reprogram you, live, for the big life you came here for.</strong></p>
+      <Band tag="sag szn is calling" title="we're going into 2027" accent="with AUDACITYYYYY.">
+        <p>Sagittarius season is an invitation to expand your vision of what&apos;s possible for you and stop putting limits on your future based on your past.</p>
+        <p>You already know there&apos;s a bigger life out there with your name on it, with more money, more freedom and way more adventure in it, and Sunday is where you start going after every single thing you desire.</p>
+        <p><strong>Come create your best f*cking life with me.</strong></p>
       </Band>
 
-      <Band tone="lav" wide tag="what we get into" title="sunday is all" accent="sag baddie magic.">
-        <p>Everything your Sagittarius placements mean for you, read straight from your own birth chart.</p>
+      <Band tone="lav" wide tag="what we get into" title="here's what" accent="we're talking.">
+        <p>Big Jupiter energy, pointed straight at your life.</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" style={{ marginTop: 26 }}>
           {COVER.map(([e, t, b]) => (
             <div key={t} className="holo-edge" style={card}>
@@ -137,7 +138,7 @@ export default function SagWorkshopPage() {
         </div>
       </Band>
 
-      <Band tone="pinkLight" tag="find your sag placements" title="get your birth chart," accent="free.">
+      <Band tone="pinkLight" tag="find your sagi placements" title="get your birth chart," accent="free.">
         <p>Not sure where your Sagittarius placements are? Your free birth chart shows every sign your planets sit in, so you can spot your Sag sun, moon, rising, Venus or Mars before Sunday and follow along with your own chart.</p>
         <p>Pop in your birth date, time and place and your full birth chart is yours in seconds, totally free, right here on MY SZN.</p>
         <Link href="/chart" className="no-underline" style={{ display: "inline-block", marginTop: 10, background: "var(--dark)", color: "#fff", fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", padding: "20px 34px" }}>get my free birth chart</Link>
@@ -162,10 +163,10 @@ export default function SagWorkshopPage() {
           <>
             <p style={{ margin: "0 0 14px", color: "#fff", fontWeight: 800 }}>Sunday 6th of December, 3:30pm LA, 5:30pm Mexico City, 6:30pm New York, 11:30pm UK. Live online and totally free.</p>
             <p style={{ margin: "0 0 14px" }}>Pop your details in and your joining link comes straight to your inbox before we go live.</p>
-            <p style={{ margin: 0, fontFamily: pp, fontWeight: 800, color: "#fff" }}>See you Sunday, Sag baddie. 💜</p>
+            <p style={{ margin: 0, fontFamily: pp, fontWeight: 800, color: "#fff" }}>See you Sunday, Sagi baddie. 🏹</p>
           </>
         }
-        question="Which Sag placements do you have, and what's the big life you're ready for?"
+        question="What does your best f*cking life look like?"
       />
     </>
   );

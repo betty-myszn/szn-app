@@ -19,7 +19,7 @@ const PALETTE: Record<OfferSlug | "reports", { bg: string; ink: string; accent: 
   retreat: { bg: "#FF2D87", ink: "#1a1a1a", accent: "#ffffff", kicker: "in real life", tagline: "all of you, in real life" },
   book: { bg: "#E8DFFE", ink: "#1a1a1a", accent: "#FF2D87", kicker: "out now on amazon", tagline: "becoming her, in print" },
   "money-workshop": { bg: "#1a1a1a", ink: "#ffffff", accent: "#FF2D87", kicker: "free live workshop, sun 15 nov, 6pm uk", tagline: "your money era starts sunday" },
-  "sag-workshop": { bg: "#FF2D87", ink: "#1a1a1a", accent: "#ffffff", kicker: "free live workshop, sun 6 dec", tagline: "sag baddies, this one's for you" },
+  "sag-workshop": { bg: "#FF2D87", ink: "#1a1a1a", accent: "#ffffff", kicker: "free live workshop, sun 6 dec", tagline: "calling all sagi baddies" },
   reports: { bg: "#C8B4F8", ink: "#1a1a1a", accent: "#FF2D87", kicker: "personalised astrology reports", tagline: "your chart, in writing" },
 };
 

@@ -102,10 +102,10 @@ const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]
   },
   "sag-workshop": {
     subject: "Your spot is saved, Sag baddie ♐ Free workshop, Sunday 6th of December",
-    heading: "sag baddie, this one's for you",
+    heading: "calling all sagi baddies",
     body: [
-      "You just saved your spot for my free workshop for Sag baddies on Sunday 6th of December, and I am SOOOO excited to have you there, whatever Sagittarius placement brought you to me.",
-      "We're looking at your Sagittarius shadow, what you actually need to create a BIG life, then doing live hypnosis to reprogram you, so you can step into your bad b*tch life for real. Find somewhere comfy where you won't be disturbed.",
+      "You just saved your spot for my FREE manifestation workshop on Sunday 6th of December, and I am SOOOO excited to have you there, because we're going into 2027 with AUDACITYYYYY.",
+      "We're talking bigger dreams, more money, more freedom, more adventure and identity shifts, looking at your Sagittarius shadow, then doing live hypnosis to reprogram you, so you can step into your bad b*tch life for real. Find somewhere comfy where you won't be disturbed.",
       "We go live on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York, 11:30pm UK and 10:30am Monday in Sydney. Your joining link comes to this inbox before we start, so keep an eye out for me.",
     ],
   },
