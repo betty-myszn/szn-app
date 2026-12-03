@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { OfferHero, Band, WaitlistBand, HeroArt } from "@/components/Offer";
+import FreeEventUpsells from "@/components/FreeEventUpsells";
 
 // The free Sagittarius baddies workshop: a free live online workshop on Sunday 6th of December 2026, a
 // sales workshop for the coven, for anyone with a Sagittarius placement (Betty, 2 Dec: Sag shadow, what
@@ -144,6 +145,8 @@ export default function SagWorkshopPage() {
         <p>Pop in your birth date, time and place and your full birth chart is yours in seconds, totally free, right here on MY SZN.</p>
         <Link href="/chart" className="no-underline" style={{ display: "inline-block", marginTop: 10, background: "var(--dark)", color: "#fff", fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", padding: "20px 34px" }}>get my free birth chart</Link>
       </Band>
+
+      <FreeEventUpsells />
 
       <Band wide tag="faqs" title="the little" accent="details.">
         <div className="grid gap-3" style={{ marginTop: 26, maxWidth: 820 }}>
