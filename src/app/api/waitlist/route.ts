@@ -86,9 +86,11 @@ export async function POST(request: NextRequest) {
       birth_time_approximate: birth.birthTimeApproximate, birth_place: birth.place || null, birth_location: birth.location,
     } : {}),
   });
+  // A failed insert never blocks her: she's already on the Solstral list, so she still gets the
+  // confirmation and her joining link. (A stale offer check in the database silently rejected every
+  // new waitlist from 8 Nov to 3 Dec 2026, showing "Something glitched" to real signups.)
   if (error && error.code !== "23505") {
-    console.error("waitlist: insert failed", error.message, { offer });
-    return NextResponse.json({ error: "Something glitched, try again in a sec" }, { status: 500 });
+    console.error("waitlist: insert failed (signup kept in Solstral)", error.message, { offer, email });
   }
   // First signup only (a duplicate returned above, and a 23505 race means another request already
   // sent it). Never blocks the confirmation on screen: a failed send is logged, not surfaced.
