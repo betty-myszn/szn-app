@@ -7,7 +7,9 @@ import { SITE_URL } from "@/lib/site";
 // anyone building six automations in Brevo first. Voice rules: "Hiii my love", b*tch always
 // censored, no em dashes, no rhetorical questions, no invented dates or prices.
 
-const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]; image?: { src: string; alt: string } }> = {
+// cta replaces the default "see <offer>" button (a live workshop's Zoom link); zoom shows the meeting ID
+// and passcode under the copy so she can join from the app too.
+const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]; image?: { src: string; alt: string }; cta?: { href: string; label: string }; zoom?: { meetingId: string; passcode: string } }> = {
   "rich-btch-rising": {
     subject: "You're on the Rich B*tch Rising list 💸",
     heading: "your rich b*tch era is officially loading",
@@ -106,8 +108,11 @@ const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]
     body: [
       "You just saved your spot for my FREE manifestation workshop on Sunday 6th of December, and I am SOOOO excited to have you there, because we're going into 2027 with AUDACITYYYYY.",
       "We're talking bigger dreams, more money, more freedom, more adventure and identity shifts, looking at your Sagittarius shadow, then doing live hypnosis to reprogram you, so you can step into your bad b*tch life for real. Find somewhere comfy where you won't be disturbed.",
-      "We go live on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York, 11:30pm UK and 10:30am Monday in Sydney. Your joining link comes to this inbox before we start, so keep an eye out for me.",
+      "We go live on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York, 11:30pm UK and 10:30am Monday in Sydney. Your Zoom link is right here, so pop it in your calendar now, and I'll send you a little reminder before we go live.",
+      "Can't make it live? Save this email anyway, because the replay comes to this inbox afterwards.",
     ],
+    cta: { href: "https://us06web.zoom.us/j/84464266131?pwd=uU7h4qxtXb2dZFpv1g5bnRpnghfMrN.1", label: "join on zoom" },
+    zoom: { meetingId: "844 6426 6131", passcode: "850832" },
   },
 };
 
@@ -130,7 +135,8 @@ ${c.image ? `<tr><td style="padding:0;border-top:2px solid #1a1a1a;border-bottom
 <tr><td style="padding:30px 28px;font-family:Arial,sans-serif;font-size:16px;line-height:1.7;color:#1a1a1a;">
 <p style="margin:0 0 16px;font-weight:700;">${greeting} 💜</p>
 ${c.body.map((p) => `<p style="margin:0 0 16px;">${esc(p)}</p>`).join("\n")}
-<p style="margin:24px 0 0;"><a href="${url}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-family:Poppins,Arial,sans-serif;font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:16px 28px;">see ${esc(o.name)}</a></p>
+<p style="margin:24px 0 0;"><a href="${esc(c.cta?.href ?? url)}" style="display:inline-block;background:#1a1a1a;color:#ffffff;text-decoration:none;font-family:Poppins,Arial,sans-serif;font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:16px 28px;">${esc(c.cta?.label ?? `see ${o.name}`)}</a></p>
+${c.zoom ? `<p style="margin:16px 0 0;font-size:14px;line-height:1.6;">Zoom meeting ID: <strong>${esc(c.zoom.meetingId)}</strong><br>Passcode: <strong>${esc(c.zoom.passcode)}</strong></p>` : ""}
 <p style="margin:28px 0 0;">Love,<br><strong>Betty</strong> 🪩</p>
 </td></tr>
 <tr><td style="background:#1a1a1a;padding:18px 28px;font-family:Arial,sans-serif;font-size:12px;color:#ffffff;">my<span style="color:#FF2D87;">szn</span> · You're getting this because you ${offer === "retreat" ? "applied for the retreat" : "joined a waitlist"} at itsmyszn.com.</td></tr>
