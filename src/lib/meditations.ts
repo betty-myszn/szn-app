@@ -154,8 +154,8 @@ export const LILITH_MEDITATION: Meditation = {
   purpose: "Reclaim your power. Embody your dark feminine. Manifest more $$$.",
   theme: "lilith",
   image: "/meditations/lilith-activation.png",
-  // Betty's Canva video (share link canva.link/lilith-meditation-and-activation).
-  canvaUrl: "https://www.canva.com/design/DAHbBWhpDg4/RspiYPOxK52FpBtH0rJMNg/watch",
+  // Unlisted on The Cosmic Co's YouTube. Replaced the Canva embed after a member had no sound on their phone.
+  youtubeId: "9pQ9uf2byPA",
   intro: [
     "A guided hypnosis, goddess invocation and energetic activation for the woman who's ready to stop playing small and start owning her power. Welcome to your Lilith era, baddie. 🌑💸",
     "We're working with the energy of Lilith, the powerful feminine archetype associated with sovereignty, independence, desire and rebellion, to explore your relationship with money, success, visibility and personal freedom.",
@@ -169,7 +169,7 @@ export const LILITH_MEDITATION: Meditation = {
     "💜 Reconnect with your voice: a heart-centred humming ritual designed to help you feel grounded and connected to your body.",
   ],
   howTo: [
-    "Find somewhere comfortable where you won't be disturbed, put your phone on silent and allow yourself this time.",
+    "Find somewhere comfortable where you won't be disturbed, turn on Do Not Disturb, keep silent mode off and turn your volume up.",
     "You don't need candles, crystals or anything fancy. Just yourself, your intention and a willingness to explore what you're ready to change.",
     "Listen while seated or lying somewhere safe, never while driving.",
   ],
