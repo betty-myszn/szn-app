@@ -31,7 +31,9 @@ export function withReferral(url: string, ref: string | null): string {
 // straight to the $44/month Stripe checkout. Renders the waitlist version on the server and flips
 // after mount, because the server can't know the visitor's "now". `plan="yearly"` is the $444/year link.
 export default function CovenJoinCta({ style, className = "no-underline", plan = "monthly" }: { style?: CSSProperties; className?: string; plan?: "monthly" | "yearly" }) {
-  const [open, setOpen] = useState(false);
+  // Start from the real window (not "closed"), so the server HTML, link previews and slow phones never
+  // show "join the waitlist" while the coven is open. The tick below corrects it at the exact moment.
+  const [open, setOpen] = useState(() => covenIsOpen(Date.now()));
   const ref = useReferralRef();
   useEffect(() => {
     const tick = () => setOpen(covenIsOpen(Date.now()));

@@ -289,7 +289,7 @@ function OfferBlock() {
           <div style={{ fontFamily: pp, fontSize: 16, fontWeight: 800, marginTop: 6 }}>locked in for as long as you stay a member · cancel anytime</div>
           <div className="hd-foil" style={{ marginTop: 18, border: "var(--border)", borderRadius: 14, padding: "12px 14px", fontFamily: pp, fontSize: 15.5, fontWeight: 800, color: "var(--dark)" }}>🎥 the 11/11 workshop replay is INCLUDED</div>
           <p style={{ fontFamily: pp, fontSize: 19, fontWeight: 800, lineHeight: 1.2, margin: "20px 0 4px" }}>
-            <CovenOpenSwitch open={<>OPEN AGAIN, UNTIL MIDNIGHT UK TUESDAY THE 24TH.</>} closed={<>OPENS 9 NOV FOR 4 DAYS ONLY.</>} />
+            <CovenOpenSwitch open={<>OPEN NOW, UNTIL MIDNIGHT UK ON CHRISTMAS EVE.</>} closed={<>THE FOUNDING PRICE HAS CLOSED.</>} />
           </p>
           <p style={{ fontSize: 15.5, lineHeight: 1.5, fontWeight: 700, margin: 0 }}>⏳ Limited founding spots. Once they&apos;re gone, the price goes UP.</p>
           <CovenCountdown />
