@@ -3,16 +3,16 @@ import { Band, OfferCards } from "@/components/Offer";
 import { BBR_REVIEWS, RBR_REVIEWS } from "@/lib/report-reviews";
 import { OG_IMAGE } from "@/lib/site";
 
-// The Sagittarius New Moon report (4 Dec 2026), modelled on the Gemini Full Moon report: $55, only 15, hand-made
+// The Sagittarius New Moon report (4 Dec 2026), modelled on the Gemini Full Moon report: $66, only 15, hand-made
 // PDF within 48 hours, plus Betty's recorded New Moon activation sent to every buyer.
 // New moon exact 9 Dec 2026 00:51 UTC = 8 Dec, 19:51 Eastern (16° Sagittarius, swisseph).
-// Stripe Payment Link plink_1UiyO6J6s9fRhiJoBVMPd7mR stops itself after 15 sales; birth details are collected on
+// Stripe Payment Link plink_1UiycNJ6s9fRhiJonMCuPue2 ($66; the $55 plink_1UiyO6J6s9fRhiJoBVMPd7mR was retired unsold) stops itself after 15 sales; birth details are collected on
 // /order/details straight after payment, and the webhook sends template 96 (src/lib/email/bad-btch-report.ts).
 
 export const metadata: Metadata = {
   title: "The Sagittarius New Moon: Say Yes to the Big Life, Personalised Astrology Report + Activation",
   description:
-    "Your personalised Sagittarius New Moon report, written from your birth chart, plus Betty's recorded New Moon activation. $55, only 15, in your inbox within 48 hours.",
+    "Your personalised Sagittarius New Moon report, written from your birth chart, plus Betty's recorded New Moon activation. $66, only 15, in your inbox within 48 hours.",
   alternates: { canonical: "/moon-report" },
   openGraph: {
     title: "The Sagittarius New Moon: Say Yes to the Big Life ♐️🌑",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
-const BUY_URL = "https://buy.stripe.com/dRm28s2g77rN51Ea0Z7kc19";
+const BUY_URL = "https://buy.stripe.com/eVq28sbQH3bx0Lo4GF7kc1a";
 
 const SECTIONS = [
   { emoji: "🎧", title: "Your New Moon Activation", body: "A guided activation recorded by me for this new moon, sent straight to your inbox, so you can press play, drop in and plant your wish with me on the night." },
@@ -46,7 +46,7 @@ const REVIEWS = [
 ];
 
 const STEPS = [
-  { n: "01", t: "Grab your report", b: "Tap the button and pay $55 on the secure Stripe checkout." },
+  { n: "01", t: "Grab your report", b: "Tap the button and pay $66 on the secure Stripe checkout." },
   { n: "02", t: "Pop in your birth details", b: "Straight after paying, add your date, time and place of birth (there's a box to tick if you don't know your time)." },
   { n: "03", t: "Your activation + report land", b: "My recorded New Moon activation comes to your inbox for the night, and your personalised PDF report arrives within 48 hours." },
 ];
@@ -61,7 +61,7 @@ const LOOKS = [
 const cta = { display: "inline-block", background: "var(--pink)", color: "#fff", fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" as const, padding: "20px 40px" };
 
 function Facts() {
-  const items = ["$55 USD", "only 15", "recorded activation + personalised PDF", "report in your inbox within 48 hours"];
+  const items = ["$66 USD", "only 15", "recorded activation + personalised PDF", "report in your inbox within 48 hours"];
   return (
     <div className="flex flex-wrap gap-2" style={{ marginTop: 22 }}>
       {items.map((t, i) => (
@@ -149,7 +149,7 @@ export default function NewMoonSagittariusPage() {
             ))}
           </div>
           <a href={BUY_URL} target="_blank" rel="noopener noreferrer" className="no-underline btn-pink" style={{ ...cta, border: "var(--border)", marginTop: 30 }}>
-            🌑 get my report · $55
+            🌑 get my report · $66
           </a>
         </div>
       </section>
@@ -166,7 +166,7 @@ export default function NewMoonSagittariusPage() {
           <a href={BUY_URL} target="_blank" rel="noopener noreferrer" className="no-underline btn-pink" style={{ ...cta, border: "2px solid #fff", marginTop: 28 }}>
             get my report
           </a>
-          <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 16, color: "#fff", marginTop: 18 }}>$55 USD | Personalised new moon report + recorded activation</p>
+          <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 16, color: "#fff", marginTop: 18 }}>$66 USD | Personalised new moon report + recorded activation</p>
           <Facts />
         </div>
       </section>
@@ -176,7 +176,7 @@ export default function NewMoonSagittariusPage() {
       <div className="md:hidden" style={{ height: 76 }} aria-hidden />
       <div className="md:hidden" style={{ position: "fixed", left: 0, right: 0, bottom: 0, zIndex: 40, background: "var(--dark)", borderTop: "2px solid #fff", padding: "10px 14px calc(10px + env(safe-area-inset-bottom))", display: "flex", alignItems: "center", gap: 12 }}>
         <div style={{ color: "#fff", fontFamily: pp, fontWeight: 800, fontSize: 13, lineHeight: 1.25, flex: 1 }}>
-          Sagittarius New Moon report<br /><span style={{ color: "var(--pink)" }}>$55 · only 15</span>
+          Sagittarius New Moon report<br /><span style={{ color: "var(--pink)" }}>$66 · only 15</span>
         </div>
         <a href={BUY_URL} target="_blank" rel="noopener noreferrer" className="no-underline" style={{ background: "var(--pink)", color: "#fff", fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.06em", textTransform: "uppercase", padding: "14px 18px", border: "2px solid #fff", whiteSpace: "nowrap" }}>
           get my report
