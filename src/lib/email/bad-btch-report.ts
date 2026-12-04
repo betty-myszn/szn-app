@@ -53,6 +53,14 @@ const REPORTS: PaidReport[] = [
     templateId: Number(process.env.BREVO_TEMPLATE_FULL_MOON_GEMINI_PAID?.trim() || 95),
     buyerKind: "full_moon_gemini_paid", adminKind: "admin_full_moon_gemini_order",
   },
+  {
+    // The Sagittarius New Moon report + Betty's recorded activation, $55, 15 spots (Stripe caps the link at 15), 4 Dec 2026.
+    // plink_1UiyO6J6s9fRhiJoBVMPd7mR. New moon exact 8 Dec 2026, 19:51 Eastern (16° Sagittarius).
+    name: "The Sagittarius New Moon report", emoji: "🌑",
+    priceIds: ids(process.env.STRIPE_PRICE_NEW_MOON_SAGITTARIUS, "price_1UiyO6J6s9fRhiJoMNdr2zS3"),
+    templateId: Number(process.env.BREVO_TEMPLATE_NEW_MOON_SAGITTARIUS_PAID?.trim() || 96),
+    buyerKind: "new_moon_sagittarius_paid", adminKind: "admin_new_moon_sagittarius_order",
+  },
 ];
 
 export const paidReportForPrice = (priceId: string | null | undefined) => (priceId ? REPORTS.find((r) => r.priceIds.includes(priceId.trim())) ?? null : null);
