@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useState } from "react";
+import { perspectiveOf } from "@/lib/human-design-perspective";
 import HdTerm from "@/components/HdTerm";
 import {
   GATE_CENTER,
@@ -159,6 +160,7 @@ export default function Bodygraph({
   const definedChannelKeys = new Set(hd.definedChannels.map((c) => c.key));
   const pGates = new Set(hd.personality.map((a) => a.gate));
   const dGates = new Set(hd.design.map((a) => a.gate));
+  const perspective = perspectiveOf(hd);
 
   // what the current focus lights up; everything else dims
   const lit = (() => {
@@ -305,6 +307,31 @@ export default function Bodygraph({
               </text>
             );
           })}
+
+          {/* her Perspective arrow, bottom right of the head where every bodygraph draws it */}
+          {perspective && (
+            <g
+              role={onOpenLesson ? "button" : undefined}
+              tabIndex={onOpenLesson ? 0 : undefined}
+              aria-label={`Perspective arrow, points ${perspective.direction}`}
+              onClick={() => onOpenLesson?.({ lesson: "perspective" })}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") onOpenLesson?.({ lesson: "perspective" });
+              }}
+              style={{ cursor: onOpenLesson ? "pointer" : "default", ...dim(false) }}
+            >
+              <rect x={198} y={40} width={44} height={40} fill="transparent" />
+              <line x1={206} y1={56} x2={234} y2={56} stroke={PERSONALITY} strokeWidth={3} strokeLinecap="round" />
+              {perspective.direction === "left" ? (
+                <polyline points="213,49 206,56 213,63" fill="none" stroke={PERSONALITY} strokeWidth={3} strokeLinecap="round" strokeLinejoin="round" />
+              ) : (
+                <polyline points="227,49 234,56 227,63" fill="none" stroke={PERSONALITY} strokeWidth={3} strokeLinecap="round" strokeLinejoin="round" />
+              )}
+              <text x={220} y={75} textAnchor="middle" fontFamily={poppins} fontSize={7.5} fontWeight={700} fill="var(--dark)">
+                perspective
+              </text>
+            </g>
+          )}
         </svg>
 
         <Column title="personality" colour={PERSONALITY} acts={hd.personality} lit={lit} bind={bind} focus={focus} />

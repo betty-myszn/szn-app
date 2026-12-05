@@ -70,6 +70,10 @@ export const GLOSSARY: Record<string, GlossaryEntry> = {
     title: "Signature",
     def: "The feeling that tells you you're on track: peace, satisfaction, success or surprise, depending on your type.",
   },
+  perspective: {
+    title: "Perspective arrow",
+    def: "The bottom-right arrow beside your head centre. Left means your mind zooms in on the exact detail, right means it takes in the whole picture, and it shapes the way you manifest.",
+  },
   personality: {
     title: "Personality",
     def: "Your conscious side, taken from the moment you were born. The parts of you that you know and identify as you. Drawn in black.",

@@ -26,6 +26,7 @@ import {
   CHANNEL_GIFT,
 } from "@/lib/human-design-content";
 import { typeDeep, type HdDeepDive } from "@/lib/human-design-deep-content";
+import { perspectiveOf, PERSPECTIVE_CONTENT, PERSPECTIVE_INTRO, PERSPECTIVE_SOURCE } from "@/lib/human-design-perspective";
 
 const poppins = "var(--font-poppins), Poppins, sans-serif";
 
@@ -84,6 +85,9 @@ function DesignReading({ hd, unlocked, memberNav }: { hd: HumanDesignData; unloc
   const definition = DEFINITION_CONTENT[hd.definition];
   const cross = CROSS_ANGLE_CONTENT[hd.incarnationCross.angle];
   const authorityShort = authority.title.replace(/ authority.*/i, "");
+  // the bottom-right arrow: how her mind sees, so how she manifests (from her Personality Nodes)
+  const persp = perspectiveOf(hd);
+  const perspective = persp ? PERSPECTIVE_CONTENT[persp.direction] : null;
 
   // which lesson is open (with #hd-<id> links and the back gesture), and her read progress
   const { openId, anchor, read, readCount, open: openLesson, close: closeLesson } = useLessons({
@@ -155,6 +159,31 @@ function DesignReading({ hd, unlocked, memberNav }: { hd: HumanDesignData; unloc
               </div>
             ),
           },
+          ...(persp && perspective
+            ? [
+                {
+                  id: "perspective",
+                  eyebrow: "how you manifest",
+                  title: perspective.title,
+                  hook: perspective.hook,
+                  locked: true,
+                  body: (
+                    <div style={{ display: "grid", gap: 14 }}>
+                      <Box tone="pink" label={`your perspective arrow points ${persp.direction}`}>
+                        {lead(perspective.meaning)}
+                      </Box>
+                      <Box tone="lav" label="how you manifest">{lead(perspective.manifest)}</Box>
+                      <Box tone="dark" label="how you call money in">{lead(perspective.money)}</Box>
+                      <Box label="where it goes wrong">{lead(perspective.shadow)}</Box>
+                      <Box tone="lav" label="try this today">{lead(perspective.practice)}</Box>
+                      <p style={{ fontSize: 13, lineHeight: 1.6, margin: "4px 0 0" }}>
+                        {PERSPECTIVE_INTRO} {PERSPECTIVE_SOURCE}
+                      </p>
+                    </div>
+                  ),
+                },
+              ]
+            : []),
           {
             id: "definition",
             eyebrow: "how you're wired",
@@ -291,6 +320,7 @@ function DesignReading({ hd, unlocked, memberNav }: { hd: HumanDesignData; unloc
           <HeroStat label={<HdTerm k="profile">profile</HdTerm>} value={`${hd.profile} ${profile ? profile.title : ""}`} />
           <HeroStat label={<HdTerm k="definition">definition</HdTerm>} value={hd.definition} />
           <HeroStat label={<HdTerm k="cross">cross</HdTerm>} value={`${hd.incarnationCross.angle} (${hd.incarnationCross.gates.join("/")})`} />
+          {perspective && <HeroStat label={<HdTerm k="perspective">perspective</HdTerm>} value={perspective.label} />}
         </div>
         <HdShareButton hd={hd} typeTitle={type.title} authority={authorityShort} />
       </section>
@@ -419,7 +449,7 @@ function GoDeeperCTA({ name }: { name?: string }) {
 // ── the lessons: tile grid + full-screen page ─────────────────────────────────────
 
 // Every lesson id, for the #hd-<id> deep links (a missing one, like profile, just opens nothing).
-const LESSON_IDS = ["type", "authority", "profile", "offtrack", "definition", "areas", "centres", "channels", "gates", "cross", "technical"];
+const LESSON_IDS = ["type", "authority", "profile", "offtrack", "perspective", "definition", "areas", "centres", "channels", "gates", "cross", "technical"];
 const FREE_LESSON_IDS = ["type", "authority", "profile", "offtrack"];
 
 const lead = makeLead(glossify);

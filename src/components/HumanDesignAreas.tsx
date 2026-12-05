@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { composeAreaDesignNatal } from "@/lib/life-area-design";
+import { perspectiveOf, PERSPECTIVE_CONTENT } from "@/lib/human-design-perspective";
 import type { HumanDesignData } from "@/types/human-design";
 
 const poppins = "var(--font-poppins), Poppins, sans-serif";
@@ -68,6 +69,9 @@ export default function HumanDesignAreas({ hd, unlocked }: { hd: HumanDesignData
     );
   }
 
+  const persp = perspectiveOf(hd);
+  const perspective = persp ? PERSPECTIVE_CONTENT[persp.direction] : null;
+
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
       {AREAS.map((a) => {
@@ -93,6 +97,12 @@ export default function HumanDesignAreas({ hd, unlocked }: { hd: HumanDesignData
                 <div style={eyebrow}>how you decide here · {reading.authority.label}</div>
                 <p style={body}>{reading.authority.body}</p>
               </div>
+              {a.id === "money" && perspective && (
+                <div>
+                  <div style={eyebrow}>how you call money in · {perspective.label.toLowerCase()} perspective arrow</div>
+                  <p style={body}>{perspective.money}</p>
+                </div>
+              )}
 
               {topGates.length > 0 && (
                 <div>
