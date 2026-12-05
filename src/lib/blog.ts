@@ -817,7 +817,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Mercury and Venus are both retrograde as the season opens, so Scorpio season starts in the deep end. The dates, the themes, the journal prompts and the affirmations.",
     intro: [
-      "It's Scorpio season, baby, and the sky is about to get verrrry interested in everything you keep behind closed doors. Scorpio Season 2026 begins when the Sun enters Scorpio at 5:37am New York time on Friday 23 October and runs until the Sun moves into Sagittarius at 2:23am on Sunday 22 November, and it opens with Mercury stationing retrograde the very next morning while Venus is still retrograde from [Libra season](/blog/libra-season-2026), so this season starts in the deep end.",
+      "It's Scorpio season, baby, and the planets are about to get verrrry interested in everything you keep behind closed doors. Scorpio Season 2026 begins when the Sun enters Scorpio at 5:37am New York time on Friday 23 October and runs until the Sun moves into Sagittarius at 2:23am on Sunday 22 November, and it opens with Mercury stationing retrograde the very next morning while Venus is still retrograde from [Libra season](/blog/libra-season-2026), so this season starts in the deep end.",
       "Scorpio is the fixed water sign, ruled traditionally by Mars and in modern astrology by Pluto, and it governs intimacy, trust, desire, shared money, power and transformation. Libra season asked whether your relationships felt fair, and Scorpio season goes underneath them to find out what is really driving the whole thing.",
     ],
     sections: [
@@ -874,22 +874,22 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Your Scorpio season inside MY SZN",
         body: [
           "[Your personalised season guide](/your-season) shows which house Scorpio lights up in your chart, which matters SO much this year because Mercury retrograde plays out in that same part of your life, and [your moon readings](/your-season/moon) take the Taurus full moon and the Scorpio new moon through your own placements.",
-          "For the money side of Scorpio, pair the [Venus Money meditation](/meditations/venus-money) with the [money affirmations subliminal](/subliminals), one for the deeeep inner work and one to play on repeat while you live your life. Pluto, Scorpio's modern ruler, is explained in full in the [Pluto in Aquarius class](/events/astrology), live workshop dates land on [the workshops page](/events), every class you miss waits in [the replay vault](/events/replays), and the [chat rooms](/community) are where you process all of it with women living the same sky.",
+          "For the money side of Scorpio, pair the [Venus Money meditation](/meditations/venus-money) with the [money affirmations subliminal](/subliminals), one for the deeeep inner work and one to play on repeat while you live your life. Pluto, Scorpio's modern ruler, is explained in full in the [Pluto in Aquarius class](/events/astrology), live workshop dates land on [the workshops page](/events), every class you miss waits in [the replay vault](/events/replays), and the [chat rooms](/community) are where you process all of it with women living through the same transits.",
         ],
       },
     ],
     cta: {
       heading: "See exactly where Scorpio season lands in YOUR chart",
-      body: "Inside MY SZN, Scorpio season, Mercury retrograde and both moons are read against your own placements, so you know which part of your life is going deep. Apply for the cohort and it opens up the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Inside MY SZN, Scorpio season, Mercury retrograde and both moons are read against your own placements, so you know which part of your life is going deep, and the Bad B*tch Coven gives you the rituals, workshops and a circle of baddies to go there with.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     closing: {
       heading: "your scorpio season, read for",
       pink: "your chart",
-      body: "Your full chart, your personalised Scorpio season guide, Mercury retrograde read through your own houses, private coaching with Betty and the cohort, all yours the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Your full chart, your personalised Scorpio season guide, Mercury retrograde read through your own houses, plus monthly rituals and live workshops inside the Bad B*tch Coven, all yours the moment you join.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     faqs: [
       {
@@ -923,7 +923,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "After a deeeep Scorpio season, Sagittarius throws the windows open. The dates, the themes, Jupiter's retrograde, the journal prompts and the affirmations.",
     intro: [
-      "It's Sagittarius season, baby, and after a month of [Scorpio season](/blog/scorpio-season-2026) intensity the whole sky finally wants to have some FUN. Sagittarius Season 2026 begins when the Sun enters Sagittarius at 2:23am New York time on Sunday 22 November and runs until the winter solstice, when the Sun moves into Capricorn at 3:50pm on Monday 21 December.",
+      "It's Sagittarius season, baby, and after a month of [Scorpio season](/blog/scorpio-season-2026) intensity the planets finally want to have some FUN. Sagittarius Season 2026 begins when the Sun enters Sagittarius at 2:23am New York time on Sunday 22 November and runs until the winter solstice, when the Sun moves into Capricorn at 3:50pm on Monday 21 December.",
       "Sagittarius is the mutable fire sign ruled by Jupiter, the planet of luck, growth, wisdom and more-is-more, and it governs travel, study, belief, adventure and the big-picture life you are building towards. This year Jupiter stations retrograde in Leo on 12 December, right in the middle of his own season, so you get to expand your horizons and then check that the life you are expanding into is the one you really want.",
     ],
     sections: [
@@ -986,16 +986,16 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cta: {
       heading: "See exactly where Sagittarius season lands in YOUR chart",
-      body: "Inside MY SZN, Sagittarius season, Jupiter's retrograde and both moons are read against your own placements, so you know exactly where your life is ready to expand. Apply for the cohort and it opens up the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Inside MY SZN, Sagittarius season, Jupiter's retrograde and both moons are read against your own placements, so you know exactly where your life is ready to expand, and the Bad B*tch Coven gives you the rituals, workshops and a circle of baddies to go big with.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     closing: {
       heading: "your sagittarius season, read for",
       pink: "your chart",
-      body: "Your full chart, your personalised Sagittarius season guide, Jupiter read through your own houses, private coaching with Betty and the cohort, all yours the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Your full chart, your personalised Sagittarius season guide, Jupiter read through your own houses, plus monthly rituals and live workshops inside the Bad B*tch Coven, all yours the moment you join.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     faqs: [
       {
@@ -1029,7 +1029,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "The solstice opens the season of the CEO. The dates, the themes, Mars retrograde in Virgo, the journal prompts and the affirmations for building a 2027 that lasts.",
     intro: [
-      "It's Capricorn season, baby, and the sky is about to get verrrry serious about your ambitions, in the hottest possible way. Capricorn Season 2026 begins on the winter solstice, when the Sun enters Capricorn at 3:50pm New York time on Monday 21 December, and runs until the Sun moves into Aquarius at 2:29am on Wednesday 20 January 2027, carrying you over the new year and straight into the first big decisions of 2027.",
+      "It's Capricorn season, baby, and the planets are about to get verrrry serious about your ambitions, in the hottest possible way. Capricorn Season 2026 begins on the winter solstice, when the Sun enters Capricorn at 3:50pm New York time on Monday 21 December, and runs until the Sun moves into Aquarius at 2:29am on Wednesday 20 January 2027, carrying you over the new year and straight into the first big decisions of 2027.",
       "Capricorn is the cardinal earth sign ruled by Saturn, the planet of time, structure, mastery and commitment, and it governs your career, your reputation and the things you build slowly enough that they last. After the expansion of [Sagittarius season](/blog/sagittarius-season-2026), this is where you pick the dream that matters most and put a plan, a budget and a calendar behind it.",
     ],
     sections: [
@@ -1092,16 +1092,16 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cta: {
       heading: "See exactly where Capricorn season lands in YOUR chart",
-      body: "Inside MY SZN, Capricorn season, Mars retrograde and both moons are read against your own placements, so you know exactly which part of your life you are building. Apply for the cohort and it opens up the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Inside MY SZN, Capricorn season, Mars retrograde and both moons are read against your own placements, so you know exactly which part of your life you are building, and the Bad B*tch Coven gives you the rituals, workshops and a circle of baddies to build it with.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     closing: {
       heading: "your capricorn season, read for",
       pink: "your chart",
-      body: "Your full chart, your personalised Capricorn season guide, Mars retrograde read through your own houses, private coaching with Betty and the cohort, all yours the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Your full chart, your personalised Capricorn season guide, Mars retrograde read through your own houses, plus monthly rituals and live workshops inside the Bad B*tch Coven, all yours the moment you join.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     faqs: [
       {
@@ -1149,7 +1149,7 @@ export const BLOG_POSTS: BlogPost[] = [
           },
           {
             name: "31 January and 3 February: Mercury enters Pisces, Venus enters Capricorn",
-            body: "Mercury moves into Pisces at 8:25pm on 31 January and your thinking gets dreamier and more intuitive. Venus enters Capricorn at 9:30am on 3 February, and love and money get loyal, serious and quietly luxurious.",
+            body: "Mercury moves into Pisces at 8:25pm on 31 January and your thinking gets dreamier and more intuitive. Venus enters Capricorn at 9:30am on 3 February, and love and money get loyal, serious and expensive-looking in the best way.",
           },
           {
             name: "6 February: solar eclipse in Aquarius",
@@ -1198,16 +1198,16 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     cta: {
       heading: "See exactly where the Aquarius eclipse lands in YOUR chart",
-      body: "Inside MY SZN, Aquarius season, the solar eclipse and Mercury retrograde are read against your own placements, so you know which part of your life the future is knocking on. Apply for the cohort and it opens up the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Inside MY SZN, Aquarius season, the solar eclipse and Mercury retrograde are read against your own placements, so you know which part of your life the future is knocking on, and the Bad B*tch Coven gives you the rituals, workshops and a circle of baddies to answer it with.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     closing: {
       heading: "your aquarius season, read for",
       pink: "your chart",
-      body: "Your full chart, your personalised Aquarius season guide, the eclipse read through your own houses, private coaching with Betty and the cohort, all yours the moment you're in.",
-      label: "apply for MY SZN",
-      href: "/membership",
+      body: "Your full chart, your personalised Aquarius season guide, the eclipse read through your own houses, plus monthly rituals and live workshops inside the Bad B*tch Coven, all yours the moment you join.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
     },
     faqs: [
       {
