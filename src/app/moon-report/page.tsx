@@ -12,7 +12,7 @@ import { OG_IMAGE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "The Sagittarius New Moon: Say Yes to the Big Life, Personalised Astrology Report + Activation",
   description:
-    "Your personalised Sagittarius New Moon report, written from your birth chart, plus Betty's recorded New Moon activation. $66, only 15, in your inbox within 48 hours.",
+    "Your personalised Sagittarius New Moon report, written from your birth chart, plus Betty's recorded New Moon activation. $66, only 13 of 15 left, in your inbox within 48 hours.",
   alternates: { canonical: "/moon-report" },
   openGraph: {
     title: "The Sagittarius New Moon: Say Yes to the Big Life ♐️🌑",
@@ -26,6 +26,10 @@ export const metadata: Metadata = {
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 const BUY_URL = "https://buy.stripe.com/eVq28sbQH3bx0Lo4GF7kc1a";
+// Update TAKEN by hand as reports sell (2 sold by 5 Dec 2026: Maurah, Tiffany).
+const TOTAL = 15;
+const TAKEN = 2;
+const LEFT = TOTAL - TAKEN;
 
 const SECTIONS = [
   { emoji: "🎧", title: "Your New Moon Activation", body: "A guided activation recorded by me for this new moon, sent straight to your inbox, so you can press play, drop in and plant your wish with me on the night." },
@@ -61,7 +65,7 @@ const LOOKS = [
 const cta = { display: "inline-block", background: "var(--pink)", color: "#fff", fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" as const, padding: "20px 40px" };
 
 function Facts() {
-  const items = ["$66 USD", "only 15", "recorded activation + personalised PDF", "report in your inbox within 48 hours"];
+  const items = ["$66 USD", `only ${LEFT} of ${TOTAL} left`, "recorded activation + personalised PDF", "report in your inbox within 48 hours"];
   return (
     <div className="flex flex-wrap gap-2" style={{ marginTop: 22 }}>
       {items.map((t, i) => (
@@ -69,6 +73,25 @@ function Facts() {
           {t}
         </span>
       ))}
+      <Spots />
+    </div>
+  );
+}
+
+// 15 squares, the taken ones filled, so "only 13 left" is something she can see (same as Rich B*tch Rising).
+function Spots() {
+  return (
+    <div style={{ marginTop: 22, width: "100%" }}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(15, minmax(0, 1fr))", gap: 6, maxWidth: 520 }}>
+        {Array.from({ length: TOTAL }, (_, i) => (
+          <div key={i} style={{ aspectRatio: "1", borderRadius: 6, border: "2px solid #fff", background: i < TAKEN ? "var(--pink)" : "transparent", display: "grid", placeItems: "center", fontSize: 12, fontWeight: 800, color: "#fff" }}>
+            {i < TAKEN ? "✕" : ""}
+          </div>
+        ))}
+      </div>
+      <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, letterSpacing: "0.08em", textTransform: "uppercase", color: "#fff", marginTop: 12 }}>
+        {TAKEN} taken · <span style={{ color: "var(--pink)" }}>{LEFT} left</span>
+      </div>
     </div>
   );
 }
@@ -160,7 +183,7 @@ export default function NewMoonSagittariusPage() {
             the trip. the move. the money. <span className="pk">the big f*cking life.</span>
           </h2>
           <div style={{ fontSize: 18, lineHeight: 1.7, marginTop: 22 }}>
-            <p style={{ margin: "0 0 12px", color: "#fff" }}>Only 15 of these, babe, because I&apos;m writing every single one by hand from your chart.</p>
+            <p style={{ margin: "0 0 12px", color: "#fff" }}>Only {LEFT} of {TOTAL} left ({TAKEN} already taken), babe, because I&apos;m writing every single one by hand from your chart.</p>
             <p style={{ margin: 0, color: "#fff", fontWeight: 800 }}>Your birth chart. Your wish. Your big life.</p>
           </div>
           <a href={BUY_URL} target="_blank" rel="noopener noreferrer" className="no-underline btn-pink" style={{ ...cta, border: "2px solid #fff", marginTop: 28 }}>
@@ -176,7 +199,7 @@ export default function NewMoonSagittariusPage() {
       <div className="md:hidden" style={{ height: 76 }} aria-hidden />
       <div className="md:hidden" style={{ position: "fixed", left: 0, right: 0, bottom: 0, zIndex: 40, background: "var(--dark)", borderTop: "2px solid #fff", padding: "10px 14px calc(10px + env(safe-area-inset-bottom))", display: "flex", alignItems: "center", gap: 12 }}>
         <div style={{ color: "#fff", fontFamily: pp, fontWeight: 800, fontSize: 13, lineHeight: 1.25, flex: 1 }}>
-          Sagittarius New Moon report<br /><span style={{ color: "var(--pink)" }}>$66 · only 15</span>
+          Sagittarius New Moon report<br /><span style={{ color: "var(--pink)" }}>$66 · only {LEFT} of {TOTAL} left</span>
         </div>
         <a href={BUY_URL} target="_blank" rel="noopener noreferrer" className="no-underline" style={{ background: "var(--pink)", color: "#fff", fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.06em", textTransform: "uppercase", padding: "14px 18px", border: "2px solid #fff", whiteSpace: "nowrap" }}>
           get my report
