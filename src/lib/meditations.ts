@@ -177,13 +177,14 @@ export const LILITH_MEDITATION: Meditation = {
 };
 
 // The Sagittarius New Moon activation (8 Dec 2026). Lives on the Sag New Moon reading page and the
-// coven home during the moon window, not in the library. Played as Betty's Canva video.
+// coven home during the moon window, not in the library. Played from YouTube: the Canva embed played
+// only the music on some phones (Megan, 8 Dec 2026), so Betty re-uploaded the MP4 to YouTube.
 export const PROPHECY_ACTIVATION: Meditation = {
   slug: "death-of-the-old-prophecy",
   title: "The Death of the Old Prophecy",
   purpose: "Your Sagittarius New Moon activation, a guided audio activation and immersive manifestation experience for dismantling inherited beliefs, releasing old narratives and authoring an entirely new prophecy for your life. 🌑🏹",
   theme: "sag new moon",
-  canvaUrl: "https://www.canva.com/design/DAHdGhjyBP0/e9dSNrgqzn4yziX5vCZ29A/watch",
+  youtubeId: "q4HmiFnKILs",
   intro: [
     "Before you were even old enough to dream for yourself, other people were already writing prophecies about your life, deciding how much money you'd make, what kind of woman you'd become, what love would look like for you and how BIGGGG your life was allowed to get.",
     "Sagittarius governs our belief systems, our personal philosophies and our relationship with possibility, so this New Moon asks us to look at the very foundations we've built our reality on, and then we're burning that old prophecy to the f*cking ground. 🪄",

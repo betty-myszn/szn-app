@@ -15,7 +15,7 @@ import { COVEN_CIRCLE, COVEN_MOONS, COVEN_NEXT, COVEN_ROOM_ID, COVEN_THEME, moon
 import QuantumLeapBand from "@/components/quantum-leap/QuantumLeapBand";
 import AstroMapNudge from "@/components/AstroMapNudge";
 import { qlPromoShowing, QL_PATH } from "@/lib/quantum-leap";
-import { PROPHECY_ACTIVATION, canvaEmbedSrc } from "@/lib/meditations";
+import { PROPHECY_ACTIVATION } from "@/lib/meditations";
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 
@@ -198,7 +198,7 @@ export default function CovenHomePage() {
               <Link href={`${SAG_NEW_MOON_HREF}#prophecy`} className="no-underline" style={{ ...pinkBtn, display: "inline-block", marginTop: 16 }}>read where the moon lands for you →</Link>
             </div>
             <div style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", border: "var(--border)", borderRadius: 18, overflow: "hidden", background: "var(--dark)" }}>
-              <iframe src={canvaEmbedSrc(PROPHECY_ACTIVATION.canvaUrl!)} title={PROPHECY_ACTIVATION.title} loading="lazy" allow="fullscreen; autoplay" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
+              <iframe src={`https://www.youtube-nocookie.com/embed/${PROPHECY_ACTIVATION.youtubeId}?rel=0&modestbranding=1`} title={PROPHECY_ACTIVATION.title} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
             </div>
           </section>
         )}
