@@ -61,7 +61,7 @@ const CATCH_UP: { at: number; href: string; title: string; line: string; cta: st
   { at: Date.parse("2026-11-13T00:00:00Z"), href: "/your-season/friday-13", title: "♀ friday the 13th: the goddess day portal", line: "Venus and Mercury went direct together. The ritual and spell are still waiting for you.", cta: "open the portal →" },
   { at: Date.parse("2026-11-15T00:00:00Z"), href: "/my-chart/lilith", title: "🖤 lilith: money + power activation", line: "Your guided hypnosis and goddess activation, plus your own Lilith page with your shadow work and Lilith money era.", cta: "meet your lilith →" },
   { at: Date.parse("2026-11-24T14:53:00Z"), href: "/your-season/gemini-full-moon", title: "🌕 the gemini full moon portal", line: "Where it landed in your chart, the old story to rewrite and the twins ritual, still glowing.", cta: "open the portal →" },
-  { at: SAG_NEW_MOON_AT, href: SAG_NEW_MOON_HREF, title: "🌑 the sagittarius new moon", line: "Where the last New Moon of 2026 landed in your chart, plus the big dream spell to plant it.", cta: "read yours →" },
+  { at: SAG_NEW_MOON_AT, href: SAG_NEW_MOON_HREF, title: "🌑 the sagittarius new moon", line: "Where the last New Moon of 2026 landed in your chart, plus your affirmations and ritual to plant it.", cta: "read yours →" },
 ];
 
 // Solid brand colours for the hub tiles, so the foil stays special on the cards around them.
@@ -174,10 +174,10 @@ export default function CovenHomePage() {
             <div>
               <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>🌑 tuesday 8th of december · 7:51pm ET</span>
               <h2 className="display" style={{ fontSize: "clamp(36px, 5.2vw, 62px)", lineHeight: 0.98, marginTop: 14, color: "#fff" }}>NEW MOON IN SAGITTARIUS, BABYYYY! 🌑🏹</h2>
-              <p style={{ fontSize: 17, lineHeight: 1.5, fontWeight: 600, margin: "10px 0 0", maxWidth: 540, color: "#fff" }}>The last New Moon of 2026 and one of the luckiest wish nights of the whole year. Jupiter rules this one, so whatever you plant gets BIGGER, which means we&apos;re planting the full size dream, babe. See exactly where it lands in your chart, then cast the big dream spell on the night. ✨</p>
+              <p style={{ fontSize: 17, lineHeight: 1.5, fontWeight: 600, margin: "10px 0 0", maxWidth: 540, color: "#fff" }}>The last New Moon of 2026 and one of the luckiest wish nights of the whole year. Jupiter rules this one, so whatever you plant gets BIGGER, which means we&apos;re planting the full size dream, babe. See exactly where it lands in your chart, get your affirmations, then do your New Moon ritual on the night. ✨</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 18 }}>
-                <Link href={SAG_NEW_MOON_HREF} className="no-underline" style={{ ...pinkBtn, border: "2px solid #fff" }}>read where it lands for you →</Link>
-                <Link href="/your-season/embody#spells" className="no-underline" style={{ ...pinkBtn, background: "#fff", color: "var(--dark)", border: "var(--border)" }}>cast the big dream spell →</Link>
+                <Link href={SAG_NEW_MOON_HREF} className="no-underline" style={{ ...pinkBtn, border: "2px solid #fff" }}>your reading + affirmations →</Link>
+                <Link href="/your-season/embody#spells" className="no-underline" style={{ ...pinkBtn, background: "#fff", color: "var(--dark)", border: "var(--border)" }}>your new moon ritual →</Link>
               </div>
             </div>
             <div className="hd-foil" style={{ justifySelf: "center", border: "var(--border)", borderRadius: 22, padding: "18px 28px", textAlign: "center", color: "var(--dark)", transform: "rotate(3deg)", boxShadow: "6px 6px 0 #fff" }}>
