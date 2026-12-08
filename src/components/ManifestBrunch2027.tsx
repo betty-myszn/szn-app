@@ -21,10 +21,10 @@ const CITY: Record<string, City> = {
   },
   "manifest-2027-brunch-nyc": {
     side: { src: "/events/brunch-mood/pink-round-table.jpg", w: 1600, h: 1066, alt: "A round pink brunch table laid with plates, toast and coffee" },
-    page: "/baddie-coven/nyc", dateLine: "NYC · Saturday 16th of January", day: "Saturday 16th of January in New York",
-    boxLabel: "📍 venue + time TBC", boxTitle: "saturday brunch in new york", boxNote: "we'll email you the spot and the time the moment they're locked in",
-    where: "New York", startDate: "2027-01-16",
-    place: { "@type": "Place", name: "New York (venue TBC)", address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" } },
+    page: "/baddie-coven/nyc", dateLine: "NYC · Saturday 16th of January · Fandi Mata, Williamsburg", day: "Saturday 16th of January at Fandi Mata in Williamsburg",
+    boxLabel: "⏰ time TBC", boxTitle: "saturday brunch at fandi mata", boxNote: "we'll email you the exact time the moment it's locked in",
+    where: "Fandi Mata", startDate: "2027-01-16",
+    place: { "@type": "Place", name: "Fandi Mata", address: { "@type": "PostalAddress", streetAddress: "74 Bayard St", addressLocality: "Brooklyn", addressRegion: "NY", addressCountry: "US" } },
   },
 };
 const pp = "var(--font-poppins), Poppins, sans-serif";
@@ -47,7 +47,7 @@ export const BRUNCH_2027_FAQS: [string, string][] = [
 ];
 
 export const BRUNCH_2027_NYC_FAQS: [string, string][] = [
-  ["Is Betty really there for the NYC 2027 Manifestation Brunch?", "YESSS, in person. She's flying in for it on Saturday 16th of January, and everyone who books gets the venue and time by email the moment they're locked in."],
+  ["Is Betty really there for the NYC 2027 Manifestation Brunch?", "YESSS, in person. She's flying in for it on Saturday 16th of January at Fandi Mata in Williamsburg, and everyone who books gets the exact time by email the moment it's locked in."],
   ["Why do you need my birth details for the brunch?", "Betty writes your printed 2027 guide from YOUR chart, so she needs your birth date, time and place. They're stored privately and only used for your guide."],
 ];
 

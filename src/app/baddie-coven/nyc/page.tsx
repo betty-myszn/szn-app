@@ -47,7 +47,7 @@ const FIT = [
 
 const FAQS: [string, string][] = [
   ["When is the first NYC event?", "The 2027 Manifestation Brunch on Saturday 16th of January, with Betty there in person. Seats are $111 and include your printed 2027 astrology guide."],
-  ["Where in New York will it be?", "We're locking in the venue and the time right now, and everyone who books gets both by email the moment they're confirmed."],
+  ["Where in New York will it be?", "Fandi Mata, 74 Bayard St in Williamsburg, Brooklyn. We're locking in the exact time now, and everyone who books gets it by email the moment it's confirmed."],
   ...BRUNCH_2027_NYC_FAQS.slice(1),
   ["Can I come on my own?", "YESSS, and most women will. You'll walk in solo and leave with a whole crew, that's kind of the point."],
   ["Do I need to know astrology or witchcraft?", "Not even a little. Total beginners are welcome, and your personalised guide explains everything in plain English."],

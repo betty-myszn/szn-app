@@ -68,8 +68,8 @@ export const LA_COVEN_CHECKOUT_URL = "https://buy.stripe.com/5kQbJ26wnh2n51E2yx7
 
 export const EVENTS: CosmicEvent[] = [
   // The NYC 2027 Manifestation Brunch (Betty, 8 Dec 2026): same as LA's, the following Saturday,
-  // Sat 16 Jan 2027, $111, Betty in person. VENUE + TIME TBC: add venue/startsAt here and update its
-  // CITY entry in ManifestBrunch2027.tsx once Betty confirms.
+  // Sat 16 Jan 2027, $111, Betty in person, at Fandi Mata, Williamsburg (Betty booked it, 8 Dec 2026).
+  // TIME TBC: set startsAt + dateLabel here and update its CITY entry in ManifestBrunch2027.tsx.
   {
     slug: "manifest-2027-brunch-nyc",
     href: "/baddie-coven/nyc#brunch-2027",
@@ -84,7 +84,7 @@ export const EVENTS: CosmicEvent[] = [
     timezoneLabel: "New York",
     price: 111,
     priceText: "$111 · with Betty, in person",
-    format: "In-person manifestation workshop brunch in New York, venue TBC",
+    format: "In-person manifestation workshop brunch at Fandi Mata, Williamsburg, Brooklyn",
     image: "/events/brunch-mood/pink-round-table.jpg",
     imageAlt: "A round pink brunch table laid with plates, toast and coffee",
     shortDescription:
@@ -92,9 +92,10 @@ export const EVENTS: CosmicEvent[] = [
     cta: "GRAB MY SEAT 🗽",
     checkoutUrl: "https://buy.stripe.com/cNibJ2f2TaDZ8dQ4GF7kc1h",
     collectsBirth: true,
+    venue: { name: "Fandi Mata", address: "74 Bayard St, Brooklyn, NY", mapUrl: "https://maps.google.com/?q=Fandi+Mata+74+Bayard+St+Brooklyn+NY" },
     bookingNotes: [
       "I'm flying in to be there with you in person, and I'm writing your 2027 guide from your birth chart, printed and waiting for you at the table.",
-      "We're locking in the venue and the time right now, and I'll email you both the moment they're confirmed.",
+      "We're locking in the exact time right now, and I'll email it to you the moment it's confirmed.",
     ],
   },
   // The 2027 Manifestation Brunch (Betty, 8 Dec 2026): part workshop, part brunch, printed 2027 guide.: LA, Sunday 10 Jan 2027, Betty there in person,
