@@ -50,7 +50,7 @@ export function houseSpanNote(
   const cs = cuspSign.toLowerCase();
   if (es === cs) return "";
   const h = ordinalHouse(houseNumber);
-  return ` Quick thing so this does not look wrong, because it is the part everyone second-guesses: a house and a sign are not the same thing. Your ${h} house opens in ${cs}, which is the sign you will see on your ${h} house everywhere else, but the house is wide enough to take in ${es} as well, so the whole of ${es} sits inside it too. A single house often holds more than one sign like this. That is exactly why a ${eventNoun} in ${es} lands in the house you think of as your ${cs} house, and both things are true at once.`;
+  return ` Your ${h} house starts in ${cs} and stretches on into ${es}, which is why a ${eventNoun} in ${es} lands here.`;
 }
 
 /** The ecliptic longitude of a given degree of a given sign, e.g. 4° Pisces → 334. */

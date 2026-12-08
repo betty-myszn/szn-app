@@ -50,6 +50,10 @@ const HUB_LINKS = [
   ["🎧", "subliminals", "/subliminals"],
 ];
 
+// The Sagittarius New Moon, 16° Sagittarius, exact 7:51pm ET on Tuesday 8 December 2026 (00:51 UK on the 9th).
+const SAG_NEW_MOON_AT = Date.parse("2026-12-09T00:51:00Z");
+const SAG_NEW_MOON_HREF = "/your-season/moon?type=new_moon&date=2026-12-08&sign=Sagittarius&degree=16";
+
 // Portals for "what you might've missed". Add each new portal here with the moment it happened; the
 // coven home shows the two most recent from the last three weeks.
 const CATCH_UP: { at: number; href: string; title: string; line: string; cta: string }[] = [
@@ -57,6 +61,7 @@ const CATCH_UP: { at: number; href: string; title: string; line: string; cta: st
   { at: Date.parse("2026-11-13T00:00:00Z"), href: "/your-season/friday-13", title: "♀ friday the 13th: the goddess day portal", line: "Venus and Mercury went direct together. The ritual and spell are still waiting for you.", cta: "open the portal →" },
   { at: Date.parse("2026-11-15T00:00:00Z"), href: "/my-chart/lilith", title: "🖤 lilith: money + power activation", line: "Your guided hypnosis and goddess activation, plus your own Lilith page with your shadow work and Lilith money era.", cta: "meet your lilith →" },
   { at: Date.parse("2026-11-24T14:53:00Z"), href: "/your-season/gemini-full-moon", title: "🌕 the gemini full moon portal", line: "Where it landed in your chart, the old story to rewrite and the twins ritual, still glowing.", cta: "open the portal →" },
+  { at: SAG_NEW_MOON_AT, href: SAG_NEW_MOON_HREF, title: "🌑 the sagittarius new moon", line: "Where the last New Moon of 2026 landed in your chart, plus the big dream spell to plant it.", cta: "read yours →" },
 ];
 
 // Solid brand colours for the hub tiles, so the foil stays special on the cards around them.
@@ -120,6 +125,9 @@ export default function CovenHomePage() {
   // Moons stay off the coven home until the day before (UK), then show for three days after.
   const nextMoon = now === null ? null : COVEN_MOONS.find((m) => moonVisible(m.at, now)) ?? null;
   const geminiLive = nextMoon?.sign === "Gemini" && nextMoon.date === "2026-11-24";
+  // The Sag New Moon hero shows on the same window as the moon (midnight UK the day before, three days
+  // after). Admins see it early so Betty can check it before it goes live.
+  const sagMoonLive = now !== null && now < SAG_NEW_MOON_AT + 3 * 86400000 && (moonVisible(SAG_NEW_MOON_AT, now) || !!member?.isAdmin);
   const circleUpcoming = now !== null && now < COVEN_CIRCLE.endsAt;
   const circleStarted = now !== null && now >= COVEN_CIRCLE.startsAt;
   const replays = WORKSHOPS.filter((w) => w.hasReplay).slice(-3).reverse();
@@ -134,7 +142,7 @@ export default function CovenHomePage() {
   const mainTiles = MAIN_HREFS.map((h) => hubLinks.find(([, , href]) => href === h)).filter((t): t is string[] => !!t);
   const moreTiles = hubLinks.filter(([, , href]) => !MAIN_HREFS.includes(href) && !CATCH_UP.some((c) => c.href === href));
   const missed = now === null ? [] : CATCH_UP
-    .filter((c) => c.at <= now && now - c.at <= 21 * 86400000 && !(geminiLive && c.href === "/your-season/gemini-full-moon"))
+    .filter((c) => c.at <= now && now - c.at <= 21 * 86400000 && !(geminiLive && c.href === "/your-season/gemini-full-moon") && !(sagMoonLive && (c.href === SAG_NEW_MOON_HREF || c.href === "/your-season/gemini-full-moon")))
     .sort((a, b) => b.at - a.at)
     .slice(0, 2);
 
@@ -159,6 +167,25 @@ export default function CovenHomePage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={heroArt} alt="" className="block w-full aspect-[4/5] md:aspect-auto md:h-full" style={{ objectFit: "cover", objectPosition: "50% 12%", minHeight: 320 }} />
         </section>
+
+        {/* New Moon in Sagittarius (8 Dec 2026): the moment, right under the welcome */}
+        {sagMoonLive && (
+          <section className="holo-edge bg-glitter grid grid-cols-1 md:grid-cols-[1.3fr_0.7fr] items-center" style={{ borderRadius: 26, overflow: "hidden", color: "#fff", padding: "clamp(24px, 3.6vw, 40px)", gap: 22 }}>
+            <div>
+              <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>🌑 tuesday 8th of december · 7:51pm ET</span>
+              <h2 className="display" style={{ fontSize: "clamp(36px, 5.2vw, 62px)", lineHeight: 0.98, marginTop: 14, color: "#fff" }}>NEW MOON IN SAGITTARIUS, BABYYYY! 🌑🏹</h2>
+              <p style={{ fontSize: 17, lineHeight: 1.5, fontWeight: 600, margin: "10px 0 0", maxWidth: 540, color: "#fff" }}>The last New Moon of 2026 and one of the luckiest wish nights of the whole year. Jupiter rules this one, so whatever you plant gets BIGGER, which means we&apos;re planting the full size dream, babe. See exactly where it lands in your chart, then cast the big dream spell on the night. ✨</p>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 18 }}>
+                <Link href={SAG_NEW_MOON_HREF} className="no-underline" style={{ ...pinkBtn, border: "2px solid #fff" }}>read where it lands for you →</Link>
+                <Link href="/your-season/embody#spells" className="no-underline" style={{ ...pinkBtn, background: "#fff", color: "var(--dark)", border: "var(--border)" }}>cast the big dream spell →</Link>
+              </div>
+            </div>
+            <div className="hd-foil" style={{ justifySelf: "center", border: "var(--border)", borderRadius: 22, padding: "18px 28px", textAlign: "center", color: "var(--dark)", transform: "rotate(3deg)", boxShadow: "6px 6px 0 #fff" }}>
+              <div className="display" style={{ fontSize: "clamp(72px, 10vw, 112px)", lineHeight: 0.9 }}>{"\u2650\uFE0E"}</div>
+              <div style={{ fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", marginTop: 8 }}>16° sagittarius · 7:51pm ET</div>
+            </div>
+          </section>
+        )}
 
         {/* Sagittarius szn: the main feature from the Sun's ingress (22 Nov 2026), above everything else */}
         {leapOn && (
@@ -375,7 +402,7 @@ export default function CovenHomePage() {
 
         {/* Next moon + personal season */}
         <section className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          {nextMoon && (
+          {nextMoon && !(sagMoonLive && nextMoon.sign === "Sagittarius") && (
             <Link href={`/your-season/moon?type=${nextMoon.type}&date=${nextMoon.date}&sign=${nextMoon.sign}&degree=${nextMoon.degree}`} className="no-underline holo-edge bg-glitter" style={{ ...card, background: undefined, color: "#fff", padding: "26px 24px" }}>
               <div style={{ ...label, color: "#fff" }}>🌙 the next moon</div>
               <div className="display" style={{ fontSize: "clamp(32px, 4vw, 46px)", lineHeight: 1, marginTop: 10, color: "#fff" }}>{nextMoon.name}.</div>

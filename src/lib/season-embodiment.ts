@@ -478,7 +478,7 @@ const SAGITTARIUS_SPELLS: Spell[] = [
     emoji: "🏹",
     name: "the big dream spell",
     date: "tuesday 8 december",
-    why: "It's the New Moon in Sagittarius, the one night of the year the sky is literally made for planting your biggest dream.",
+    why: "It's the New Moon in Sagittarius, one of the best nights of the whole year for planting your biggest dream.",
     need: "a purple or gold candle, paper, a pen and a glass of water",
     steps: [
       "Write your dream at FULL size, no editing, as if it's already happened. Date it 2027 and write it in the present tense: \"I live in…\", \"I earn…\", \"I am…\".",
@@ -716,7 +716,7 @@ const SAGITTARIUS: SeasonEmbodiment = {
   ticker: ["sagittarius szn", "big dream szn", "full size", "no more editing", "astrotapping™"],
   title: ["dream it full size.", "then go get it."],
   lede:
-    "Sagittarius szn is Big Dream SZN, the month you stop editing your dreams down to what feels realistic, sensible or comfortable for everybody else. Jupiter, the planet of luck and expansion, rules this whole season, so the sky is backing the BIG version. Do these any day of the szn: tap them, fill them in and save the good stuff to your journal.",
+    "Sagittarius szn is Big Dream SZN, the month you stop editing your dreams down to what feels realistic, sensible or comfortable for everybody else. Jupiter, the planet of luck and expansion, rules this whole season, so the planets are backing the BIG version. Do these any day of the szn: tap them, fill them in and save the good stuff to your journal.",
   asks: "what would i choose if it didn't have to be realistic?",
   chips: [
     { label: "sun in", value: "sagittarius" },

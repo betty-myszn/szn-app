@@ -99,7 +99,7 @@ const EVENT_TYPE_META: Record<Exclude<LunationType, "node_ingress">, EventTypeMe
   new_moon: {
     label: "new moon",
     emoji: "\u{1F311}",
-    whatThisIs: "A new moon is the reset point in the lunar cycle, the sun and moon align, the sky goes dark, and the next twenty-nine days effectively start from zero. This is a seeding moment, not a harvest one. Whatever you plant now with intention has the whole cycle ahead of it to grow.",
+    whatThisIs: "A new moon is the reset point in the lunar cycle, the Sun and Moon line up, the Moon goes fully dark, and the next twenty-nine days start from zero. This is the seeding moment of the whole cycle. Whatever you plant now with intention has the whole cycle ahead of it to grow.",
     bettysTakeGeneric: "A new moon is a deadline, and I coach mine to treat it like one. You write the intention down, in one sentence, specific enough that you would know if it came true. Precise intentions get precise results.",
     actionFraming: "set one specific, written intention today",
     promptFraming: "What am I actually ready to call in here, specifically enough that I'd know if it arrived?",
@@ -120,7 +120,7 @@ const EVENT_TYPE_META: Record<Exclude<LunationType, "node_ingress">, EventTypeMe
       `The classic misfire here is treating a new moon as a wish instead of a decision. A woolly intention gives you a woolly result, and nothing you plant tonight shows a harvest by the weekend, so notice the impatience that wants proof immediately.`,
     shadowLine: (c) =>
       longOf(c, "shadow") ??
-      `The shadow a new moon tends to expose is ${c.traits.shadow}. It shows up here as the reason not to start: the plan quietly shelved, the intention softened until it asks nothing of you, the fresh page left blank because a blank page cannot fail.`,
+      `The shadow a new moon tends to expose is ${c.traits.shadow}. It shows up here as the reason not to start: the plan shelved for later, the intention softened until it asks nothing of you, the fresh page left blank because a blank page cannot fail.`,
     exercise: (c) => ({
       title: "the new moon intention",
       intro: `Give the next cycle something specific to grow. Ten quiet minutes, tonight or tomorrow.`,
@@ -134,10 +134,10 @@ const EVENT_TYPE_META: Record<Exclude<LunationType, "node_ingress">, EventTypeMe
   full_moon: {
     label: "full moon",
     emoji: "\u{1F315}",
-    whatThisIs: "A full moon is the culmination point, the moon sits opposite the sun and the sky goes fully bright. Whatever's been building quietly for the last two weeks tends to come to a head here, emotionally, practically, or both. This is a moment for release and clarity, not for starting something new.",
+    whatThisIs: "A full moon is the culmination point, the Moon sits opposite the Sun and shines at its fullest. Whatever's been building for the last two weeks tends to come to a head here, emotionally, practically, or both. This is a moment for release and clarity, not for starting something new.",
     bettysTakeGeneric: "Full moons get a reputation for chaos, and some of that reputation is earned. But the chaos is usually just something that was already unstable finally becoming visible. I tell clients not to fight what a full moon reveals, the information showing up now was always true, you just couldn't see it in the dark two weeks ago.",
     actionFraming: "name one thing this illuminated that you can no longer pretend not to see",
-    promptFraming: "What has this brought to light that I've been quietly avoiding looking at directly?",
+    promptFraming: "What has this brought to light that I've been avoiding looking at directly?",
     affirmationFrame: (area) => `I release what no longer serves my ${area}, and I trust what this has shown me.`,
     affirmationSet: (area, sign) => [
       `I release what no longer serves my ${area}, and I trust what this has shown me.`,
@@ -149,7 +149,7 @@ const EVENT_TYPE_META: Record<Exclude<LunationType, "node_ingress">, EventTypeMe
     ],
     bringsUp: (c) =>
       longOf(c, "bringsUp") ??
-      `A full moon brings things to a head. Something that has been building quietly for the last fortnight around your ${c.area} tends to become impossible to ignore now, emotionally, practically, or both at once. Feelings run higher and clarity arrives whether or not you asked for it, and what you have been half-avoiding usually chooses this week to make itself plain.`,
+      `A full moon brings things to a head. Something that has been building for the last fortnight around your ${c.area} tends to become impossible to ignore now, emotionally, practically, or both at once. Feelings run higher and clarity arrives whether or not you asked for it, and what you have been half-avoiding usually chooses this week to make itself plain.`,
     lookOutFor: (c) =>
       longOf(c, "lookOutFor") ??
       `The danger of a full moon is mistaking a strong feeling for a mandate to burn something down. The information surfacing now is real, but the middle of a culmination is the worst possible moment to make an irreversible decision about it.`,
@@ -208,7 +208,7 @@ const EVENT_TYPE_META: Record<Exclude<LunationType, "node_ingress">, EventTypeMe
     label: "lunar eclipse",
     emoji: "\u{1F315}\u{2600}",
     whatThisIs: "A lunar eclipse only happens when a full moon lands on the lunar nodes, with the earth's shadow falling across it. The nodes are the fated axis of the chart, and that is what separates this from an ordinary culmination: a full moon shows you what has been building, an eclipse on the nodes closes it. The timeline is not yours to negotiate, the ending arrives whether or not you feel ready, and it almost always belongs to a longer eighteen-month story rather than to this month on its own. These land roughly twice a year and are some of the most fated-feeling moments on the calendar.",
-    bettysTakeGeneric: "Lunar eclipses are the one lunation I tell clients not to fight. Something usually ends here that you'd been quietly trying to keep alive past its actual expiry date. The eclipse does the thing you had been quietly avoiding doing yourself. Grieve it if you need to, but don't mistake the ending for a mistake.",
+    bettysTakeGeneric: "Lunar eclipses are the one lunation I tell clients not to fight. Something usually ends here that you'd been trying to keep alive past its actual expiry date. The eclipse does the thing you had been avoiding doing yourself. Grieve it if you need to, but don't mistake the ending for a mistake.",
     actionFraming: "let the ending complete instead of trying to extend something past its natural close",
     promptFraming: "What's actually ending here, and what have I been doing to try to keep it alive past its time?",
     affirmationFrame: (area) => `I let what's ending in my ${area} actually end, the closure is the point, not the problem.`,
@@ -295,7 +295,7 @@ const EVENT_TYPE_META: Record<Exclude<LunationType, "node_ingress">, EventTypeMe
     lookOutFor: (c) =>
       `The trap now is calling more waiting caution. The review period is over, and past this point holding back is usually avoidance in a convincing disguise. If your ${c.sign} side leans into ${c.traits.shadow}, around your ${c.area} it will keep finding one more reason to delay the thing that is actually ready.`,
     shadowLine: (c) =>
-      `The shadow at a station direct is ${c.traits.shadow}, showing up as the hesitation that outlives its usefulness. Around your ${c.area}, the work is noticing when careful has quietly become scared.`,
+      `The shadow at a station direct is ${c.traits.shadow}, showing up as the hesitation that outlives its usefulness. Around your ${c.area}, the work is noticing when careful has turned into scared.`,
     exercise: (c) => ({
       title: "the green light",
       intro: `Move the thing you have been sitting on since the retrograde began. Fifteen minutes, today if you can.`,
@@ -380,7 +380,7 @@ function newMoonPrimer(sign: string, traits: SignTraits): ReadingSection[] {
   return [
     {
       heading: "what a new moon actually does",
-      body: `The sun and the moon meet in the same degree of the sky and the whole lunar cycle starts again from zero. Nothing is visible yet, which is the point: this is the seeding end of the cycle, not the harvest. What you decide here has the full twenty nine days ahead of it to grow, and what you leave undecided tends to stay undecided for the same twenty nine days.`,
+      body: `The Sun and the Moon meet at the same degree and the whole lunar cycle starts again from zero. This is the seeding end of the cycle. What you decide here has the full twenty nine days ahead of it to grow, and what you leave undecided tends to stay undecided for the same twenty nine days.`,
     },
     {
       heading: `${s} energy, and what it is for`,
@@ -478,10 +478,10 @@ export function composeLunation(event: CalendarEventInput, chart: ChartData, now
 
     isOppositionEvent
       ? `A full moon is always an axis rather than a single point, because the sun sits directly opposite the moon. So while your ${ordinalHouse(house)} house is the one being lit, your ${ordinalHouse(oppositeHouse)} house of ${oppMeaning.title} is holding the other end, ${oppMeaning.rules}. That is usually where the pressure is coming from. What surfaces in your ${houseArea} this week is very often the cost of something you have been carrying in your ${oppMeaning.lifeAreas[0]}, and the resolution is rarely picking one, it is finding the version where both get to exist.`
-      : `Even though this one concentrates in a single house, the opposite end of the axis quietly sets the terms. Your ${ordinalHouse(oppositeHouse)} house of ${oppMeaning.title} governs ${oppMeaning.rules}, and it tends to be the thing that has to give a little for the new start in your ${houseArea} to have anywhere to go. Worth noticing what you are protecting over there before you commit to anything here.`,
+      : `Even though this one concentrates in a single house, the opposite end of the axis sets the terms. Your ${ordinalHouse(oppositeHouse)} house of ${oppMeaning.title} governs ${oppMeaning.rules}, and it tends to be the thing that has to give a little for the new start in your ${houseArea} to have anywhere to go. Worth noticing what you are protecting over there before you commit to anything here.`,
 
     natalHere.length > 0
-      ? `This lands directly on ${natalList}, which is what makes it personal to you rather than general. When a ${meta.label} sets off a placement you were born with, it turns the volume up on ${natalDomainList}, the part of you that's been running quietly in the background of this area of your life since the day you were born. ${natalDetail.length === 1 ? `Your ${natalDetail[0].name} wears ${natalDetail[0].sign} here, so expect it to come through as ${SIGN_TRAITS[natalHere[0].sign]?.essence ?? "its own flavour"}, at full strength.` : `Both get switched on at once, which is why this one is likely to feel bigger than the date alone suggests.`} You'll probably recognise the feeling when it arrives. It tends to land less like news and more like something you already knew, finally impossible to ignore.`
+      ? `This lands directly on ${natalList}, which is what makes it personal to you rather than general. When a ${meta.label} sets off a placement you were born with, it turns the volume up on ${natalDomainList}, the part of you that's been running in the background of this area of your life since the day you were born. ${natalDetail.length === 1 ? `Your ${natalDetail[0].name} wears ${natalDetail[0].sign} here, so expect it to come through as ${SIGN_TRAITS[natalHere[0].sign]?.essence ?? "its own flavour"}, at full strength.` : `Both get switched on at once, which is why this one is likely to feel bigger than the date alone suggests.`} You'll probably recognise the feeling when it arrives. It tends to land less like news and more like something you already knew, finally impossible to ignore.`
       : `You have no natal planets sitting in that house, which is genuinely useful to know rather than a disappointment. It means this area of life is not somewhere you have a fixed, built-in pattern running, so a transit here tends to be felt through circumstances and other people rather than as an old personal reflex. There is less to unlearn, and more room for whatever this lunation brings to actually be new.`,
 
     rulerPlanet

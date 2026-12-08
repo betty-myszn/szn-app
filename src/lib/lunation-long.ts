@@ -53,7 +53,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Aries** is the biggest reset of the astrological year. Cardinal fire ruled by Mars, Aries opens the zodiac wheel, so this is the actual starting line: identity, courage, desire, instinct and the willingness to go first.`,
 
@@ -294,7 +294,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Libra** aims all of that at **other people, and specifically at your side of the arrangement**. Libra is cardinal air ruled by Venus, the sign of partnership, fairness, attraction, taste and negotiation, and it governs the invisible space between what you actually want and what keeps everybody else comfortable.`,
 
@@ -377,7 +377,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Taurus** plants something **with weight to it**. Fixed earth ruled by Venus, Taurus governs money, worth, pleasure, the body and everything you want to be able to keep, which makes this the most practical reset of the year and the most sensual.`,
 
@@ -618,7 +618,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Scorpio** points the reset at **everything happening underneath**. Fixed water, traditionally ruled by Mars and modernly by Pluto, Scorpio governs intimacy, power, sex, grief, secrets, other people's money and the whole machinery of transformation, which makes this the least small-talk Moon of the entire year.`,
 
@@ -699,7 +699,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Gemini** resets **the way you think, talk and gather information**. Mutable air ruled by Mercury, Gemini governs curiosity, communication, learning, siblings, neighbours and the daily traffic of ideas, so this is the Moon for beginning something you'd like to understand rather than something you'd like to own.`,
 
@@ -880,7 +880,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Preaching is the giveaway that something is being avoided. When the philosophy gets delivered at people, there's normally a feeling underneath that isn't being felt.`,
 
-        `Overpromising happens easily under this sky. Big generous commitments made in a big generous mood become a calendar you resent by the middle of next month.`,
+        `Overpromising happens easily under this Moon. Big generous commitments made in a big generous mood become a calendar you resent by the middle of next month.`,
 
         `Restlessness can be read as intuition, and sometimes that's right. Sometimes it's the part where the novelty ended and the work started, and those two feel identical from inside.`,
 
@@ -895,7 +895,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Something gets ordinary, or difficult, or asks you to stay when staying isn't fun, and a bigger brighter option appears bang on cue. Following it feels like expansion, and the unfinished thing gets left behind without ever being named as abandoned.`,
 
-        `Philosophy is the accomplice. This sign can reframe anything into a lesson, a chapter or a season, and a beautiful reframe will quietly excuse you from a conversation you owed somebody.`,
+        `Philosophy is the accomplice. This sign can reframe anything into a lesson, a chapter or a season, and a beautiful reframe will excuse you from a conversation you owed somebody.`,
 
         `Optimism has an avoidance setting too. Deciding it'll all work out is faith on a good day and a way of not looking at the numbers on a bad one.`,
 
@@ -932,15 +932,15 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         title: `stake something on it`,
         intro: `Jupiter energy needs a real commitment and a boring middle section. Both, this week.`,
         steps: [
-          `Book it, pay the deposit or tell the person. Something genuinely embarrassing to quietly abandon, done within seven days.`,
+          `Book it, pay the deposit or tell the person. Something you'd be embarrassed to drop, done within seven days.`,
           `Write the belief you're building on, write what would have to be true for it to be wrong, and go and find out which one the evidence supports before you bet the year on it.`,
           `Plan three unglamorous steps in the middle. Jupiter hands you the vision and has no interest whatsoever in logistics, which is the only reason these things fall over.`,
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
-        `A **New Moon in Sagittarius** aims the reset at **the horizon**. Mutable fire ruled by Jupiter, Sagittarius governs belief, meaning, study, travel, risk, publishing and faith, and it quietly decides how big a life you think you're allowed to have.`,
+        `A **New Moon in Sagittarius** aims the reset at **the horizon**. Mutable fire ruled by Jupiter, Sagittarius governs belief, meaning, study, travel, risk, publishing and faith, and it decides how big a life you think you're allowed to have.`,
 
         `What tends to surface is the size of things. Where your world has shrunk to fit your calendar, where realistic became the polite word for small, where you've been waiting to feel qualified before you start, and where you stopped believing in the bigger version because the last disappointment was pricey.`,
 
@@ -961,7 +961,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Next big idea syndrome is real. There's always a shinier one available, and its arrival conveniently relieves you of finishing the current one, which is how ten exciting beginnings become nothing you can point at.`,
 
-        `Overcommitting is the very Jupiter version of generosity. Yes to the trip, the project, the favour, the plan, followed by a month of quietly resenting a calendar you built with your own hands.`,
+        `Overcommitting is the very Jupiter version of generosity. Yes to the trip, the project, the favour, the plan, followed by a month of resenting a calendar you built with your own hands.`,
 
         `Restlessness can do a convincing impression of intuition. Feeling trapped is information worth having, and it isn't automatically instruction, because sometimes the thing asking for endurance was the thing about to work.`,
 
@@ -976,7 +976,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Give it a decade and you end up with a genuinely interesting life and a trail of things that almost happened.`,
 
-        `Philosophy makes a great escape hatch too. This sign can reframe anything into a lesson, a season, a chapter or a sign from the universe, and a beautiful reframe will quietly excuse you from a conversation you owed somebody.`,
+        `Philosophy makes a great escape hatch too. This sign can reframe anything into a lesson, a season, a chapter or a sign from the universe, and a beautiful reframe will excuse you from a conversation you owed somebody.`,
 
         `Optimism has an avoidance setting as well. Deciding it'll all work out is sometimes faith and sometimes a way of not looking at the numbers, the timeline or the thing you already know isn't working.`,
 
@@ -986,7 +986,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `There's a loneliness inside the freedom that rarely gets discussed. Keeping every option open means never being fully in anything, and eventually that costs more than it protects.`,
 
-        `Getting through it starts by making something real this week: a date, a deposit, a booking, a person told. This sign commits out loud, so put something into the world that would be embarrassing to quietly abandon.`,
+        `Getting through it starts by making something real this week: a date, a deposit, a booking, a person told. This sign commits out loud, so put something into the world that would be embarrassing to walk away from.`,
 
         `Write down what you're leaving unfinished and be honest about whether this beginning is expansion or exit. Both are allowed. They need completely different plans, and one of them requires going back to close something first.`,
 
@@ -994,7 +994,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Give the restlessness somewhere physical to go, because it will not be reasoned with. Distance, movement, a day somewhere else, a proper change of scenery. Let the body have some freedom so the urge to leave doesn't get to make your decisions.`,
 
-        `And build the middle bit. Jupiter expands whatever it touches, including chaos, so a plan with three real steps in it will take you further this cycle than a vision with none.`,
+        `Build the middle bit too. Jupiter expands whatever it touches, including chaos, so a plan with three real steps in it will take you further this cycle than a vision with none.`,
 
         `**Wanting more was never the problem. Leaving every time it gets ordinary is what keeps the more out of reach.**`,
       ],
@@ -1019,7 +1019,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Cancer** resets **home, safety and who you let close**. Cardinal water ruled by the Moon, Cancer governs family, belonging, emotional security and the part of you that needs somewhere soft to land, so this one seeds something tender rather than something strategic.`,
 
@@ -1263,7 +1263,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Capricorn** aims the reset at **the long game**. Cardinal earth ruled by Saturn, Capricorn governs ambition, structure, authority, reputation, mastery and the architecture of an actual life, which makes this the most strategic Moon of the year and the least interested in vibes.`,
 
@@ -1347,7 +1347,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Leo** resets **your relationship with being seen**. Fixed fire ruled by the Sun, Leo governs self-expression, creativity, romance, play and the part of you that wants a life with your actual name on it.`,
 
@@ -1589,7 +1589,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Aquarius** aims the reset at **the future, and at who you are when nobody's supervising**. Fixed air ruled by Saturn traditionally and Uranus in the modern reading, Aquarius governs community, friendship, innovation, rebellion and the long view of where the whole thing is heading.`,
 
@@ -1671,7 +1671,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Virgo** resets **the daily mechanics of your life**. Mutable earth ruled by Mercury, Virgo governs work, health, routine, craft and service, so this one seeds the unglamorous stuff that quietly determines everything else.`,
 
@@ -1913,7 +1913,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         ],
       },
       bringsUp: [
-        `A New Moon is the reset. The Sun and Moon meet in the same degree, the sky goes properly dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Nothing is visible yet, and whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
+        `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
         `A **New Moon in Pisces** starts things **without edges**. Mutable water ruled by Jupiter traditionally and Neptune in the modern reading, Pisces governs dreams, imagination, spirituality, compassion, art, escape and everything that refuses to be measured.`,
 
