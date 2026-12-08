@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Band, WaitlistBand } from "@/components/Offer";
 import SolsticeDinner, { DINNER_FAQS } from "@/components/SolsticeDinner";
+import ManifestBrunch2027, { BRUNCH_2027_FAQS } from "@/components/ManifestBrunch2027";
 import BrunchMagicBand from "@/components/BrunchMagicBand";
 
 // The LA Bad B*tch Coven, the coven in real life in Los Angeles, with the Baddie Brunch sitting right
@@ -49,7 +50,8 @@ const FIT = [
 
 const FAQS: [string, string][] = [
   ...DINNER_FAQS,
-  ["Will there be more?", "YESSS. The Baddie Brunch is back in January, plus more dinners, workshops and magical gatherings. Join the LA list at the bottom of this page to hear first."],
+  ...BRUNCH_2027_FAQS,
+  ["Will there be more?", "YESSS. Betty is flying in for the 2027 Manifestation Brunch on Sunday 10th of January, plus more dinners, workshops and magical gatherings. Join the LA list at the bottom of this page to hear first."],
   ["Can I come on my own?", "YESSS, and most women will. You'll walk in solo and leave with a whole crew, that's kind of the point."],
   ["Do I need to know astrology or witchcraft?", "Not even a little. Total beginners are welcome, and the women who've been doing this for years love helping you figure out your chart."],
 ];
@@ -96,6 +98,9 @@ export default function LaCovenPage() {
           </>
         }
       />
+
+      {/* The 2027 Manifestation Brunch with Betty, Sun 10 Jan 2027 (Betty, 8 Dec 2026). */}
+      <ManifestBrunch2027 />
 
       <Band tag="sound familiar" title="you're growing. your social life" accent="hasn't caught up.">
         <p>You&apos;re the one in the group chat who wants to talk about Saturn returns, money spells and the life you&apos;re building, while everyone else wants to talk about what they watched last night.</p>

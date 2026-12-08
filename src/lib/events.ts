@@ -67,6 +67,38 @@ export const LA_COVEN_PRICE_ID = "price_1UcsgJJ6s9fRhiJoMLRxqvRu";
 export const LA_COVEN_CHECKOUT_URL = "https://buy.stripe.com/5kQbJ26wnh2n51E2yx7kc0Q";
 
 export const EVENTS: CosmicEvent[] = [
+  // The 2027 Manifestation Brunch (Betty, 8 Dec 2026): part workshop, part brunch, printed 2027 guide.: LA, Sunday 10 Jan 2027, Betty there in person,
+  // $111 for everyone, at Bacari Silver Lake again. Includes her own 2027 guide written from her chart (so
+  // birth details are collected), the astrology to know for 2027 and manifestation exercises. TIME TBC: set
+  // startsAt + dateLabel once Betty confirms, and update the time box in ManifestBrunch2027.tsx.
+  {
+    slug: "manifest-2027-brunch",
+    href: "/baddie-coven/la#brunch-2027",
+    title: "The 2027 Manifestation Brunch",
+    subtitle: "Part Workshop, Part Brunch, with Betty in LA",
+    edition: "2027",
+    badge: "LA Brunch with Betty · IRL",
+    kind: "irl",
+    status: "published",
+    dateLabel: "Sunday 10th of January 2027 · time TBC · LA",
+    startsAt: null,
+    timezoneLabel: "Los Angeles",
+    price: 111,
+    priceText: "$111 · with Betty, in person",
+    format: "In-person manifestation workshop brunch at Bacari Silver Lake, Los Angeles",
+    image: "/events/brunch-mood/women-toasting.jpg",
+    imageAlt: "A table of women clinking pink cocktails together at brunch",
+    shortDescription:
+      "Part workshop, part brunch, with Betty in person in LA: your own 2027 astrology guide written from YOUR birth chart and printed for you, everything you need to know about the astrology of 2027 and manifestation exercises to make it your BIGGEST year yet.",
+    cta: "GRAB MY SEAT 🪩",
+    checkoutUrl: "https://buy.stripe.com/4gM5kE8EvaDZgKma0Z7kc1g",
+    collectsBirth: true,
+    venue: { name: "Bacari Silver Lake", address: "3626 Sunset Blvd, Los Angeles, CA 90026", mapUrl: "https://maps.google.com/?q=Bacari+Silverlake+3626+Sunset+Blvd+Los+Angeles" },
+    bookingNotes: [
+      "I'm flying in to be there with you in person, and I'm writing your 2027 guide from your birth chart, printed and waiting for you at the table.",
+      "We're locking in the exact time right now, and I'll email it to you the moment it's confirmed.",
+    ],
+  },
   // The Winter Solstice Witchy Dinner (Betty, 8 Dec 2026): LA, hosted by Sublime, Monday 21 Dec 2026,
   // 6:30pm to 9pm LA, $33 for everyone. VENUE TBC: add `venue` here once Betty confirms it, and the
   // page, the confirmation email and the calendar link pick it up. The solstice is exact at 12:50pm LA
