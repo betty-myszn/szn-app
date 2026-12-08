@@ -26,9 +26,9 @@ export const metadata: Metadata = {
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 const BUY_URL = "https://buy.stripe.com/eVq28sbQH3bx0Lo4GF7kc1a";
-// Update TAKEN by hand as reports sell (3 sold by 7 Dec 2026: Maurah, Tiffany, Charlotte).
+// Update TAKEN by hand as reports sell (5 sold by 8 Dec 2026: Maurah, Tiffany, Charlotte, Katie, Barbara).
 const TOTAL = 15;
-const TAKEN = 3;
+const TAKEN = 5;
 const LEFT = TOTAL - TAKEN;
 
 const SECTIONS = [
