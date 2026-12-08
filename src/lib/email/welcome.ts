@@ -32,6 +32,14 @@ function numericEnv(v: string | undefined): number | null {
 // against raw STRIPE_PRICE_* env vars and read template ids straight from BREVO_TEMPLATE_* env
 // vars, so a drifted, missing, or whitespace-corrupted variable silently sent no welcome email at
 // all. Env still overrides (trimmed) for anything new; it just can't break the known live plans.
+// Joiners on the $66 / $600 prices (from 8 Dec 2026) share template 91, written for founding witches.
+// Swap the founding lines so they aren't promised a price they didn't get.
+function notFounding(h: string, priceHtml: string): string {
+  return h
+    .replace("You're officially a founding witch of the Bad B*tch Coven", "You're officially IN the Bad B*tch Coven")
+    .replace("your founding price is <strong>$44 USD a month</strong>, locked in for as long as you stay.", `your price is ${priceHtml}, and you can cancel anytime.`);
+}
+
 const CANONICAL_PRICE_KIND: Record<string, WelcomeKind> = {
   price_1U3FDpJ6s9fRhiJor7ofzAzT: "welcome_monthly", // $88 / month (current price)
   price_1TwER7J6s9fRhiJooQRyfcwQ: "welcome_monthly", // $111 / month (retired price, grandfathered)
@@ -40,6 +48,8 @@ const CANONICAL_PRICE_KIND: Record<string, WelcomeKind> = {
   price_1TwEZjJ6s9fRhiJoJ0EAROdR: "welcome_vip",
   price_1UY19kJ6s9fRhiJoJ9kqVlCY: "welcome_coven", // $44 / month, The Bad B*tch Coven founding price
   price_1UfPYjJ6s9fRhiJoNukQujnY: "welcome_coven", // $444 / year, Coven founding yearly
+  price_1UkSBfJ6s9fRhiJoynd88JsY: "welcome_coven", // $66 / month, Coven (from 8 Dec 2026)
+  price_1UkSBfJ6s9fRhiJouwjthSuh: "welcome_coven", // $600 / year, Coven yearly (from 8 Dec 2026)
   price_1UcsgJJ6s9fRhiJoMLRxqvRu: "welcome_coven_la", // $88 / month, the in-person (LA) Bad B*tch Coven
 };
 
@@ -160,7 +170,11 @@ export async function sendWelcomeEmail(
     transformHtml:
       priceId?.trim() === "price_1UfPYjJ6s9fRhiJoNukQujnY"
         ? (h) => h.replace("<strong>$44 USD a month</strong>", "<strong>$444 USD a year</strong> (two months free)")
-        : undefined,
+        : priceId?.trim() === "price_1UkSBfJ6s9fRhiJouwjthSuh"
+          ? (h) => notFounding(h, "<strong>$600 USD a year</strong>")
+          : priceId?.trim() === "price_1UkSBfJ6s9fRhiJoynd88JsY"
+            ? (h) => notFounding(h, "<strong>$66 USD a month</strong>")
+            : undefined,
   });
 
   // Log every attempt, success or failure. A 23505 here means a concurrent send already recorded

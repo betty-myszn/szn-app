@@ -49,6 +49,8 @@ const CANONICAL_PRICE_TO_TIER: Record<string, PaidTier> = {
   price_1TzVeaJ6s9fRhiJojBgk1aTJ: "social", // $33 / month, Stripe product "MY SZN social"
   price_1UY19kJ6s9fRhiJoJ9kqVlCY: "monthly", // $44 / month, The Bad B*tch Coven founding price (from 9 Nov 2026)
   price_1UfPYjJ6s9fRhiJoNukQujnY: "monthly", // $444 / year, The Bad B*tch Coven founding yearly (from 24 Nov 2026)
+  price_1UkSBfJ6s9fRhiJoynd88JsY: "monthly", // $66 / month, The Bad B*tch Coven (from 8 Dec 2026)
+  price_1UkSBfJ6s9fRhiJouwjthSuh: "monthly", // $600 / year, The Bad B*tch Coven yearly (from 8 Dec 2026)
   price_1UfPYkJ6s9fRhiJo7ONev0us: "monthly", // $132 once, Coven gift (granted to the recipient by coven-offers, never the buyer)
   price_1UcsgJJ6s9fRhiJoMLRxqvRu: "monthly", // $88 / month, The LA Bad B*tch Coven founding price (online coven + LA events, from 17 Nov 2026)
 };

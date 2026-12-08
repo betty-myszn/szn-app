@@ -67,7 +67,7 @@ export const OFFERS: Record<OfferSlug, Offer> = {
     name: "The Bad B*tch Coven",
     href: "/baddie-coven",
     line: "our magical coven: a monthly coven circle, your personalised platform, rituals and your girls",
-    price: "$44/month founding price",
+    price: "$66/month",
     brevoEnv: "BREVO_LIST_BADDIE_COVEN",
     brevoList: 23,
     cta: "join the waitlist",

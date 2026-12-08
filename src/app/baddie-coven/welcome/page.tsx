@@ -41,7 +41,7 @@ export default function CovenWelcomePage() {
       <div className="max-w-5xl mx-auto" style={{ position: "relative" }}>
         <div className="grid grid-cols-1 md:grid-cols-[1.2fr_0.8fr] gap-10 items-start">
           <div>
-            <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>🦄 founding witch: CONFIRMED</span>
+            <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>🦄 coven witch: CONFIRMED</span>
             <h1 className="display" style={{ fontSize: "clamp(48px, 7.5vw, 92px)", lineHeight: 0.95, marginTop: 22 }}>
               oh my godddd, b*tch. yes.{" "}
               <span className="pk">you&apos;re in.</span>

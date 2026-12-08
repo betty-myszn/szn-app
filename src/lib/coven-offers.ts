@@ -241,7 +241,7 @@ export async function rewardReferrer(admin: SupabaseAdmin, stripe: Stripe, sessi
     } catch (e) {
       console.error("coven referral: credit failed", { referrerId, error: e instanceof Error ? e.message : e });
       await alertBetty(admin, `ref-fail:${session.id}`, "Coven referral credit failed", [
-        `${referrer.name} brought in ${friendName} (${friendEmail}) but the $44 credit didn't apply in Stripe. Add it by hand on her customer.`,
+        `${referrer.name} brought in ${friendName} (${friendEmail}) but the $66 credit didn't apply in Stripe. Add it by hand on her customer.`,
       ]);
       return;
     }
@@ -259,7 +259,7 @@ export async function rewardReferrer(admin: SupabaseAdmin, stripe: Stripe, sessi
     paras: [
       `${friendName} just joined the Bad B*tch Coven through your link, ${firstName}, so your next month is on me. 💜`,
       canCredit
-        ? "The $44 credit is already on your account and comes off your next bill automatically. Bring another baddie and you get another month."
+        ? "The $66 credit is already on your account and comes off your next bill automatically. Bring another baddie and you get another month."
         : "I'm sending you a thank you myself.",
     ],
     button: { label: "go say hiii to her →", url: `${SITE}/community/room/general` },

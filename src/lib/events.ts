@@ -67,19 +67,51 @@ export const LA_COVEN_PRICE_ID = "price_1UcsgJJ6s9fRhiJoMLRxqvRu";
 export const LA_COVEN_CHECKOUT_URL = "https://buy.stripe.com/5kQbJ26wnh2n51E2yx7kc0Q";
 
 export const EVENTS: CosmicEvent[] = [
+  // The Winter Solstice Witchy Dinner (Betty, 8 Dec 2026): LA, hosted by Sublime, Monday 21 Dec 2026,
+  // 6:30pm to 9pm LA, $33 for everyone. VENUE TBC: add `venue` here once Betty confirms it, and the
+  // page, the confirmation email and the calendar link pick it up. The solstice is exact at 12:50pm LA
+  // that day (20:50 UTC), so the dinner is on the longest night itself.
+  {
+    slug: "winter-solstice-dinner",
+    href: "/baddie-coven/la#dinner",
+    title: "The Winter Solstice Witchy Dinner",
+    subtitle: "The Longest Night of the Year, in LA",
+    edition: "Winter Solstice",
+    badge: "LA Coven Dinner · IRL",
+    kind: "irl",
+    status: "published",
+    dateLabel: "Monday 21st of December 2026 · 6:30pm to 9pm LA",
+    startsAt: "2026-12-21T18:30:00-08:00",
+    timezoneLabel: "Los Angeles",
+    price: 33,
+    priceText: "$33 · anyone can come",
+    format: "In-person witchy dinner in Los Angeles, venue TBC",
+    image: "/events/bacari/candlelit-table.jpg",
+    imageAlt: "A long dinner table set with candles, lilac flowers and velvet cushions",
+    shortDescription:
+      "A witchy dinner on the longest night of the year, hosted by Sublime, Head Baddie of LA: rituals to close out 2026, manifesting a BIGGGG 2027 and a table full of new baddie besties.",
+    cta: "SAVE MY SEAT 🖤",
+    checkoutUrl: "https://buy.stripe.com/bJeaEY2g7bI3cu6ddb7kc1f",
+    collectsBirth: false,
+    bookingNotes: [
+      "Sublime, our Head Baddie of LA, is hosting, and we're closing out 2026 and calling in a BIGGGG 2027 together on the longest night of the year.",
+      "The venue is being locked in right now, so I'll email you the spot the moment it's confirmed. Come dressed like the witch who already has the big life. 🖤",
+    ],
+  },
   // The first LA Baddie Brunch (set by Betty 17 Nov 2026), hosted by Sublime Luv, LA Head Baddie. Lives on
   // the LA coven page (#brunch). Free for in-person coven members ($88/month, one brunch a month);
   // everyone else, $44 online members included, pays $49.
   // The $49 Payment Link closes itself after 9 sales (was 12, Betty 28 Nov). Food and drinks are paid at the restaurant.
   {
     slug: "baddie-brunch",
-    href: "/baddie-coven/la#brunch",
+    href: "/baddie-coven/la",
     title: "The Baddie Brunch",
     subtitle: "The First LA Coven Brunch",
     edition: "Sagittarius SZN",
     badge: "LA Coven Brunch · IRL",
     kind: "irl",
-    status: "published",
+    // Happened Sat 5 Dec 2026; its Payment Link was deactivated 8 Dec.
+    status: "past",
     dateLabel: "Saturday 5th of December 2026 · 11:30am to 1:30pm LA",
     startsAt: "2026-12-05T11:30:00-08:00",
     timezoneLabel: "Los Angeles",

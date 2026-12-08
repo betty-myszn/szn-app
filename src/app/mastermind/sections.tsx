@@ -216,7 +216,7 @@ export function CovenOrMastermind() {
           The coven is where you learn the magic and find your people at your own pace, and the mastermind is where I coach YOU, personally, through the biggest 90 days of your year.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4" style={{ marginTop: 32 }}>
-          {card({ name: "The Bad B*tch Coven", price: "$44 a month", forLine: "For magic, learning and finding your people, all year round.", items: COVEN_ITEMS, head: "var(--lav)", headInk: "var(--dark)", href: "/baddie-coven", cta: "see the coven" })}
+          {card({ name: "The Bad B*tch Coven", price: "$66 a month", forLine: "For magic, learning and finding your people, all year round.", items: COVEN_ITEMS, head: "var(--lav)", headInk: "var(--dark)", href: "/baddie-coven", cta: "see the coven" })}
           {card({ name: MASTERMIND.name, price: `${MASTERMIND_PRICE} for 90 days`, forLine: "For BIG moves in 90 days, with me coaching you one to one.", items: MASTERMIND_ITEMS, head: "var(--pink)", headInk: "#fff", href: "#waitlist", cta: "apply for a spot" })}
         </div>
       </div>

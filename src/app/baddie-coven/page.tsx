@@ -19,16 +19,16 @@ import { OFFERS, PODCAST, type OfferSlug } from "@/lib/offers";
 export const metadata: Metadata = {
   title: "The Bad B*tch Coven, a Magical Membership for Women",
   description:
-    "A coven for women who are done hiding their magic and ready to discover their soul blueprint, reclaim their power, make their own money, express themselves wildly and create their most extraordinary lives. The $44 a month founding price ends at midnight UK on Christmas Eve.",
+    "A coven for women who are done hiding their magic and ready to discover their soul blueprint, reclaim their power, make their own money, express themselves wildly and create their most extraordinary lives. $66 a month, cancel anytime.",
   alternates: { canonical: "/baddie-coven" },
   openGraph: {
     title: "The Bad B*tch Coven 🦄",
-    description: "Become more of who you are. Create the life you came here to live. $44 a month founding price until Christmas Eve.",
+    description: "Become more of who you are. Create the life you came here to live. $66 a month, cancel anytime.",
     url: "/baddie-coven",
     type: "website",
     // A designed share card (her photo + foil "the bad b*tch coven" sticker), so links on Threads,
     // Instagram and WhatsApp look like the page instead of plain text.
-    images: [{ url: "/coven/og-my-szn-women.jpg", width: 1200, height: 630, alt: "The Bad B*tch Coven. More money, more friends, more magic, more you. $44 founding price." }],
+    images: [{ url: "/coven/og-my-szn-women.jpg", width: 1200, height: 630, alt: "The Bad B*tch Coven. More money, more friends, more magic, more you. $66 a month." }],
   },
   twitter: { card: "summary_large_image", images: ["/coven/og-my-szn-women.jpg"] },
 };
@@ -152,9 +152,9 @@ const FAQS = [
   ["I'm a total beginner. Can I join?", "YESSS. You can be a serious businesswoman who casts spells, an astrologer who loves fashion or somebody who bought her very first tarot deck this week. Curiosity is the only requirement."],
   ["Is it online?", "It is, so you can join from anywhere in the world and connect with witchy women everywhere, wearing whatever you like."],
   ["Do I need art supplies or witchy tools?", "You don't need to be an artist, own expensive supplies or make anything remotely Instagram-worthy. Bring a notebook, your curiosity and that candle you've been saving."],
-  ["How much will it cost?", "Founding baddies pay $44 a month, locked in for as long as you stay. That's your monthly coven circle, your personalised platform with the astrology of every season, the rituals, the prompts and the coven chat rooms. Founding spots are limited, and once they're gone the price goes up. 💸"],
-  ["Can I cancel?", "Anytime, babe. Cancel in a couple of clicks from your settings, with no calls, no forms and no guilt trips. Your founding price stays yours for as long as you stay. 💜"],
-  ["When can I join?", "Right now, babe! The coven is open until midnight UK on Christmas Eve, and that's the LAST day to lock in the $44 founding price, because it goes up after that and it's not coming back. Our FIRST EVER coven event was the 11/11 manifestation workshop, and the full replay is waiting inside for you the moment you join. 🪄"],
+  ["How much will it cost?", "It's $66 a month. That's your monthly coven circle, your personalised platform with the astrology of every season, the rituals, the prompts and the coven chat rooms. 💸"],
+  ["Can I cancel?", "Anytime, babe. Cancel in a couple of clicks from your settings, with no calls, no forms and no guilt trips. 💜"],
+  ["When can I join?", "Right now, babe! The coven is open, and you get instant access the moment you join. Our FIRST EVER coven event was the 11/11 manifestation workshop, and the full replay is waiting inside for you the moment you join. 🪄"],
 ];
 
 // 04: the astro map, three things it does beyond the ranked list.
@@ -269,7 +269,7 @@ function OfferBlock() {
     <Section bg="var(--pink)">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
         <div>
-          <div className="mb-5"><span className="holo-sticker" style={{ transform: "rotate(-3deg)" }}>12 · founding baddies</span></div>
+          <div className="mb-5"><span className="holo-sticker" style={{ transform: "rotate(-3deg)" }}>12 · join the coven</span></div>
           <h2 className="display" style={h2}>everything you get, <span style={{ color: "#fff" }}>babe. 💖</span></h2>
           <div className="grid gap-3" style={{ marginTop: 26 }}>
             {EVERYTHING.map((t) => (
@@ -281,18 +281,17 @@ function OfferBlock() {
           </div>
         </div>
         <div style={{ background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 26, boxShadow: "10px 12px 0 var(--dark)", padding: "28px 28px 30px" }}>
-          <div style={{ fontFamily: pp, fontSize: 13, fontWeight: 800, letterSpacing: "0.16em", textTransform: "uppercase" }}>💸 founding baddie price</div>
+          <div style={{ fontFamily: pp, fontSize: 13, fontWeight: 800, letterSpacing: "0.16em", textTransform: "uppercase" }}>💸 the coven</div>
           <div className="flex items-baseline gap-2" style={{ marginTop: 6 }}>
-            <span style={{ fontFamily: pp, fontSize: "clamp(84px, 11vw, 124px)", fontWeight: 800, lineHeight: 1, letterSpacing: "-0.05em" }}>$44</span>
+            <span style={{ fontFamily: pp, fontSize: "clamp(84px, 11vw, 124px)", fontWeight: 800, lineHeight: 1, letterSpacing: "-0.05em" }}>$66</span>
             <span style={{ fontFamily: pp, fontSize: 28, fontWeight: 800 }}>/month</span>
           </div>
-          <div style={{ fontFamily: pp, fontSize: 16, fontWeight: 800, marginTop: 6 }}>locked in for as long as you stay a member · cancel anytime</div>
+          <div style={{ fontFamily: pp, fontSize: 16, fontWeight: 800, marginTop: 6 }}>or $600 a year · cancel anytime</div>
           <div className="hd-foil" style={{ marginTop: 18, border: "var(--border)", borderRadius: 14, padding: "12px 14px", fontFamily: pp, fontSize: 15.5, fontWeight: 800, color: "var(--dark)" }}>🎥 the 11/11 workshop replay is INCLUDED</div>
           <p style={{ fontFamily: pp, fontSize: 19, fontWeight: 800, lineHeight: 1.2, margin: "20px 0 4px" }}>
-            <CovenOpenSwitch open={<>OPEN NOW, UNTIL MIDNIGHT UK ON CHRISTMAS EVE.</>} closed={<>THE FOUNDING PRICE HAS CLOSED.</>} />
+            THE COVEN IS OPEN NOW.
           </p>
-          <p style={{ fontSize: 15.5, lineHeight: 1.5, fontWeight: 700, margin: 0 }}>⏳ Limited founding spots. Once they&apos;re gone, the price goes UP.</p>
-          <CovenCountdown />
+                    <CovenCountdown />
           <div style={{ marginTop: 18 }}><CovenJoinCta className="no-underline btn-pink" style={{ ...cta, display: "block", textAlign: "center", padding: "20px 14px" }} /></div>
         </div>
       </div>
@@ -311,10 +310,10 @@ function JoinBand() {
           <MoreLine ink="#fff" />
         </div>
         <div style={{ background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 24, boxShadow: "8px 10px 0 var(--pink)", padding: "26px 26px 28px" }}>
-          <div style={{ fontFamily: pp, fontSize: "clamp(30px, 4vw, 42px)", fontWeight: 800, lineHeight: 1.05, letterSpacing: "-0.03em" }}>$44 a month, <span className="pk">locked in for as long as you stay.</span></div>
+          <div style={{ fontFamily: pp, fontSize: "clamp(30px, 4vw, 42px)", fontWeight: 800, lineHeight: 1.05, letterSpacing: "-0.03em" }}>$66 a month, <span className="pk">cancel anytime.</span></div>
           <CovenCountdown />
           <div style={{ marginTop: 18 }}><CovenJoinCta className="no-underline btn-pink" style={{ ...cta, display: "block", textAlign: "center", padding: "20px 14px" }} /></div>
-          {/* Yearly + gift (24 Nov 2026): quieter than the main button, so $44/month stays the obvious choice. */}
+          {/* Yearly + gift (24 Nov 2026): quieter than the main button, so monthly stays the obvious choice. */}
           <div style={{ marginTop: 12, display: "grid", gap: 10 }}>
             <CovenJoinCta plan="yearly" className="no-underline" style={{ display: "block", textAlign: "center", border: "var(--border)", borderRadius: 999, padding: "14px 12px", fontFamily: pp, fontSize: 14, fontWeight: 800, color: "var(--dark)", background: "var(--lav-light)" }} />
             <Link href="/baddie-coven/gift" className="no-underline" style={{ display: "block", textAlign: "center", fontFamily: pp, fontSize: 14, fontWeight: 800, color: "var(--dark)", textDecoration: "underline" }}>🎁 or gift the coven to a baddie →</Link>
@@ -366,7 +365,7 @@ export default function BaddieCovenPage() {
           </div>
         }
         tone="lav"
-        kicker="founding baddies · $44 a month"
+        kicker="the coven · $66 a month"
         ctaButton={(style) => <CovenJoinCta style={style} />}
         title="welcome to the coven,"
         accent="babe!"
@@ -381,8 +380,8 @@ export default function BaddieCovenPage() {
             </div>
             {/* The launch in one glance: deadline, price, countdown. The 11/11 detail lives in section 06. */}
             <div className="holo-edge" style={{ marginTop: 20, background: "#fff", border: "2px solid var(--dark)", borderRadius: 16, padding: "14px 18px", maxWidth: 620 }}>
-              <div style={{ fontFamily: pp, fontSize: 17, fontWeight: 800, lineHeight: 1.3 }}>✨ <CovenOpenSwitch open={<>The coven is OPEN until midnight UK on Christmas Eve, the final day of the $44 founding price.</>} closed={<>The $44 founding price has closed.</>} /></div>
-              <p style={{ margin: "6px 0 0", fontSize: 15, lineHeight: 1.5, fontWeight: 700 }}><span style={{ color: "var(--pink)" }}>$44 a month, locked in for as long as you stay, and you can cancel anytime.</span> Founding spots are limited, and the price goes up after that. 💸</p>
+              <div style={{ fontFamily: pp, fontSize: 17, fontWeight: 800, lineHeight: 1.3 }}>✨ The coven is OPEN, and you&apos;re in the moment you join.</div>
+              <p style={{ margin: "6px 0 0", fontSize: 15, lineHeight: 1.5, fontWeight: 700 }}><span style={{ color: "var(--pink)" }}>$66 a month, and you can cancel anytime.</span> 💸</p>
               <CovenCountdown />
             </div>
           </>
@@ -542,16 +541,16 @@ export default function BaddieCovenPage() {
           <div>
             <div className="tag mb-5">🌴 in LA?</div>
             <h2 className="display" style={h2}>meet your coven <span className="pk">IRL in LA.</span></h2>
-            <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>LOS ANGELES BADDIESSSSS 💖 Our first Baddie Brunch is Saturday 5th of December, 11:30am to 1:30pm in Silver Lake, hosted by Sublime Luv, our LA Head Baddie.</p>
-            <p style={copy}>Two hours of astrology, manifestation, journaling, delicious food and meeting your new baddie besties, with a printed astrology guide Betty writes from YOUR birth chart.</p>
-            <p style={{ ...copy, fontWeight: 700 }}>The brunch isn&apos;t included in the $44 online coven: grab a $49 ticket, or join the in-person coven for $88 a month, which gets you EVERYTHING online plus a free place at one Baddie Brunch every month.</p>
+            <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>LOS ANGELES BADDIESSSSS 🖤 Our Winter Solstice Witchy Dinner is Monday 21st of December, 6:30pm to 9pm, hosted by Sublime Luv, our LA Head Baddie.</p>
+            <p style={copy}>Solstice rituals to close out 2026, manifesting a BIGGGG 2027 and meeting your new baddie besties on the longest night of the year.</p>
+            <p style={{ ...copy, fontWeight: 700 }}>Anyone can grab a $33 seat, no membership needed. Want more of your LA girls? The in-person coven is $88 a month and gets you EVERYTHING online plus a free place at one Baddie Brunch every month.</p>
             <Link href="/baddie-coven/la" className="no-underline" style={{ ...cta, marginTop: 10 }}>meet the LA coven 🌴</Link>
           </div>
-          <Link href="/baddie-coven/la#brunch" className="no-underline" style={{ display: "block", position: "relative" }}>
+          <Link href="/baddie-coven/la#dinner" className="no-underline" style={{ display: "block", position: "relative" }}>
             <div style={{ border: "var(--border)", borderRadius: 18, overflow: "hidden", transform: "rotate(1.5deg)" }}>
-              <Image src="/events/bacari/patio-fire-pit.jpg" alt="The Bacari Silver Lake patio, home of the first LA Baddie Brunch" width={1600} height={1066} loading="eager" sizes="(max-width: 768px) 100vw, 480px" style={{ display: "block", width: "100%", height: "auto" }} />
+              <Image src="/events/bacari/candlelit-table.jpg" alt="A long dinner table set with candles, lilac flowers and velvet cushions" width={1200} height={1600} loading="eager" sizes="(max-width: 768px) 100vw, 480px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
-            <span className="holo-sticker" style={{ position: "absolute", left: 12, bottom: -14, transform: "rotate(-3deg)" }}>🪩 the baddie brunch · sat 5th of december</span>
+            <span className="holo-sticker" style={{ position: "absolute", left: 12, bottom: -14, transform: "rotate(-3deg)" }}>🖤 solstice witchy dinner · mon 21st of december</span>
           </Link>
         </div>
       </Section>

@@ -28,7 +28,7 @@ export default function FreeEventUpsells({
           <div style={{ fontFamily: pp, fontSize: 22, fontWeight: 800, lineHeight: 1.15, margin: "10px 0 8px" }}>The Bad B*tch Coven</div>
           <p style={{ margin: 0, fontSize: 15.5, lineHeight: 1.65 }}>Keep this energy going every single month. Inside the coven you get your own personalised platform built around YOUR chart and Human Design, a live coven workshop with me every month and a whole coven of baddies going after big lives right alongside you.</p>
           <p style={{ margin: "12px 0 0", fontSize: 15, lineHeight: 1.6, fontWeight: 800 }}>
-            {founding ? "$44 a month founding price, locked in for as long as you stay, until midnight UK on Christmas Eve." : "Join the waitlist to hear the moment the coven opens again."}
+            {founding ? "$66 a month, and you can cancel anytime." : "Join the waitlist to hear the moment the coven opens again."}
           </p>
           <Link href="/baddie-coven" className="no-underline" style={btn}>{founding ? "join the coven" : "see the coven"}</Link>
         </div>

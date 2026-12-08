@@ -58,14 +58,14 @@ export default function ResultsUpsell({ name }: { name?: string }) {
         {/* The coven, featured: foil card, so everything on it stays solid black (no holo on holo). */}
         <div className="hd-foil" style={{ position: "relative", marginTop: 40, border: "var(--border)", borderRadius: 24, padding: "30px 28px", boxShadow: "10px 12px 0 var(--dark)", color: "var(--dark)" }}>
           <span style={{ position: "absolute", top: -14, right: 18, transform: "rotate(4deg)", background: "var(--dark)", color: "#fff", borderRadius: 999, padding: "7px 14px", fontFamily: pp, fontSize: 11, fontWeight: 800, letterSpacing: "0.12em", textTransform: "uppercase" }}>
-            <CovenOpenSwitch open={<>founding price · ends christmas eve</>} closed={<>founding price · join the waitlist</>} />
+            <CovenOpenSwitch open={<>now open · $66 a month</>} closed={<>founding price · join the waitlist</>} />
           </span>
           <div className="md:flex md:items-center md:justify-between gap-8">
             <div style={{ maxWidth: 600 }}>
-              <div style={{ fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.16em", textTransform: "uppercase" }}>{coven.emoji} founding witches · {coven.price}</div>
+              <div style={{ fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.16em", textTransform: "uppercase" }}>{coven.emoji} join the coven · {coven.price}</div>
               <h3 style={{ fontFamily: pp, fontSize: "clamp(26px, 4vw, 36px)", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.05, margin: "10px 0 10px" }}>{coven.name.toLowerCase()}.</h3>
               <p style={{ fontSize: 16, lineHeight: 1.65, margin: 0, fontWeight: 600 }}>
-                Your monthly coven circle, personal guidance for every single season on the platform I built, rituals, money magic and a whole coven of baddies doing it with you. Founding witches lock in $44 a month for as long as they stay, and the replay of our FIRST EVER event, the 11/11 manifestation workshop, is waiting inside for you. 🪄
+                Your monthly coven circle, personal guidance for every single season on the platform I built, rituals, money magic and a whole coven of baddies doing it with you. It&apos;s $66 a month, you can cancel anytime, and the replay of our FIRST EVER event, the 11/11 manifestation workshop, is waiting inside for you. 🪄
               </p>
             </div>
             <Link href={coven.href} onClick={() => click("baddie_coven")} className="no-underline inline-block" style={{ marginTop: 20, flexShrink: 0, background: "var(--dark)", color: "#fff", fontFamily: pp, fontSize: 13, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", padding: "16px 26px", borderRadius: 999, whiteSpace: "nowrap" }}>

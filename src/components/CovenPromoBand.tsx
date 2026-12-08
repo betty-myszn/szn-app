@@ -15,11 +15,11 @@ export default function CovenPromoBand() {
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-10 lg:gap-14 items-center">
         <div>
           <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>
-            <CovenOpenSwitch open={<>🦄 the bad b*tch coven · founding price ends christmas eve</>} closed={<>🦄 the bad b*tch coven</>} />
+            <CovenOpenSwitch open={<>🦄 the bad b*tch coven · open now</>} closed={<>🦄 the bad b*tch coven</>} />
           </span>
           <h2 className="display" style={{ fontSize: "clamp(42px, 5.2vw, 72px)", color: "var(--dark)", lineHeight: 0.95, marginTop: 22 }}>
             <CovenOpenSwitch
-              open={<>the doors are<br /><span className="pk">OPEN.</span></>}
+              open={<>the coven is<br /><span className="pk">OPEN.</span></>}
               closed={<>the bad b*tch<br /><span className="pk">coven.</span></>}
             />
           </h2>
@@ -39,7 +39,7 @@ export default function CovenPromoBand() {
             <Link href={coven.href} className="no-underline" style={{ display: "inline-block", background: "var(--dark)", color: "#fff", fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", padding: "20px 36px" }}>
               <CovenOpenSwitch open={<>join the coven</>} closed={<>{coven.cta}</>} /> →
             </Link>
-            <span style={{ fontFamily: pp, fontSize: 16, fontWeight: 800, color: "var(--dark)" }}>$44/month founding price</span>
+            <span style={{ fontFamily: pp, fontSize: 16, fontWeight: 800, color: "var(--dark)" }}>$66 a month</span>
           </div>
         </div>
         <Link href={coven.href} aria-label={coven.name} className="block" style={{ position: "relative", justifySelf: "center" }}>

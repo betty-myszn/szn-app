@@ -30,7 +30,7 @@ export default function BringABaddie({ memberId }: { memberId: string }) {
         every friend you bring = <span className="pk">a free month.</span>
       </h2>
       <p style={{ fontSize: 16.5, lineHeight: 1.5, fontWeight: 600, margin: "10px 0 0", maxWidth: 620 }}>
-        Send her your link. When she joins, $44 comes off your next bill automatically, and there&apos;s no limit, so five friends means five free months. 💸
+        Send her your link. When she joins, $66 comes off your next bill automatically, and there&apos;s no limit, so five friends means five free months. 💸
       </p>
       <div className="flex flex-wrap items-center gap-3" style={{ marginTop: 18 }}>
         {/* Solid black on the foil: never holo (or pink) on holo. */}

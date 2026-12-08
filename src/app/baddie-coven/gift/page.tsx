@@ -77,7 +77,7 @@ export default function CovenGiftPage() {
             <a href={COVEN_GIFT_CHECKOUT_URL} className="no-underline btn-pink" style={cta}>🎁 gift the coven · $132 →</a>
           </div>
           <p style={{ fontSize: 15, fontWeight: 700, margin: "18px 0 0" }}>
-            Want the coven for yourself too? <Link href="/baddie-coven" style={{ color: "var(--dark)", textDecoration: "underline" }}>Join for $44 a month</Link> before the founding price ends on Christmas Eve.
+            Want the coven for yourself too? <Link href="/baddie-coven" style={{ color: "var(--dark)", textDecoration: "underline" }}>Join for $66 a month</Link>.
           </p>
         </div>
       </section>

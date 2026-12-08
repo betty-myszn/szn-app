@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Band, WaitlistBand } from "@/components/Offer";
-import BaddieBrunch, { BRUNCH_FAQS } from "@/components/BaddieBrunch";
+import SolsticeDinner, { DINNER_FAQS } from "@/components/SolsticeDinner";
 import BrunchMagicBand from "@/components/BrunchMagicBand";
 
 // The LA Bad B*tch Coven, the coven in real life in Los Angeles, with the Baddie Brunch sitting right
@@ -11,13 +11,13 @@ import BrunchMagicBand from "@/components/BrunchMagicBand";
 // brunch: those members pay the $49 ticket or upgrade. Voice follows Betty's launch caption.
 
 export const metadata: Metadata = {
-  title: "The Baddie Brunch LA, Saturday 5th of December at Bacari Silver Lake | The LA Bad B*tch Coven",
+  title: "The Winter Solstice Witchy Dinner LA, Monday 21st of December | The LA Bad B*tch Coven",
   description:
-    "The Baddie Brunch, Sagittarius season edition: Saturday 5th of December at Bacari Silver Lake, hosted by Sublime Luv. Brunch, manifesting, new friends and your own printed astrology guide. $49, no membership needed.",
+    "The Winter Solstice Witchy Dinner: Monday 21st of December, 6:30pm to 9pm in LA, hosted by Sublime Luv. Solstice rituals, manifesting a BIG 2027 and new baddie besties. $33, no membership needed.",
   alternates: { canonical: "/baddie-coven/la" },
   openGraph: {
-    title: "The LA Bad B*tch Coven + The Baddie Brunch 🪩",
-    description: "Saturday 5th of December at Bacari Silver Lake. $49, anyone can come, no membership needed.",
+    title: "The LA Bad B*tch Coven + The Winter Solstice Witchy Dinner 🖤",
+    description: "Monday 21st of December, 6:30pm to 9pm in LA. $33, anyone can come, no membership needed.",
     url: "/baddie-coven/la",
     type: "website",
     images: [{ url: "/events/brunch-mood/women-toasting.jpg", width: 1600, height: 1066, alt: "A table of women clinking pink cocktails together at brunch" }],
@@ -48,11 +48,8 @@ const FIT = [
 ];
 
 const FAQS: [string, string][] = [
-  ["Do I have to join anything to come to the brunch?", "Not at all, babe. Anyone can grab a $49 ticket for the Baddie Brunch, no membership and nothing to cancel."],
-  ["When is the first Baddie Brunch?", "Saturday 5th of December, 11:30am to 1:30pm, hosted by Sublime Luv, our LA Head Baddie. Tickets are $49 and booking stays open until all 9 seats are taken."],
-  ["Where in LA is it?", "The first Baddie Brunch is at Bacari Silver Lake, 3626 Sunset Blvd, on their gorgeous tree-shaded patio."],
-  ["Will there be more?", "YESSS. This is the first LA Baddie Brunch, and there'll be one every season, plus dinners, workshops and magical gatherings. Join the LA list at the bottom of this page to hear first."],
-  ...BRUNCH_FAQS,
+  ...DINNER_FAQS,
+  ["Will there be more?", "YESSS. The Baddie Brunch is back in January, plus more dinners, workshops and magical gatherings. Join the LA list at the bottom of this page to hear first."],
   ["Can I come on my own?", "YESSS, and most women will. You'll walk in solo and leave with a whole crew, that's kind of the point."],
   ["Do I need to know astrology or witchcraft?", "Not even a little. Total beginners are welcome, and the women who've been doing this for years love helping you figure out your chart."],
 ];
@@ -62,10 +59,9 @@ const card = { border: "2px solid var(--dark)", borderRadius: 18, background: "#
 export default function LaCovenPage() {
   return (
     <>
-      {/* The brunch opens the page (Betty, 23 Nov 2026): the event and the $49 ticket anyone can buy come
-          first. Ticket only from 25 Nov 2026 (Betty): no membership pitch on this page until after the brunch. */}
-      <BaddieBrunch
-        hero
+      {/* The next LA gathering opens the page: the Winter Solstice Witchy Dinner, 21 Dec 2026 (Betty, 8 Dec),
+          replacing the 5 Dec Baddie Brunch that opened it before. */}
+      <SolsticeDinner
         afterHero={
           /* Sublime, the LA Head Baddie, straight after the hero (Betty, 25 Nov 2026): she answers "who
              will I talk to if I come alone?". Bio from her own DM to Betty, 18 Nov 2026. */

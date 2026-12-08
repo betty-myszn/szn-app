@@ -5,7 +5,7 @@
 const pp = "var(--font-poppins), Poppins, sans-serif";
 
 const ROWS: [string, string, string][] = [
-  ["Monthly membership", "$44", "$88"],
+  ["Monthly membership", "$66", "$88"],
   ["Online workshops and activations", "Included", "Included"],
   ["Community and friendship matching", "Included", "Included"],
   ["One Baddie Brunch every month", "$49 ticket", "FREE"],

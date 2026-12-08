@@ -28,8 +28,8 @@ export function withReferral(url: string, ref: string | null): string {
 }
 
 // The coven's main button. Outside the founding window it goes to the waitlist form; inside it,
-// straight to the $44/month Stripe checkout. Renders the waitlist version on the server and flips
-// after mount, because the server can't know the visitor's "now". `plan="yearly"` is the $444/year link.
+// straight to the $66/month Stripe checkout. Renders the waitlist version on the server and flips
+// after mount, because the server can't know the visitor's "now". `plan="yearly"` is the $600/year link.
 export default function CovenJoinCta({ style, className = "no-underline", plan = "monthly" }: { style?: CSSProperties; className?: string; plan?: "monthly" | "yearly" }) {
   // Start from the real window (not "closed"), so the server HTML, link previews and slow phones never
   // show "join the waitlist" while the coven is open. The tick below corrects it at the exact moment.
@@ -46,13 +46,13 @@ export default function CovenJoinCta({ style, className = "no-underline", plan =
   if (plan === "yearly") {
     return (
       <a href={withReferral(COVEN_YEARLY_CHECKOUT_URL, ref)} className={className} style={style}>
-        💸 or pay yearly · $444 (2 months free)
+        💸 or pay yearly · $600
       </a>
     );
   }
   return (
     <a href={withReferral(COVEN_CHECKOUT_URL, ref)} className={className} style={style}>
-      🔮 join the coven · $44/month
+      🔮 join the coven · $66/month
     </a>
   );
 }

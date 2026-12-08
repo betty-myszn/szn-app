@@ -1,12 +1,14 @@
 // Client-safe pieces of the Coven offers (prices, links, referral helpers). The server-side handlers
 // live in coven-offers.ts, which re-exports these.
 
-export const COVEN_YEARLY_PRICE_ID = "price_1UfPYjJ6s9fRhiJoNukQujnY";
-export const COVEN_YEARLY_CHECKOUT_URL = "https://buy.stripe.com/4gM3cw8EvcM751E5KJ7kc17";
+// $600/year from 8 Dec 2026 (link plink_1UkSBgJ6s9fRhiJodJ5Y0seA). The $444 founding yearly
+// (price_1UfPYjJ6s9fRhiJoNukQujnY) stays registered in stripe-tiers.ts for the members already on it.
+export const COVEN_YEARLY_PRICE_ID = "price_1UkSBfJ6s9fRhiJouwjthSuh";
+export const COVEN_YEARLY_CHECKOUT_URL = "https://buy.stripe.com/aFaaEY4ofaDZ65Iehf7kc1e";
 export const COVEN_GIFT_PRICE_ID = "price_1UfPYkJ6s9fRhiJo7ONev0us";
 export const COVEN_GIFT_LINK_ID = "plink_1UfPYlJ6s9fRhiJoFREPH5Hv";
 export const COVEN_GIFT_CHECKOUT_URL = "https://buy.stripe.com/28E8wQ8Ev9zV79M4GF7kc18";
-export const COVEN_REFERRAL_CREDIT_CENTS = 4400;
+export const COVEN_REFERRAL_CREDIT_CENTS = 6600; // one month at the $66 price (was $44 until 8 Dec 2026)
 
 /** Christmas morning, UK. The nightly job (01:00 UTC) delivers scheduled gifts on its first run from here. */
 export const CHRISTMAS_DELIVERY_AT = Date.parse("2026-12-25T00:00:00Z");
