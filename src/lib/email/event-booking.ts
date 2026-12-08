@@ -24,9 +24,10 @@ function irlBookingHtml(event: CosmicEvent, firstName: string, member: boolean):
       }).toString()}`
     : "";
   const link = "color:#1a1a1a;font-weight:700;text-decoration:underline;";
+  const girls = event.timezoneLabel === "New York" ? "NYC girls" : "LA girls";
   const opener = member
-    ? `Your free LA coven seat is saved for ${event.title}, and I am SOOOO excited for you to meet your LA girls.`
-    : `You're IN for ${event.title}, and I am SOOOO excited for you to meet your LA girls.`;
+    ? `Your free LA coven seat is saved for ${event.title}, and I am SOOOO excited for you to meet your ${girls}.`
+    : `You're IN for ${event.title}, and I am SOOOO excited for you to meet your ${girls}.`;
   const rest = event.bookingNotes ?? [];
   const whenBlock = `<p style="margin:0 0 16px;"><strong>When: ${esc(event.dateLabel)}</strong>${v ? `<br><strong>Where: ${esc(v.name)}, ${esc(v.address)}</strong><br><a href="${v.mapUrl}" style="${link}">Open the map 📍</a>` : ""}${calendarUrl ? ` · <a href="${calendarUrl}" style="${link}">Add it to my calendar 📅</a>` : ""}</p>`;
   const html = `<!doctype html><html><body style="margin:0;padding:0;background:#ffffff;">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { OfferHero, Band, WaitlistBand } from "@/components/Offer";
 import BrunchMagicBand from "@/components/BrunchMagicBand";
+import ManifestBrunch2027, { BRUNCH_2027_NYC_FAQS } from "@/components/ManifestBrunch2027";
 
 // The NYC Bad B*tch Coven: the in-person coven coming to New York (Betty, 18 Nov 2026). Waitlist only:
 // no date, venue, price or Head Baddie is set, so none is printed. Modelled on LA's monthly Baddie
@@ -45,9 +46,9 @@ const FIT = [
 ];
 
 const FAQS: [string, string][] = [
-  ["When is the first NYC Baddie Brunch?", "We're picking the date and the spot with the women on this waitlist, so put your name down and you'll hear it before anybody else."],
-  ["Where in New York will it be?", "Somewhere gorgeous, and the venue goes to the waitlist first. Tell us which part of the city you're in when you sign up, because it genuinely helps us choose."],
-  ["How much will it cost?", "NYC pricing isn't set yet, and the waitlist hears it first."],
+  ["When is the first NYC event?", "The 2027 Manifestation Brunch on Saturday 16th of January, with Betty there in person. Seats are $111 and include your printed 2027 astrology guide."],
+  ["Where in New York will it be?", "We're locking in the venue and the time right now, and everyone who books gets both by email the moment they're confirmed."],
+  ...BRUNCH_2027_NYC_FAQS.slice(1),
   ["Can I come on my own?", "YESSS, and most women will. You'll walk in solo and leave with a whole crew, that's kind of the point."],
   ["Do I need to know astrology or witchcraft?", "Not even a little. Total beginners are welcome, and your personalised guide explains everything in plain English."],
   ["I can't wait. Is there anything I can join now?", "The online Bad B*tch Coven is for witchy women everywhere, with a live coven circle every month, your personalised astrology platform and the coven chat rooms."],
@@ -96,6 +97,9 @@ export default function NycCovenPage() {
           </>
         }
       />
+
+      {/* The first NYC event: The 2027 Manifestation Brunch, Sat 16 Jan 2027 (Betty, 8 Dec 2026). */}
+      <ManifestBrunch2027 slug="manifest-2027-brunch-nyc" />
 
       {/* The form sits straight under the hero (Betty, 27 Nov 2026): most visitors arrive warm from
           Threads and came to sign up, so they shouldn't scroll 7,000px to do it. The rest of the page

@@ -67,6 +67,36 @@ export const LA_COVEN_PRICE_ID = "price_1UcsgJJ6s9fRhiJoMLRxqvRu";
 export const LA_COVEN_CHECKOUT_URL = "https://buy.stripe.com/5kQbJ26wnh2n51E2yx7kc0Q";
 
 export const EVENTS: CosmicEvent[] = [
+  // The NYC 2027 Manifestation Brunch (Betty, 8 Dec 2026): same as LA's, the following Saturday,
+  // Sat 16 Jan 2027, $111, Betty in person. VENUE + TIME TBC: add venue/startsAt here and update its
+  // CITY entry in ManifestBrunch2027.tsx once Betty confirms.
+  {
+    slug: "manifest-2027-brunch-nyc",
+    href: "/baddie-coven/nyc#brunch-2027",
+    title: "The 2027 Manifestation Brunch, NYC",
+    subtitle: "Part Workshop, Part Brunch, with Betty in New York",
+    edition: "2027",
+    badge: "NYC Brunch with Betty · IRL",
+    kind: "irl",
+    status: "published",
+    dateLabel: "Saturday 16th of January 2027 · time TBC · New York",
+    startsAt: null,
+    timezoneLabel: "New York",
+    price: 111,
+    priceText: "$111 · with Betty, in person",
+    format: "In-person manifestation workshop brunch in New York, venue TBC",
+    image: "/events/brunch-mood/pink-round-table.jpg",
+    imageAlt: "A round pink brunch table laid with plates, toast and coffee",
+    shortDescription:
+      "Part workshop, part brunch, with Betty in person in New York: your own 2027 astrology guide written from YOUR birth chart and printed for you, everything you need to know about the astrology of 2027 and manifestation exercises to make it your BIGGEST year yet.",
+    cta: "GRAB MY SEAT 🗽",
+    checkoutUrl: "https://buy.stripe.com/cNibJ2f2TaDZ8dQ4GF7kc1h",
+    collectsBirth: true,
+    bookingNotes: [
+      "I'm flying in to be there with you in person, and I'm writing your 2027 guide from your birth chart, printed and waiting for you at the table.",
+      "We're locking in the venue and the time right now, and I'll email you both the moment they're confirmed.",
+    ],
+  },
   // The 2027 Manifestation Brunch (Betty, 8 Dec 2026): part workshop, part brunch, printed 2027 guide.: LA, Sunday 10 Jan 2027, Betty there in person,
   // $111 for everyone, at Bacari Silver Lake again. Includes her own 2027 guide written from her chart (so
   // birth details are collected), the astrology to know for 2027 and manifestation exercises. TIME TBC: set

@@ -8,14 +8,31 @@ import { SITE_URL } from "@/lib/site";
 // Betty there in person, $111. Sits on the LA coven page under the Solstice dinner (#brunch-2027).
 // Time TBC: once startsAt is set in events.ts, swap the "time TBC" box for the real time.
 
-const SLUG = "manifest-2027-brunch";
+// One component, two cities (Betty, 8 Dec 2026: "nyc manifestation brunch same one for the following
+// saturday too"). NYC venue + time are TBC: when they're set, fill in its CITY entry and events.ts.
+type City = { side: { src: string; w: number; h: number; alt: string }; page: string; dateLine: string; day: string; boxLabel: string; boxTitle: string; boxNote: string; where: string; startDate: string; place: Record<string, unknown> };
+const CITY: Record<string, City> = {
+  "manifest-2027-brunch": {
+    side: { src: "/events/bacari/patio-fire-pit.jpg", w: 1600, h: 1066, alt: "The Bacari Silver Lake patio, with a fire pit, string lights and bistro tables under the trees" },
+    page: "/baddie-coven/la", dateLine: "LA · Sunday 10th of January · Bacari Silver Lake", day: "Sunday 10th of January at Bacari Silver Lake",
+    boxLabel: "⏰ time TBC", boxTitle: "sunday brunch at bacari", boxNote: "we'll email you the exact time the moment it's locked in",
+    where: "Bacari Silver Lake", startDate: "2027-01-10",
+    place: { "@type": "Place", name: "Bacari Silver Lake", address: { "@type": "PostalAddress", streetAddress: "3626 Sunset Blvd", addressLocality: "Los Angeles", addressRegion: "CA", postalCode: "90026", addressCountry: "US" } },
+  },
+  "manifest-2027-brunch-nyc": {
+    side: { src: "/events/brunch-mood/pink-round-table.jpg", w: 1600, h: 1066, alt: "A round pink brunch table laid with plates, toast and coffee" },
+    page: "/baddie-coven/nyc", dateLine: "NYC · Saturday 16th of January", day: "Saturday 16th of January in New York",
+    boxLabel: "📍 venue + time TBC", boxTitle: "saturday brunch in new york", boxNote: "we'll email you the spot and the time the moment they're locked in",
+    where: "New York", startDate: "2027-01-16",
+    place: { "@type": "Place", name: "New York (venue TBC)", address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" } },
+  },
+};
 const pp = "var(--font-poppins), Poppins, sans-serif";
 const button = (bg: string, ink = "#fff") => ({ display: "inline-block", background: bg, color: ink, fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" as const, padding: "20px 32px", border: "2px solid var(--dark)" });
 const frame = { border: "2px solid var(--dark)", borderRadius: 18, overflow: "hidden", background: "#fff" } as const;
 const birthNote = "Your 2027 guide is written from YOUR chart, so I need your birth details. They stay private and are only used for your guide. 🔒";
 
 const TOAST = { src: "/events/brunch-mood/women-toasting.jpg", w: 1600, h: 1066, alt: "A table of women clinking pink cocktails together at brunch" };
-const PATIO = { src: "/events/bacari/patio-fire-pit.jpg", w: 1600, h: 1066, alt: "The Bacari Silver Lake patio, with a fire pit, string lights and bistro tables under the trees" };
 
 const GETS = [
   ["📖", "Your own printed 2027 astrology guide", "Betty writes it from YOUR birth chart: where 2027 is lighting up your life, your money, your love life and the months to go BIG, printed and waiting for you at the table."],
@@ -29,22 +46,28 @@ export const BRUNCH_2027_FAQS: [string, string][] = [
   ["Why do you need my birth details for the brunch?", "Betty writes your printed 2027 guide from YOUR chart, so she needs your birth date, time and place. They're stored privately and only used for your guide."],
 ];
 
-export default function ManifestBrunch2027() {
-  const event = getEvent(SLUG);
-  if (!event || event.status !== "published") return null;
+export const BRUNCH_2027_NYC_FAQS: [string, string][] = [
+  ["Is Betty really there for the NYC 2027 Manifestation Brunch?", "YESSS, in person. She's flying in for it on Saturday 16th of January, and everyone who books gets the venue and time by email the moment they're locked in."],
+  ["Why do you need my birth details for the brunch?", "Betty writes your printed 2027 guide from YOUR chart, so she needs your birth date, time and place. They're stored privately and only used for your guide."],
+];
+
+export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { slug?: string }) {
+  const event = getEvent(slug);
+  const c = CITY[slug];
+  if (!event || event.status !== "published" || !c) return null;
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Event",
     name: event.title,
     description: event.shortDescription,
-    startDate: "2027-01-10",
+    startDate: c.startDate,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: "https://schema.org/EventScheduled",
-    location: { "@type": "Place", name: "Bacari Silver Lake", address: { "@type": "PostalAddress", streetAddress: "3626 Sunset Blvd", addressLocality: "Los Angeles", addressRegion: "CA", postalCode: "90026", addressCountry: "US" } },
+    location: c.place,
     image: `${SITE_URL}${event.image}`,
     organizer: { "@type": "Organization", name: "MY SZN", url: SITE_URL },
-    offers: { "@type": "Offer", price: event.price, priceCurrency: "USD", url: `${SITE_URL}/baddie-coven/la#brunch-2027`, availability: "https://schema.org/InStock" },
+    offers: { "@type": "Offer", price: event.price, priceCurrency: "USD", url: `${SITE_URL}${c.page}#brunch-2027`, availability: "https://schema.org/InStock" },
   };
 
   return (
@@ -58,7 +81,7 @@ export default function ManifestBrunch2027() {
             <h2 className="display" style={{ fontSize: "clamp(42px, 6vw, 80px)", color: "var(--dark)", lineHeight: 0.92, marginTop: 22 }}>
               the 2027 <span style={{ color: "#fff" }}>manifestation brunch.</span>
             </h2>
-            <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--dark)", marginTop: 22 }}>LA · Sunday 10th of January · Bacari Silver Lake</div>
+            <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--dark)", marginTop: 22 }}>{c.dateLine}</div>
             <p style={{ fontFamily: pp, fontSize: "clamp(17px, 2vw, 20px)", lineHeight: 1.35, fontWeight: 800, color: "var(--dark)", margin: "10px 0 0", maxWidth: 560 }}>
               Part workshop, part brunch, with Betty in person and your 2027 astrology guide printed and waiting for you.
             </p>
@@ -72,9 +95,9 @@ export default function ManifestBrunch2027() {
                 <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>printed 2027 guide included</div>
               </div>
               <div style={{ ...frame, padding: "14px 18px", background: "var(--dark)", color: "#fff", flex: "1 1 220px" }}>
-                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)" }}>⏰ time TBC</div>
-                <div className="display" style={{ fontSize: 26, lineHeight: 1.1, marginTop: 8 }}>sunday brunch at bacari</div>
-                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>we&apos;ll email you the exact time the moment it&apos;s locked in</div>
+                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)" }}>{c.boxLabel}</div>
+                <div className="display" style={{ fontSize: 26, lineHeight: 1.1, marginTop: 8 }}>{c.boxTitle}</div>
+                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>{c.boxNote}</div>
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-3" style={{ marginTop: 22 }}>
@@ -86,7 +109,7 @@ export default function ManifestBrunch2027() {
               <Image src={TOAST.src} alt={TOAST.alt} width={TOAST.w} height={TOAST.h} sizes="(max-width: 1024px) 100vw, 580px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
             <div className="absolute" style={{ ...frame, width: "44%", left: 0, bottom: 0, transform: "rotate(-5deg)", boxShadow: "6px 6px 0 var(--dark)" }}>
-              <Image src={PATIO.src} alt={PATIO.alt} width={PATIO.w} height={PATIO.h} sizes="260px" style={{ display: "block", width: "100%", height: "auto" }} />
+              <Image src={c.side.src} alt={c.side.alt} width={c.side.w} height={c.side.h} sizes="260px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
           </div>
         </div>
@@ -102,10 +125,12 @@ export default function ManifestBrunch2027() {
             </div>
           ))}
         </div>
-        <p style={{ marginTop: 20 }}>
-          <strong>📍 Bacari Silver Lake, 3626 Sunset Blvd, Los Angeles, CA 90026.</strong>{" "}
-          <a href={event.venue?.mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: "var(--dark)", fontWeight: 800, textDecoration: "underline" }}>open the map</a>
-        </p>
+        {event.venue && (
+          <p style={{ marginTop: 20 }}>
+            <strong>📍 {event.venue.name}, {event.venue.address}.</strong>{" "}
+            <a href={event.venue.mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: "var(--dark)", fontWeight: 800, textDecoration: "underline" }}>open the map</a>
+          </p>
+        )}
       </Band>
 
       <section id="book-2027" className="px-5 md:px-8" style={{ background: "var(--dark)", borderTop: "2px solid var(--pink)", paddingTop: 84, paddingBottom: 92, scrollMarginTop: 80 }}>
@@ -117,7 +142,7 @@ export default function ManifestBrunch2027() {
               <span className="pk">$111, with betty.</span>
             </h2>
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
-              <p style={{ margin: "0 0 14px", fontWeight: 800 }}>Sunday 10th of January at Bacari Silver Lake: part workshop, part brunch, your printed 2027 astrology guide and Betty, in person.</p>
+              <p style={{ margin: "0 0 14px", fontWeight: 800 }}>{c.day}: part workshop, part brunch, your printed 2027 astrology guide and Betty, in person.</p>
               <p style={{ margin: 0 }}>Pop your details in, pay securely with Stripe and Betty starts writing your 2027 guide from your chart. 💜</p>
             </div>
           </div>
