@@ -15,6 +15,7 @@ import { COVEN_CIRCLE, COVEN_MOONS, COVEN_NEXT, COVEN_ROOM_ID, COVEN_THEME, moon
 import QuantumLeapBand from "@/components/quantum-leap/QuantumLeapBand";
 import AstroMapNudge from "@/components/AstroMapNudge";
 import { qlPromoShowing, QL_PATH } from "@/lib/quantum-leap";
+import { PROPHECY_ACTIVATION, canvaEmbedSrc } from "@/lib/meditations";
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 
@@ -183,6 +184,21 @@ export default function CovenHomePage() {
             <div className="hd-foil" style={{ justifySelf: "center", border: "var(--border)", borderRadius: 22, padding: "18px 28px", textAlign: "center", color: "var(--dark)", transform: "rotate(3deg)", boxShadow: "6px 6px 0 #fff" }}>
               <div className="display" style={{ fontSize: "clamp(72px, 10vw, 112px)", lineHeight: 0.9 }}>{"\u2650\uFE0E"}</div>
               <div style={{ fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", marginTop: 8 }}>16° sagittarius · 7:51pm ET</div>
+            </div>
+          </section>
+        )}
+
+        {/* The Death of the Old Prophecy: the Sag New Moon activation, playable right here in the moon window */}
+        {sagMoonLive && (hasActiveAccess(member) || !!member?.isAdmin) && (
+          <section id="prophecy" className="grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] items-center" style={{ borderRadius: 26, overflow: "hidden", border: "var(--border)", boxShadow: "8px 8px 0 var(--pink)", background: "#fff", color: "var(--dark)", padding: "clamp(22px, 3.2vw, 36px)", gap: 24 }}>
+            <div>
+              <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>🌑 your new moon activation</span>
+              <h2 className="display" style={{ fontSize: "clamp(32px, 4.6vw, 54px)", lineHeight: 0.98, marginTop: 14, color: "var(--dark)" }}>THE DEATH OF THE OLD PROPHECY 🏹</h2>
+              <p style={{ fontSize: 16, lineHeight: 1.55, fontWeight: 600, margin: "10px 0 0", color: "var(--dark)" }}>Other people wrote a prophecy for your life before you could dream for yourself, so tonight we burn it to the ground and write you a new one. Press play before the New Moon on Tuesday night, headphones in, volume up. 🪄</p>
+              <Link href={`${SAG_NEW_MOON_HREF}#prophecy`} className="no-underline" style={{ ...pinkBtn, display: "inline-block", marginTop: 16 }}>read where the moon lands for you →</Link>
+            </div>
+            <div style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", border: "var(--border)", borderRadius: 18, overflow: "hidden", background: "var(--dark)" }}>
+              <iframe src={canvaEmbedSrc(PROPHECY_ACTIVATION.canvaUrl!)} title={PROPHECY_ACTIVATION.title} loading="lazy" allow="fullscreen; autoplay" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
             </div>
           </section>
         )}

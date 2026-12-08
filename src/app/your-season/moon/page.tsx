@@ -4,6 +4,8 @@ import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import WorkshopJoin from "@/components/WorkshopJoin";
+import SeasonMeditation from "@/components/SeasonMeditation";
+import { PROPHECY_ACTIVATION } from "@/lib/meditations";
 import { hasActiveAccess } from "@/lib/membership-access";
 import { useMember } from "@/lib/use-member";
 import { useChart } from "@/lib/use-chart";
@@ -218,6 +220,13 @@ function MoonPageContent() {
           </section>
         );
       })()}
+
+      {/* The Sag New Moon activation (8 Dec 2026), for members with access, right under the hero */}
+      {type === "new_moon" && sign === "Sagittarius" && date === "2026-12-08" && (hasActiveAccess(member) || !!member.isAdmin) && (
+        <div id="prophecy">
+          <SeasonMeditation meditation={PROPHECY_ACTIVATION} tag="your sagittarius new moon activation 🌑" />
+        </div>
+      )}
 
       {/* Collective opening: the bigger-picture framing shown to everyone, ahead of the personal read */}
       {reading.collectiveOpening && reading.collectiveOpening.length > 0 && (
