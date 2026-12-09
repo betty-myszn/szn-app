@@ -25,8 +25,10 @@ const pp = "var(--font-poppins), Poppins, sans-serif";
 
 const PRICE = "$333 a month";
 const START = "Monday the 11th of January";
+const ONE_TO_ONE = "$333"; // matches a single Baddie Session (lib/baddie-sessions.ts)
+const VALUE = "$1,000"; // Betty's total value figure, 9 Dec 2026
 
-const TICKER = ["💸 rich b*tch rising", "the money mastermind", "a 1:1 with betty every month", "astrology", "human design", "shadow work", "witchcraft", "$333 a month", "opens 11th january"];
+const TICKER = ["💸 rich b*tch rising", "the money mastermind", "a 1:1 with betty every month", "your 2027 money calendar", "astrology", "human design", "shadow work", "witchcraft", "$333 a month", "opens 11th january"];
 
 function Ticker() {
   const row = TICKER.map((t, i) => (
@@ -93,6 +95,7 @@ const CLASSES = [
 
 const INCLUDED = [
   { e: "💖", t: "A 1:1 with me, every single month", b: "Your own private session, just you and me on YOUR chart and YOUR money: your prices, your offers, your blocks and your next big move, booked at a time that works for you." },
+  { e: "📅", t: "Your 2027 Money Calendar", b: "Your money year, read from YOUR chart. The day you join you get the year at a glance: your best windows to launch and sell, the months to raise your prices or ask for more, the months to rest and plan instead of push, and the eclipse and Mercury retrograde dates to keep your big moves away from. Before every 1:1 you get that month in detail, the exact days and what to do with them, and we turn it into your plan together." },
   { e: "🪩", t: "One group call a month", b: "Live coaching in a room full of rich witches, closed with a money spell, and the replay is yours if you can't make it live." },
   { e: "🦄", t: "The platform", b: "Your personalised MY SZN platform, with your chart, your Human Design and what the planets are doing to your money right now, so the work keeps going between calls." },
 ];
@@ -112,7 +115,9 @@ const NOT_FOR_YOU = [
 
 const FAQ: [string, string][] = [
   ["When does it start?", `${START} 2027. The waitlist hears first and gets first pick of the spots, so get your name down now.`],
-  ["How much is it?", `${PRICE}, rolling, and that covers your 1:1 with me, your group call and the platform. Join when we open in January and $333 is yours to keep, because the price goes up after that.`],
+  ["How much is it?", `${PRICE} at the founding price, for everything valued at ${VALUE} a month: your 1:1 with me, your group call, your Money Calendar and the platform. A 1:1 with me is ${ONE_TO_ONE} on its own, so the rest is all extra. Join when we open in January and $333 is yours to keep, because the price goes up after that.`],
+  ["Can I leave whenever I want?", "YES, babe. It's monthly with no minimum, so you can cancel whenever you want."],
+  ["What's in the Money Calendar?", "It's your 2027 read from your own chart: when Jupiter, Venus and Saturn cross your money houses, where the eclipses land for you and when Mercury goes retrograde, turned into plain advice on when to launch, sell, raise your prices, ask for more and when to rest. You get the whole year at a glance when you join, and each month in detail before your 1:1. It shows you the windows where your chart backs you, and the doing is still yours, babe."],
   ["How does the 1:1 work?", "Once a month you book your private session with me at a time that suits you, and we spend it on whatever your money needs most that month."],
   ["Do I need to know astrology or Human Design?", "Not even a little. I read your chart and your Human Design with you and explain everything in plain English, step by step."],
   ["Is the witchcraft spooky?", "Only in the fun way. Our witchcraft is intention, the moon, your altar and a little ritual to seal what you've decided, so there's nothing dark and no experience needed, whatever you do or don't believe."],
@@ -147,7 +152,7 @@ export default function RichBtchRisingProgrammePage() {
         intro={
           <>
             <p style={{ fontFamily: pp, fontWeight: 800, marginBottom: 16 }}>Your birth chart, your Human Design, your money shadows and real witchcraft, all pointed at ONE thing: more money in your actual bank account.</p>
-            <p>Rich B*tch Rising is my monthly money mastermind. Every month you get a 1:1 with me on YOUR money, a group call with me and the other rich witches, and the platform working on your chart in between, so we can find out how you&apos;re built to make money, dig up the money rules you inherited and are SO done with, and turn the whole lot into moves that get you PAID.</p>
+            <p>Rich B*tch Rising is my monthly money mastermind. Every month you get a 1:1 with me on YOUR money, a group call with me and the other rich witches, your personal money calendar telling you when to launch, sell and raise your prices, and the platform working on your chart in between, so we can find out how you&apos;re built to make money, dig up the money rules you inherited and are SO done with, and turn the whole lot into moves that get you PAID.</p>
             <p style={{ fontFamily: pp, fontWeight: 800, marginTop: 16 }}>Opening {START} 💸</p>
           </>
         }
@@ -211,7 +216,7 @@ export default function RichBtchRisingProgrammePage() {
       <Band wide tone="pinkLight" tag="what you get" title="every month," accent="you get all of this. 💖">
         <div className="grid sm:grid-cols-2 gap-4" style={{ marginTop: 6 }}>
           {INCLUDED.map((x, i) => (
-            <div key={x.t} className={i === 0 ? "sm:col-span-2" : undefined} style={{ background: i === 0 ? "var(--dark)" : "#fff", color: i === 0 ? "#fff" : "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "22px 20px", display: "flex", gap: 14 }}>
+            <div key={x.t} className={i < 2 ? "sm:col-span-2" : undefined} style={{ background: i === 0 ? "var(--dark)" : i === 1 ? "var(--pink)" : "#fff", color: i === 0 ? "#fff" : "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "22px 20px", display: "flex", gap: 14 }}>
               <div style={{ fontSize: 28, lineHeight: 1, flexShrink: 0 }}>{x.e}</div>
               <div>
                 <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 19, lineHeight: 1.2, color: i === 0 ? "var(--pink)" : "var(--dark)" }}>{x.t}</div>
@@ -220,10 +225,14 @@ export default function RichBtchRisingProgrammePage() {
             </div>
           ))}
         </div>
+        <div style={{ background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "24px 22px", marginTop: 22 }}>
+          <p style={{ margin: 0, fontFamily: pp, fontWeight: 800, fontSize: 20, lineHeight: 1.35 }}>A 1:1 with me is {ONE_TO_ONE} on its own, so your 1:1 alone covers it.</p>
+          <p style={{ margin: "10px 0 0", fontSize: 16.5, lineHeight: 1.65, fontWeight: 600 }}>Everything here together is valued at <strong>{VALUE} a month</strong>, and it&apos;s yours for <strong style={{ color: "var(--pink)" }}>{PRICE} at the founding price</strong>. It&apos;s monthly with no minimum, so you can leave whenever you want.</p>
+        </div>
         <div className="flex flex-wrap items-center gap-x-8 gap-y-5" style={{ marginTop: 30 }}>
           <div className="flex flex-wrap items-center gap-5">
             <a href="#waitlist" className="no-underline btn-pink" style={ctaStyle}>💸 join the waitlist</a>
-            <span style={{ fontFamily: pp, fontSize: 18, fontWeight: 800 }}>{PRICE}, opening {START}</span>
+            <span style={{ fontFamily: pp, fontSize: 18, fontWeight: 800 }}>{PRICE} founding price, opening {START}</span>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/cosmic-money.png" alt="" aria-hidden="true" width={700} height={513} style={{ display: "block", width: "min(240px, 60vw)", height: "auto", transform: "rotate(-8deg)" }} />
@@ -267,7 +276,7 @@ export default function RichBtchRisingProgrammePage() {
             </h2>
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
               <p style={{ margin: "0 0 14px", color: "#fff" }}>We open on {START}, the waitlist hears first and gets first pick of the spots, and the moment you put your name down you&apos;ve told the universe you&apos;re done being underpaid, which, as spells go, is a VERY good start.</p>
-              <p style={{ margin: 0, color: "#fff", fontFamily: pp, fontWeight: 800 }}>{PRICE} · a 1:1 + a group call with Betty every month · the platform</p>
+              <p style={{ margin: 0, color: "#fff", fontFamily: pp, fontWeight: 800 }}>{PRICE} founding price · a 1:1 + a group call with Betty every month · your 2027 Money Calendar · the platform</p>
             </div>
           </div>
           <WaitlistForm offer="rich-btch-rising-programme" question="What's your money goal for 2027?" tone="dark" />
