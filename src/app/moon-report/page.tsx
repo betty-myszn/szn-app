@@ -12,7 +12,7 @@ import { OG_IMAGE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "The Sagittarius New Moon: Say Yes to the Big Life, Personalised Astrology Report + Activation",
   description:
-    "Your personalised Sagittarius New Moon report, written from your birth chart, plus Betty's recorded New Moon activation. $66, only 9 of 15 left, in your inbox within 48 hours.",
+    "Your personalised Sagittarius New Moon report, written from your birth chart, plus Betty's recorded New Moon activation. $66, only 8 of 15 left, in your inbox within 48 hours.",
   alternates: { canonical: "/moon-report" },
   openGraph: {
     title: "The Sagittarius New Moon: Say Yes to the Big Life ♐️🌑",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 const BUY_URL = "https://buy.stripe.com/eVq28sbQH3bx0Lo4GF7kc1a";
-// Update TAKEN by hand as reports sell (6 sold by 8 Dec 2026: Maurah, Tiffany, Charlotte, Katie, Barbara, Meagan).
+// Update TAKEN by hand as reports sell (7 sold by 8 Dec 2026: Maurah, Tiffany, Charlotte, Katie, Barbara, Meagan, Sheri).
 const TOTAL = 15;
-const TAKEN = 6;
+const TAKEN = 7;
 const LEFT = TOTAL - TAKEN;
 
 const SECTIONS = [
