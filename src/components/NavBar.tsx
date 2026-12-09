@@ -70,7 +70,7 @@ const workMenu: MenuItem[] = [
       { href: "/reports#style-report", label: "the baddie style report" },
     ],
   },
-  { href: "/rich-btch-rising", label: "rich b*tch rising (money programme)" },
+  { href: "/rich-btch-rising", label: "rich b*tch rising (money mastermind)" },
   { href: "/baddie-sessions", label: "the baddie sessions (1:1)" },
 ];
 

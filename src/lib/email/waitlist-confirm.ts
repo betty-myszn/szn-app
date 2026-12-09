@@ -23,9 +23,9 @@ const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]
     subject: "You're on the Rich B*tch Rising waitlist 💸",
     heading: "your rich b*tch era just got its first spell",
     body: [
-      "You just put your name down for Rich B*tch Rising, my eight-week money manifestation programme, and I am SOOOO excited for you, because you just told the universe you're done being underpaid and the universe LOVES a woman who says it out loud.",
-      "We're going to read your money in your birth chart and your Human Design, dig up the money rules you inherited and are SO over, close every class with a spell and then turn all of it into real moves that land in your real bank account.",
-      "The dates and first pick of the places come to this inbox before anybody else hears a whisper, so keep an eye out, witch.",
+      "You just put your name down for Rich B*tch Rising, my monthly money mastermind, and I am SOOOO excited for you, because you just told the universe you're done being underpaid and the universe LOVES a woman who says it out loud.",
+      "We're going to read your money in your birth chart and your Human Design, dig up the money rules you inherited and are SO over, get you a 1:1 with me every single month and turn all of it into real moves that land in your real bank account.",
+      "We open on Monday the 11th of January, and first pick of the spots comes to this inbox before anybody else hears a whisper, so keep an eye out, witch.",
     ],
   },
   "bad-btch-report": {

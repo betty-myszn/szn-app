@@ -26,7 +26,7 @@ const CONFIRM: Record<OfferSlug, { title: string; body: string }> = {
   },
   "rich-btch-rising-programme": {
     title: "YESSSS witch, you're on the list 💸",
-    body: "Your rich b*tch era just got its very first spell. The dates and first pick of the places for Rich B*tch Rising land in your inbox before anybody else hears a whisper, so keep an eye out (and maybe clear a little space on your altar).",
+    body: "Your rich b*tch era just got its very first spell. We open on Monday the 11th of January, and first pick of the spots in Rich B*tch Rising lands in your inbox before anybody else hears a whisper, so keep an eye out (and maybe clear a little space on your altar).",
   },
   "bad-btch-report": {
     title: "OMGGGG you're in 💜",

@@ -1,24 +1,20 @@
 import type { Metadata } from "next";
 import { OfferHero, Band, Tiles, ForYouIf, OfferCards } from "@/components/Offer";
 import WaitlistForm from "@/components/WaitlistForm";
-import { RBR_REVIEWS } from "@/lib/report-reviews";
 
-// Rich B*tch Rising, the programme: eight weeks of money manifestation with astrology, Human Design,
-// shadow work and witchcraft, drafted 19 Nov 2026. The $111 Rich B*tch Rising report (/reports/rich-btch-rising)
-// is its first step and is included in every place.
-//
-// DRAFT, waitlist only. Built on the Cosmic Cash structure (8 weeks, 4 live classes, $888) with the
-// witchcraft layer added. Betty confirmed the $888 price and the $111 credit for report buyers on
-// 19 Nov 2026. Still open: the moon rituals and the start date (none printed, waitlist only).
+// Rich B*tch Rising, the money mastermind. Reshaped by Betty 8 Dec 2026: a ROLLING monthly mastermind at
+// $333 a month, opening Monday 11 January 2027. Every month: one group call, one 1:1 with Betty and the
+// MY SZN platform. No report included. The price goes up later (new number not decided yet).
+// Waitlist until launch. Replaces the old eight-week $888 programme.
 
 export const metadata: Metadata = {
-  title: "Rich B*tch Rising, the Money Manifestation Programme",
+  title: "Rich B*tch Rising, the Money Mastermind",
   description:
-    "Rich B*tch Rising is Betty's eight-week money manifestation programme: your birth chart, your Human Design, money shadow work and real witchcraft, turned into moves that get you PAID. Waitlist open.",
+    "Rich B*tch Rising is Betty's monthly money mastermind: a group call, a 1:1 with Betty and the MY SZN platform every month, using your birth chart, Human Design, shadow work and witchcraft to get you PAID. $333 a month, opening Monday the 11th of January 2027.",
   alternates: { canonical: "/rich-btch-rising" },
   openGraph: {
     title: "Rich B*tch Rising 💸",
-    description: "Eight weeks of money manifestation with your chart, your Human Design, your shadows and your spells. Waitlist open.",
+    description: "The monthly money mastermind: a group call, a 1:1 with Betty and the platform, $333 a month. Opening the 11th of January.",
     url: "/rich-btch-rising",
     type: "website",
   },
@@ -27,10 +23,10 @@ export const metadata: Metadata = {
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 
-const PRICE = "$888";
-const REPORT_PRICE = "$111";
+const PRICE = "$333 a month";
+const START = "Monday the 11th of January";
 
-const TICKER = ["💸 rich b*tch rising", "eight weeks with betty", "astrology", "human design", "shadow work", "witchcraft", "your money report included", "waitlist open"];
+const TICKER = ["💸 rich b*tch rising", "the money mastermind", "a 1:1 with betty every month", "astrology", "human design", "shadow work", "witchcraft", "$333 a month", "opens 11th january"];
 
 function Ticker() {
   const row = TICKER.map((t, i) => (
@@ -55,8 +51,8 @@ const TOOLS = [
   { emoji: "🪐", title: "Astrology", body: "Your 2nd, 8th and 10th houses, Venus, Jupiter and Saturn show how you're built to earn, where money expands easily for you and where it asks for patience." },
   { emoji: "🧬", title: "Human Design", body: "Your type, strategy and authority show how you're designed to make money decisions, so you can stop copying hustle advice built for somebody else's energy." },
   { emoji: "🖤", title: "Shadow work", body: "The family money stories, the good-girl conditioning and the old money wound your Chiron points at, brought up gently and finally put down." },
-  { emoji: "🕯️", title: "Witchcraft", body: "A money spell to close every class, plus a ritual for each new and full moon inside our eight weeks, written for the sign it falls in." },
-  { emoji: "💖", title: "Manifestation + hypnosis", body: "Future-self work, receiving practice and a money hypnosis that rewires what you believe you're allowed to have, right where those beliefs live." },
+  { emoji: "🔮", title: "Witchcraft", body: "A money spell to close every group call, so whatever you decide on that call is sealed before you hang up." },
+  { emoji: "💖", title: "Manifestation", body: "Future-self work and receiving practice that rewire what you believe you're allowed to have, right where those beliefs live." },
   { emoji: "💸", title: "Real-life money moves", body: "Your prices, your asks, your offers and a 90-day plan, because the spell works SO much better when you also send the invoice." },
 ];
 
@@ -96,11 +92,9 @@ const CLASSES = [
 ];
 
 const INCLUDED = [
-  { e: "💸", t: "Your Rich B*tch Rising report", b: `Your personalised money report, written by hand from your birth chart and in your inbox before class one. It's ${REPORT_PRICE} on its own.` },
-  { e: "🪩", t: "Four live classes with me", b: "With coaching in the room, so you work through your money stuff with me and a room full of baddies instead of on your own, and the replays are yours forever." },
-  { e: "🕯️", t: "A spell for every class", b: "Plus a moon ritual for each new and full moon that falls inside our eight weeks." },
-  { e: "🎧", t: "Your money hypnosis", b: "To rewire what you believe you're allowed to receive, on repeat, for as long as you want it." },
-  { e: "📓", t: "A workbook for every class", b: "So you actually do the work between classes instead of collecting notes you never open again." },
+  { e: "💖", t: "A 1:1 with me, every single month", b: "Your own private session, just you and me on YOUR chart and YOUR money: your prices, your offers, your blocks and your next big move, booked at a time that works for you." },
+  { e: "🪩", t: "One group call a month", b: "Live coaching in a room full of rich witches, closed with a money spell, and the replay is yours if you can't make it live." },
+  { e: "🦄", t: "The platform", b: "Your personalised MY SZN platform, with your chart, your Human Design and what the planets are doing to your money right now, so the work keeps going between calls." },
 ];
 
 const FOR_YOU = [
@@ -117,13 +111,13 @@ const NOT_FOR_YOU = [
 ];
 
 const FAQ: [string, string][] = [
-  ["When does it start?", "The dates go to the waitlist first, along with first pick of the places, so get your name down and you'll hear before anybody else."],
-  ["How much is it?", `${PRICE} for the full eight weeks, and that includes your Rich B*tch Rising report, which is ${REPORT_PRICE} on its own.`],
-  ["I already have my Rich B*tch Rising report. Do I pay for it twice?", `Never, babe. Your ${REPORT_PRICE} comes off your place, and we build on the report you already have.`],
+  ["When does it start?", `${START} 2027. The waitlist hears first and gets first pick of the spots, so get your name down now.`],
+  ["How much is it?", `${PRICE}, rolling, and that covers your 1:1 with me, your group call and the platform. Join when we open in January and $333 is yours to keep, because the price goes up after that.`],
+  ["How does the 1:1 work?", "Once a month you book your private session with me at a time that suits you, and we spend it on whatever your money needs most that month."],
   ["Do I need to know astrology or Human Design?", "Not even a little. I read your chart and your Human Design with you and explain everything in plain English, step by step."],
-  ["Is the witchcraft spooky?", "Only in the fun way. Our witchcraft is intention, candles, the moon, your altar and a little ritual to seal what you've decided, so there's nothing dark and no experience needed, whatever you do or don't believe."],
+  ["Is the witchcraft spooky?", "Only in the fun way. Our witchcraft is intention, the moon, your altar and a little ritual to seal what you've decided, so there's nothing dark and no experience needed, whatever you do or don't believe."],
   ["I don't know my birth time. Can I still join?", "YES. Tick the box when you sign up and you still get everything that comes from your planets and signs."],
-  ["What if I can't make it live?", "Every class is recorded, and the replays, workbooks, spells and your hypnosis are yours to keep."],
+  ["What if I can't make the group call live?", "Every group call is recorded, so you can watch the replay whenever suits you, and your 1:1 is always booked around you."],
   ["Is this financial advice?", "No, babe. I'm an astrologer and coach, so this is the inner work and the practical moves around earning, receiving and keeping money, and any investing decisions belong with a qualified financial adviser."],
 ];
 
@@ -147,13 +141,14 @@ export default function RichBtchRisingProgrammePage() {
           // eslint-disable-next-line @next/next/no-img-element
           <img src="/coven/betty-witch-email.jpg" alt="Betty in a pink witch hat and pink feather gloves" width={1112} height={1278} style={{ display: "block", width: "100%", maxWidth: 520, height: "auto", border: "var(--border)", borderRadius: 18, transform: "rotate(1.5deg)", boxShadow: "10px 12px 0 var(--dark)" }} />
         }
-        kicker="rich b*tch rising · the money programme"
+        kicker="rich b*tch rising · the money mastermind"
         title="time to get"
         accent="rich, witch."
         intro={
           <>
             <p style={{ fontFamily: pp, fontWeight: 800, marginBottom: 16 }}>Your birth chart, your Human Design, your money shadows and real witchcraft, all pointed at ONE thing: more money in your actual bank account.</p>
-            <p>Rich B*tch Rising is eight weeks with me, live, where we find out how you&apos;re built to make money, dig up the money rules you inherited and are SO done with, close every class with a spell and then turn the whole lot into moves that get you PAID.</p>
+            <p>Rich B*tch Rising is my monthly money mastermind. Every month you get a 1:1 with me on YOUR money, a group call with me and the other rich witches, and the platform working on your chart in between, so we can find out how you&apos;re built to make money, dig up the money rules you inherited and are SO done with, and turn the whole lot into moves that get you PAID.</p>
+            <p style={{ fontFamily: pp, fontWeight: 800, marginTop: 16 }}>Opening {START} 💸</p>
           </>
         }
       />
@@ -164,7 +159,7 @@ export default function RichBtchRisingProgrammePage() {
         <div className="grid md:grid-cols-2 gap-8 items-start">
           <div>
         <p>You&apos;ve written the affirmations in a pretty notebook, you&apos;ve made the vision board, you&apos;ve scripted the $10k months like the main character you are, and somehow the money keeps arriving at the same old number, or it arrives and then heads straight for the nearest exit.</p>
-        <p>That&apos;s because manifesting works on the part of you that WANTS the money, while the part of you that decides what&apos;s safe to have is still running on rules you were handed long before you could say no to them, by your family, your teachers, your culture and every person who ever made you feel greedy for wanting more.</p>
+        <p>That&apos;s because manifesting works on the part of you that WANTS the money, while the part of you that decides what&apos;s safe to have is still running on rules you were handed long before you could say no to them, by your family, your teachers, your culture and every person who ever made you feel like too much for wanting more.</p>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/coven/baddie-money-pink.jpg" alt="A baddie in a pink blazer surrounded by gold glitter dollar signs" width={744} height={726} style={{ display: "block", width: "100%", height: "auto", border: "var(--border)", borderRadius: 18, transform: "rotate(-1.5deg)" }} />
@@ -186,8 +181,8 @@ export default function RichBtchRisingProgrammePage() {
         <Tiles tone="lav" items={TOOLS} />
       </Band>
 
-      <Band wide tag="the eight weeks" title="here's how we" accent="get you PAID.">
-        <p style={{ maxWidth: 760 }}>Four live classes, one every two weeks so you have time to actually DO the work in between, and every single one closes with a spell. Tap a class to see what&apos;s inside.</p>
+      <Band wide tag="the money work" title="here's how we" accent="get you PAID.">
+        <p style={{ maxWidth: 760 }}>These are the four pieces of money work we keep coming back to, on the group calls and in your 1:1s, in whatever order your month needs them, and every group call closes with a spell. Tap one to see what&apos;s inside.</p>
         <div style={{ display: "grid", gap: 16, marginTop: 28 }}>
           {CLASSES.map((c, n) => (
             <details key={c.title} className="rbr-class" style={{ background: c.look.bg, color: c.look.ink, border: "var(--border)", borderRadius: 22, padding: "24px 22px" }}>
@@ -198,7 +193,7 @@ export default function RichBtchRisingProgrammePage() {
                     <div style={{ fontFamily: pp, fontSize: "clamp(21px, 3vw, 28px)", fontWeight: 800, lineHeight: 1.15, color: c.look.ink }}>{c.title}</div>
                     <p style={{ fontFamily: pp, fontWeight: 700, fontSize: 17, lineHeight: 1.4, margin: "8px 0 0", color: c.look.ink }}>{c.dek}</p>
                     <div className="flex flex-wrap items-center gap-3" style={{ marginTop: 14 }}>
-                      <span style={{ background: "var(--pink)", color: "#fff", border: "var(--border)", borderRadius: 999, padding: "6px 14px", fontFamily: pp, fontWeight: 800, fontSize: 13 }}>🕯️ the spell: {c.spell}</span>
+                      <span style={{ background: "var(--pink)", color: "#fff", border: "var(--border)", borderRadius: 999, padding: "6px 14px", fontFamily: pp, fontWeight: 800, fontSize: 13 }}>🔮 the spell: {c.spell}</span>
                       <span className="rbr-open-hint" style={{ ...smallCaps, fontSize: 11, color: c.look.ink }} />
                     </div>
                   </div>
@@ -211,12 +206,9 @@ export default function RichBtchRisingProgrammePage() {
             </details>
           ))}
         </div>
-        <div style={{ background: "var(--lav)", color: "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "22px 22px", marginTop: 22 }}>
-          <p style={{ margin: 0, fontWeight: 700 }}>🌙 <strong>Plus the moon.</strong> A ritual for every new moon and full moon that falls inside our eight weeks, written for the sign it&apos;s in, so your money magic runs on the real sky.</p>
-        </div>
       </Band>
 
-      <Band wide tone="pinkLight" tag="what you get" title="everything that comes" accent="with your place. 💖">
+      <Band wide tone="pinkLight" tag="what you get" title="every month," accent="you get all of this. 💖">
         <div className="grid sm:grid-cols-2 gap-4" style={{ marginTop: 6 }}>
           {INCLUDED.map((x, i) => (
             <div key={x.t} className={i === 0 ? "sm:col-span-2" : undefined} style={{ background: i === 0 ? "var(--dark)" : "#fff", color: i === 0 ? "#fff" : "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "22px 20px", display: "flex", gap: 14 }}>
@@ -231,34 +223,12 @@ export default function RichBtchRisingProgrammePage() {
         <div className="flex flex-wrap items-center gap-x-8 gap-y-5" style={{ marginTop: 30 }}>
           <div className="flex flex-wrap items-center gap-5">
             <a href="#waitlist" className="no-underline btn-pink" style={ctaStyle}>💸 join the waitlist</a>
-            <span style={{ fontFamily: pp, fontSize: 18, fontWeight: 800 }}>{PRICE} for the full eight weeks</span>
+            <span style={{ fontFamily: pp, fontSize: 18, fontWeight: 800 }}>{PRICE}, opening {START}</span>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/cosmic-money.png" alt="" aria-hidden="true" width={700} height={513} style={{ display: "block", width: "min(240px, 60vw)", height: "auto", transform: "rotate(-8deg)" }} />
         </div>
       </Band>
-
-      <section className="px-5 md:px-8" style={{ background: "#fff", borderBottom: "var(--border)", paddingTop: 76, paddingBottom: 80 }}>
-        <div className="max-w-6xl mx-auto">
-          <div className="mb-5"><span className="holo-sticker" style={{ transform: "rotate(-2deg)" }}>✦ the report you start with</span></div>
-          <h2 className="display" style={{ fontSize: "clamp(32px, 5.5vw, 62px)", color: "var(--dark)", lineHeight: 1 }}>
-            the report already <span className="pk">has fans. 💸</span>
-          </h2>
-          <p style={{ fontSize: 17, lineHeight: 1.75, maxWidth: 760, marginTop: 18, fontWeight: 500 }}>Every place starts with your own Rich B*tch Rising report, and here&apos;s what the first rich b*tches said about theirs.</p>
-          <div className="flex md:grid md:grid-cols-3 gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory scroll-px-5 -mx-5 px-5 md:mx-0 md:px-0" style={{ marginTop: 26, paddingBottom: 6, scrollbarWidth: "none" }}>
-            {RBR_REVIEWS.map((r) => (
-              <figure key={r.name} className="holo-edge snap-start shrink-0 w-[84%] md:w-auto" style={{ margin: 0, background: "var(--lav-light)", border: "var(--border)", borderRadius: 18, padding: "22px 22px 24px", display: "flex", flexDirection: "column", color: "var(--dark)" }}>
-                <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 44, lineHeight: 0.6, color: "var(--pink)" }}>&ldquo;</div>
-                <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 19, lineHeight: 1.3, marginTop: 12 }}>{r.head}</div>
-                <blockquote style={{ margin: "12px 0 0", fontSize: 15, lineHeight: 1.65 }}>{r.body}</blockquote>
-                <figcaption style={{ marginTop: "auto", paddingTop: 16, fontFamily: pp, fontWeight: 800, fontSize: 15 }}>
-                  {r.name} <span style={{ fontWeight: 600 }}>| {r.role}</span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <Band wide tone="lav" tag="this is for you" title="made for baddies who are" accent="done being underpaid.">
         <div className="grid md:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
@@ -296,8 +266,8 @@ export default function RichBtchRisingProgrammePage() {
               <span className="pk">rich witch. 💸</span>
             </h2>
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
-              <p style={{ margin: "0 0 14px", color: "#fff" }}>The waitlist hears the dates first and gets first pick of the places, and the moment you put your name down you&apos;ve told the universe you&apos;re done being underpaid, which, as spells go, is a VERY good start.</p>
-              <p style={{ margin: 0, color: "#fff", fontFamily: pp, fontWeight: 800 }}>{PRICE} · eight weeks with Betty · your {REPORT_PRICE} report included</p>
+              <p style={{ margin: "0 0 14px", color: "#fff" }}>We open on {START}, the waitlist hears first and gets first pick of the spots, and the moment you put your name down you&apos;ve told the universe you&apos;re done being underpaid, which, as spells go, is a VERY good start.</p>
+              <p style={{ margin: 0, color: "#fff", fontFamily: pp, fontWeight: 800 }}>{PRICE} · a 1:1 + a group call with Betty every month · the platform</p>
             </div>
           </div>
           <WaitlistForm offer="rich-btch-rising-programme" question="What's your money goal for 2027?" tone="dark" />

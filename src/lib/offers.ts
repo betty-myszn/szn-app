@@ -36,16 +36,15 @@ export const OFFERS: Record<OfferSlug, Offer> = {
     brevoList: 25,
     cta: "get my report",
   },
-  // Rich B*tch Rising, the eight-week money manifestation programme (drafted 19 Nov 2026): astrology,
-  // Human Design, shadow work and witchcraft, with the report above included. Waitlist only, no dates.
-  // $888, and $111 off for women who already bought the report: both confirmed by Betty 19 Nov 2026.
+  // Rich B*tch Rising, the monthly money mastermind (Betty, 8 Dec 2026): $333 a month, rolling, opening
+  // Monday 11 January 2027. Every month: one group call, one 1:1 with Betty and the platform. No report.
   "rich-btch-rising-programme": {
     slug: "rich-btch-rising-programme",
     emoji: "💸",
     name: "Rich B*tch Rising",
     href: "/rich-btch-rising",
-    line: "eight weeks of money manifestation: your chart, your Human Design, your shadows and your spells, all pointed at your bank account",
-    price: "$888 for eight weeks",
+    line: "the monthly money mastermind: a 1:1 with Betty, a group call and the platform every month, all pointed at your bank account",
+    price: "$333/month",
     brevoEnv: "BREVO_LIST_RICH_BTCH_RISING_PROGRAMME",
     brevoList: 0, // Brevo is retired; sign-ups go to the Solstral list in solstral.ts
     cta: "join the waitlist",
