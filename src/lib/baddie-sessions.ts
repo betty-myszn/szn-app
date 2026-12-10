@@ -238,7 +238,26 @@ const ALL_OFFERINGS: BaddieSession[] = [
     standalone: true,
     image: "/coven/betty-witch-email.jpg", imagePosition: "center 20%",
     cta: "Claim your 2027", accent: "var(--dark)", accentInk: "var(--pink)", bookingUrl: "https://buy.stripe.com/4gMcN64of4fB2Twddb7kc0N", stripePriceId: "price_1Uc2aYJ6s9fRhiJoXnalsjKo",
-  },  // The twelve sign sessions (22 Nov 2026), each on its own page; see lib/sign-sessions.ts.
+  },
+  {
+    // The Chiron Clinic (9 Dec 2026): 2-hour 1:1 healing session, $333, sold from /chiron-clinic.
+    // Stripe product prod_VIes5aZ5wxNxtd (the old $250 price is left in place, unused).
+    slug: "chiron-clinic", number: "08", emoji: "🩷", name: "The Chiron Clinic",
+    tagline: "Your deepest wound is where your power lives, babe. 🩷",
+    body: [
+      "Two hours on Zoom with me, healing the wound your Chiron placement points to, using your astrology, Human Design, shadow work, somatic practices and energy work.",
+    ],
+    after: "She walks out with more room inside her to hold more love, more money and more pleasure.",
+    reviews: [],
+    focus: [
+      "Your Chiron placement, sign and house",
+      "A 2-hour 1:1 healing session on Zoom",
+    ],
+    standalone: true,
+    image: "/coven/betty-witch-email.jpg", imagePosition: "center 20%",
+    cta: "Book your Chiron Clinic", accent: "var(--dark)", accentInk: "var(--pink)", bookingUrl: "https://buy.stripe.com/14AeVeaMDeUfgKmgpn7kc1i", stripePriceId: "price_1Ukw1LJ6s9fRhiJoHlAoHvKf",
+  },
+  // The twelve sign sessions (22 Nov 2026), each on its own page; see lib/sign-sessions.ts.
   ...SIGN_SESSION_OFFERINGS,
 ];
 
