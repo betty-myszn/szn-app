@@ -5,6 +5,7 @@ import { SEASON_PAGES, SEASON_SLUGS } from "@/lib/season-pages";
 import { replayForSign } from "@/lib/workshops";
 import { OG_IMAGE } from "@/lib/site";
 import { JOIN_CTA } from "@/lib/cta";
+import SagSeasonGuide from "@/components/SagSeasonGuide";
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 
@@ -212,6 +213,8 @@ export default async function SeasonPage({
           </div>
         </div>
       </section>
+
+      {slug === "sagittarius" && <SagSeasonGuide />}
 
       {/* Affirmation */}
       <section className="px-8 py-16 md:py-20 text-center" style={{ background: "var(--dark)" }}>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import BirthDataForm from "@/components/BirthDataForm";
+import SoulBlueprintIntro from "@/components/SoulBlueprintIntro";
 import { OG_IMAGE } from "@/lib/site";
 
 export const metadata = {
@@ -136,6 +137,7 @@ export default function ChartPage() {
         <span>&#10003; Personalised insights</span>
       </div>
 
+      <SoulBlueprintIntro />
       <div className="px-8 py-12 max-w-xl mx-auto">
         <BirthDataForm />
       </div>

@@ -27,7 +27,7 @@ const poppins = "var(--font-poppins), Poppins, sans-serif";
 //   4 mastermind     the premium offer gets the biggest spotlight (ad traffic still lands here)
 //   5 reports        money + confidence, side by side
 //   6 coven          the clubhouse
-//   7 retreat        in real life
+//   7 rich b*tch rising  the money mastermind
 //   8 podcast + book listen now, read now
 //   9-11             manifesto, Betty, quotes (the brand's beliefs and founder, moved from the old home)
 //   12 free chart    the free way in
@@ -51,10 +51,9 @@ function Ticker({ items, variant }: { items: string[]; variant?: "lav" }) {
 }
 
 const UNIVERSE = [
-  OFFERS["rich-btch-rising"],
+  OFFERS["rich-btch-rising-programme"],
   OFFERS["bad-btch-report"],
   OFFERS["baddie-coven"],
-  OFFERS.retreat,
   { ...PODCAST, line: "the weekly pep talk your future self would give you", slug: "podcast" },
   OFFERS.book,
 ];
@@ -80,9 +79,8 @@ const SZN_WAYS: { emoji: string; title: string; body: string; href: string; ctaL
   { emoji: "🦄", title: "Join the Bad B*tch Coven", body: "Witches, weirdos and wonderful women, ASSEMBLE. Make new friends, cast spells, get creative and find the kind of girl gang you've always wanted.", href: "/baddie-coven", ctaLabel: "join the coven", bg: "var(--lav)", ink: "var(--dark)", cta: "var(--dark)" },
   { emoji: "💜", title: "Book a 1:1 session", body: "Got big dreams and some sh*t to work through? Let's get into it. Astrology, manifestation, shadow work, money and becoming the most powerful version of YOU.", href: "/baddie-sessions", ctaLabel: "book a session", bg: "var(--dark)", ink: "#fff", head: "var(--pink)", cta: "var(--pink)" },
   { emoji: "💸", title: "Join Rich B*tch Rising", body: "My monthly money mastermind, babe: a 1:1 with me every month, a group call and the platform, ALL pointed at your bank account. $333 a month from the 11th of January. 💸", href: "/rich-btch-rising", ctaLabel: "join the waitlist", bg: "var(--pink-light)", ink: "var(--dark)", cta: "var(--pink)", wide: true },
-  { emoji: "🌴", title: "Come to our retreat", body: "Pack your bags, b*tch. We're going to MEXICO. Think astrology, witchcraft, shadow work, sisterhood and the kind of experiences you'll be talking about for YEARS.", href: "/retreat", ctaLabel: "come with us", bg: "var(--lav-light)", ink: "var(--dark)", cta: "var(--pink)" },
   { emoji: "🎤", title: "Listen to the podcast", body: "Big conversations, wild stories, astrology, money, manifestation and women who are doing whatever the f*ck they want. Pop your headphones in, babe.", href: "/podcast", ctaLabel: "listen", bg: "var(--dark)", ink: "#fff", head: "#fff", cta: "var(--pink)" },
-  { emoji: "📖", title: "Read our book", body: "Consider this your permission slip to stop following everyone else's rules. Get into the astrology, self-discovery and practical magic that'll help you write your own damn story.", href: "/book", ctaLabel: "get the book", bg: "var(--pink)", ink: "var(--dark)", head: "#fff", cta: "var(--dark)" },
+  { emoji: "📖", title: "Read our book", body: "Consider this your permission slip to stop following everyone else's rules. Get into the astrology, self-discovery and practical magic that'll help you write your own damn story.", href: "/book", ctaLabel: "get the book", bg: "var(--pink)", ink: "var(--dark)", head: "#fff", cta: "var(--dark)", wide: true },
 ];
 
 export default function Home() {
@@ -241,18 +239,18 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 7. RETREAT ─── */}
+      {/* ─── 7. RICH B*TCH RISING ─── */}
       <section className="px-5 md:px-8" style={{ background: "var(--pink)", borderBottom: "var(--border)", paddingTop: 80, paddingBottom: 84 }}>
         <div className="max-w-4xl mx-auto md:text-right md:ml-auto">
-          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "#fff", marginBottom: 20 }}>🌴 the bad b*tch retreat</div>
+          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--dark)", marginBottom: 20 }}>💸 rich b*tch rising</div>
           <h2 className="display" style={{ fontSize: "clamp(36px, 6.5vw, 80px)", color: "var(--dark)", lineHeight: 0.98 }}>
-            all of you, <span style={{ color: "#fff" }}>in real life.</span>
+            your money, <span style={{ color: "#fff" }}>on your chart.</span>
           </h2>
           <p style={{ fontSize: "clamp(16px, 2vw, 19px)", lineHeight: 1.75, color: "var(--dark)", marginTop: 24, maxWidth: 740, fontWeight: 600, marginLeft: "auto" }}>
-            An immersive in-person experience exploring your body, sensuality, creativity, confidence, sexuality, shadow, personal power and self-love, through astrology, embodiment, movement, ritual and the kind of sisterhood that changes you.
+            My monthly money mastermind. A 1:1 with me on YOUR money every month, a group call with me and the other rich witches, your personal money calendar telling you when to launch, sell and raise your prices, and the platform working on your chart in between. $333 a month, opening Monday the 11th of January.
           </p>
           <div style={{ marginTop: 30 }}>
-            <Button href="/retreat">save me a spot</Button>
+            <Button href="/rich-btch-rising">join the waitlist</Button>
           </div>
         </div>
       </section>
