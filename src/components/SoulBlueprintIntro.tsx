@@ -1,6 +1,8 @@
 // "Your chart is your soul blueprint", from Betty's Sag workshop deck (slide 4), in her words.
 // Sits on /chart above the birth details form, so she knows why a chart matters before she fills it in.
 
+import WorkshopClip from "@/components/WorkshopClip";
+
 const pp = "var(--font-poppins), Poppins, sans-serif";
 
 const cardStyle: React.CSSProperties = { background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "18px 20px" };
@@ -29,6 +31,7 @@ export default function SoulBlueprintIntro() {
         <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 18, color: "var(--dark)", margin: "22px 0 0" }}>
           🦋 the whole point: to become the most of you that you can possibly be. 💖
         </p>
+        <WorkshopClip src="/clips/sag-workshop/soul-blueprint.mp4" label="Betty on why your chart is your soul blueprint" />
       </div>
     </section>
   );

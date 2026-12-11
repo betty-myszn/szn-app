@@ -2,7 +2,10 @@
 // (Sag Workshop Deck.html, December 2026), in her words. Cards and open-up rows rather than long
 // text, so the page stays scannable on a phone. The exercises and hypnosis stay in the replay.
 
+import WorkshopClip from "@/components/WorkshopClip";
+
 const pp = "var(--font-poppins), Poppins, sans-serif";
+const CLIP = "/clips/sag-workshop/";
 
 const ENERGY = [
   { e: "🌍", t: "the explorer", b: "You grow by going somewhere new: new cities, new ideas, new people. Too much sameness and you start to wilt." },
@@ -95,6 +98,7 @@ export default function SagSeasonGuide() {
           <p style={{ fontSize: 16, lineHeight: 1.6, margin: 0 }}>
             Healing was never meant to become your whole personality, babe. Pleasure, desire and adventure after the hard years are growth too.
           </p>
+          <WorkshopClip dark src={CLIP + "after-scorpio.mp4"} label="Betty on why Sag season means you get to have fun again" />
         </div>
       </section>
 
@@ -105,6 +109,7 @@ export default function SagSeasonGuide() {
           <h2 style={{ ...h2, color: "var(--dark)" }}>the sag energy.</h2>
           <p style={{ ...lead, color: "var(--dark)" }}>Whichever placement you&apos;ve got, this is the energy it carries. Read it like a mirror, babe, and notice which ones feel like YOU.</p>
           <Cards items={ENERGY} />
+          <WorkshopClip src={CLIP + "sag-energy.mp4"} label="Betty on the lucky one, the teacher, the fun one and the free spirit" />
         </div>
       </section>
 
@@ -117,6 +122,7 @@ export default function SagSeasonGuide() {
             The Sag centaur is your whole manifestation method in one picture. The horse half is instinct, appetite, pleasure and real life here on earth. The human half reaches up for meaning, wisdom and spirit. The arrow aims past everything you can see right now, at a life that doesn&apos;t exist yet. You need BOTH halves to hit the target.
           </p>
           <Cards items={CENTAUR} />
+          <WorkshopClip src={CLIP + "centaur.mp4"} label="Betty on the centaur: half wild, half wise" />
         </div>
       </section>
 
@@ -138,6 +144,7 @@ export default function SagSeasonGuide() {
             ))}
           </div>
           <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 18, marginTop: 24, marginBottom: 0 }}>✦ grow what deserves it. what you can see, you can change.</p>
+          <WorkshopClip dark src={CLIP + "light-and-shadow.mp4"} label="Betty on Sag in the light and in the shadow" />
         </div>
       </section>
 
@@ -158,6 +165,7 @@ export default function SagSeasonGuide() {
           <p style={{ fontSize: 16, lineHeight: 1.6, fontWeight: 600, color: "var(--dark)", marginTop: 22, marginBottom: 0 }}>
             <strong>📈 your luck surface area:</strong> every new place, new person and new yes gives serendipity one more way to find you. More experiences and more connections mean more chances for magic, so make your surface area HUGE.
           </p>
+          <WorkshopClip src={CLIP + "the-arrow-and-luck.mp4"} label="Betty on firing one arrow and where Jupiter\u2019s luck gathers" />
         </div>
       </section>
 
@@ -175,6 +183,7 @@ export default function SagSeasonGuide() {
 
           <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 22, color: "var(--dark)", margin: "8px 0 14px" }}>how to build your best life as a sag.</div>
           <Cards items={BEST_LIFE} />
+          <WorkshopClip src={CLIP + "little-adventures.mp4"} label="Betty\u2019s London dice trick for little adventures" />
 
           <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 22, color: "var(--dark)", margin: "36px 0 14px" }}>your growth edge: the gemini lessons.</div>
           <Cards items={EDGE} />
