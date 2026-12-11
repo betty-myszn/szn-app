@@ -123,6 +123,14 @@ export const MANIFESTATION_CALENDAR: CalendarMonth[] = [
         journal: "Write down what this year taught you about your own strength.",
       },
       {
+        id: "neptune-direct", date: "sat 12 dec", time: "5:17pm ET · 10:17pm UK", at: at("2026-12-12T22:17:00Z"), emoji: "🫧",
+        title: "neptune goes direct in aries",
+        meaning: "The planet of dreams and intuition turns forward, so the fog lifts and the dream you've been half-seeing comes into focus. Trust the vision that kept coming back.",
+        intention: "I trust what I can see for myself, even before anyone else can.",
+        ritual: "Run a bath or take a long shower, close your eyes and let the picture of your 2027 come in without editing it.",
+        journal: "Write the dream that kept coming back this year, even when you tried to talk yourself out of it.",
+      },
+      {
         id: "jupiter-retrograde", date: "sat 12 dec", time: "8pm ET · 1am Sun UK", at: at("2026-12-13T01:00:00Z"), emoji: "🍀",
         title: "jupiter goes retrograde in leo",
         meaning: "The planet of luck and growth starts going backwards, so growth turns inward for a few months. Check your dreams are still YOURS.",
