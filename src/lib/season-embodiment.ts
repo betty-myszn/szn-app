@@ -148,7 +148,7 @@ export interface SeasonEmbodiment {
 const LIBRA: SeasonEmbodiment = {
   sign: "Libra",
   source: { title: "Call In Your Venus Era", replayHref: "/events/replays#libra-szn-workshop-1" },
-  ticker: ["libra szn", "me and we", "your venus", "receiving", "astrotapping™"],
+  ticker: ["libra szn", "me and we", "your venus", "receiving", "astrotapping"],
   title: ["me and we.", "you're allowed both."],
   lede:
     "Every Libra szn the Full Moon lands in Aries, right at the other end of the axis, so this whole season runs as a conversation between what YOU want and what the we needs. These exercises come straight from the Call In Your Venus Era workshop, rebuilt so you can do them any day of the szn: tap them, fill them in and save the good stuff to your journal.",
@@ -260,7 +260,7 @@ const LIBRA: SeasonEmbodiment = {
       id: "tap-out-too-much",
       label: "tap out the “too much”",
       minutes: 6,
-      ticker: ["astrotapping™", "clear it", "tap it out", "the too much feeling", "embody her"],
+      ticker: ["astrotapping", "clear it", "tap it out", "the too much feeling", "embody her"],
       eyebrow: "astrotapping™",
       title: ["tap out the", "“too much.”"],
       intro: "It shows up the second you ask for more. Rate the feeling first, then tap through the points with the script below.",
@@ -276,7 +276,7 @@ const LIBRA: SeasonEmbodiment = {
         { name: "under arm", where: "A hand below the armpit" },
         { name: "top of head", where: "The crown of your head" },
       ],
-      script: { ticker: ["astrotapping™", "the script", "name it", "soften it", "claim it"], title: "say it. tap it. let it move." },
+      script: { ticker: ["astrotapping", "the script", "name it", "soften it", "claim it"], title: "say it. tap it. let it move." },
       setup: "“Even though I feel like too much the second I ask for more, I love and accept myself and I'm allowed to want this.”",
       rounds: [
         { name: "name it", lines: ["This too much feeling.", "Who am I to want all this?", "Scared they'll call me greedy.", "What if I get it and lose it?", "Too much. Too loud. Too big."] },
@@ -284,7 +284,7 @@ const LIBRA: SeasonEmbodiment = {
         { name: "claim it", lines: ["I'm allowed to want more.", "I'm available to receive it.", "My desire is safe with me.", "I'm calling in my Venus era.", "And so it is."] },
       ],
       band: "rate it again. 0 to 10. notice what moved.",
-      journal: { prompt: "Astrotapping™ the “too much” feeling: where it started and where it landed.", type: "win" },
+      journal: { prompt: "Tapping the “too much” feeling: where it started and where it landed.", type: "win" },
     },
   ],
 };
@@ -358,7 +358,7 @@ export function exerciseSpellTag(exerciseId: string): string | null {
 const SCORPIO: SeasonEmbodiment = {
   sign: "Scorpio",
   spells: SCORPIO_SPELLS,
-  ticker: ["scorpio szn", "bad b*tch szn", "your power", "no more hiding", "astrotapping™"],
+  ticker: ["scorpio szn", "bad b*tch szn", "your power", "no more hiding", "astrotapping"],
   title: ["take it back.", "all of it."],
   lede:
     "Scorpio szn is Bad B*tch SZN, the month you find every place you handed your power to somebody else and bring it home. The Full Moon lands in Taurus this szn, right across the axis, so the whole season runs between what you're gripping and what you're finally ready to let go of. Do these any day of the szn: tap them, fill them in and save the good stuff to your journal.",
@@ -442,7 +442,7 @@ const SCORPIO: SeasonEmbodiment = {
       id: "tap-out-too-intense",
       label: "tap out the “too intense”",
       minutes: 6,
-      ticker: ["astrotapping™", "clear it", "tap it out", "the too intense feeling", "embody her"],
+      ticker: ["astrotapping", "clear it", "tap it out", "the too intense feeling", "embody her"],
       eyebrow: "astrotapping™",
       title: ["tap out the", "“too intense.”"],
       intro: "It shows up the second you stop hiding how deep you feel and how much you want. Rate the feeling first, then tap through the points with the script below.",
@@ -458,7 +458,7 @@ const SCORPIO: SeasonEmbodiment = {
         { name: "under arm", where: "A hand below the armpit" },
         { name: "top of head", where: "The crown of your head" },
       ],
-      script: { ticker: ["astrotapping™", "the script", "name it", "soften it", "claim it"], title: "say it. tap it. let it move." },
+      script: { ticker: ["astrotapping", "the script", "name it", "soften it", "claim it"], title: "say it. tap it. let it move." },
       setup: "“Even though I've been told I'm too intense, too much and too deep, I love and accept myself and my depth is safe with me.”",
       rounds: [
         { name: "name it", lines: ["This too intense feeling.", "Tone it down, they said.", "Scared I'll scare them off.", "Safer to keep it hidden.", "Too deep. Too dark. Too much."] },
@@ -466,7 +466,7 @@ const SCORPIO: SeasonEmbodiment = {
         { name: "claim it", lines: ["My intensity is my power.", "I take my power back now.", "The real me is safe to be seen.", "I'm stepping into my Bad B*tch era.", "So it is."] },
       ],
       band: "rate it again. 0 to 10. notice what moved.",
-      journal: { prompt: "Astrotapping™ the “too intense” feeling: where it started and where it landed.", type: "win" },
+      journal: { prompt: "Tapping the “too intense” feeling: where it started and where it landed.", type: "win" },
     },
   ],
 };
@@ -614,9 +614,9 @@ const SAG_MASTERCLASS: EmbodimentExercise[] = [
   {
     kind: "tapping",
     id: "mc-astrotapping",
-    label: "astrotapping™",
+    label: "astrotapping",
     minutes: 10,
-    ticker: ["the masterclass", "exercise 4", "astrotapping™", "clear the story", "watch it drop"],
+    ticker: ["the masterclass", "exercise 4", "astrotapping", "clear the story", "watch it drop"],
     eyebrow: "astrotapping™",
     title: ["tap along", "with me."],
     intro: "Tap your sentence out of your body. Rate how much you believe it first (your number from the last exercise), run both rounds, then rate it again and watch it drop.",
@@ -632,14 +632,14 @@ const SAG_MASTERCLASS: EmbodimentExercise[] = [
       { name: "under the arm", where: "A hand below the armpit" },
       { name: "top of the head", where: "The crown of your head" },
     ],
-    script: { ticker: ["astrotapping™", "the script", "say it after me", "let it out", "the jupiter round"], title: "say it after me." },
+    script: { ticker: ["astrotapping", "the script", "say it after me", "let it out", "the jupiter round"], title: "say it after me." },
     setup: "“Even though part of me believes [your sentence], I love and accept myself, and I'm choosing to want it anyway.”",
     rounds: [
       { name: "let it out", lines: ["This old story…", "Who do I think I am…", "It's not safe to want this much…", "I learned this sooo young…"] },
       { name: "the jupiter round", lines: ["I'm allowed to want more…", "Luck is literally built into my chart…", "My big life is available to me…", "I choose the big version…"] },
     ],
     band: "0 to 10 before. 0 to 10 after. watch it drop.",
-    journal: { prompt: "Astrotapping™ my sentence: where it started and where it landed.", type: "win" },
+    journal: { prompt: "Tapping my sentence: where it started and where it landed.", type: "win" },
   },
   {
     kind: "prompts",
@@ -713,7 +713,7 @@ const SAGITTARIUS: SeasonEmbodiment = {
     lede: "Every exercise from the live Sag Szn masterclass, rebuilt so you can do them any day of the szn. Work through them in order, the way we did live, and save each one to your journal. The replay walks you through all of them with me.",
     exercises: SAG_MASTERCLASS,
   },
-  ticker: ["sagittarius szn", "big dream szn", "full size", "no more editing", "astrotapping™"],
+  ticker: ["sagittarius szn", "big dream szn", "full size", "no more editing", "astrotapping"],
   title: ["dream it full size.", "then go get it."],
   lede:
     "Sagittarius szn is Big Dream SZN, the month you stop editing your dreams down to what feels realistic, sensible or comfortable for everybody else. Jupiter, the planet of luck and expansion, rules this whole season, so the planets are backing the BIG version. Do these any day of the szn: tap them, fill them in and save the good stuff to your journal.",
@@ -797,7 +797,7 @@ const SAGITTARIUS: SeasonEmbodiment = {
       id: "tap-out-unrealistic",
       label: "tap out the “unrealistic”",
       minutes: 6,
-      ticker: ["astrotapping™", "clear it", "tap it out", "the unrealistic feeling", "embody her"],
+      ticker: ["astrotapping", "clear it", "tap it out", "the unrealistic feeling", "embody her"],
       eyebrow: "astrotapping™",
       title: ["tap out the", "“unrealistic.”"],
       intro: "It shows up the second you say the real dream out loud: the voice that says who do you think you are. Rate the feeling first, then tap through the points with the script below.",
@@ -813,7 +813,7 @@ const SAGITTARIUS: SeasonEmbodiment = {
         { name: "under arm", where: "A hand below the armpit" },
         { name: "top of head", where: "The crown of your head" },
       ],
-      script: { ticker: ["astrotapping™", "the script", "name it", "soften it", "claim it"], title: "say it. tap it. let it move." },
+      script: { ticker: ["out loud", "who do i think i am", "the big one", "jupiter's got you", "say it anyway"], title: "say the big one out loud, and tap while you do." },
       setup: "“Even though part of me thinks this dream is unrealistic and too big for someone like me, I love and accept myself and I'm allowed to want it anyway.”",
       rounds: [
         { name: "name it", lines: ["This unrealistic feeling.", "Who do I think I am?", "Scared they'll laugh at me.", "Safer to want less.", "Too big. Too much. Not for me."] },
@@ -821,7 +821,7 @@ const SAGITTARIUS: SeasonEmbodiment = {
         { name: "claim it", lines: ["My dream is meant for me.", "I'm going after it anyway.", "Luck is on my side.", "I'm stepping into my Big Dream era.", "So it is."] },
       ],
       band: "rate it again. 0 to 10. notice what moved.",
-      journal: { prompt: "Astrotapping™ the “unrealistic” feeling: where it started and where it landed.", type: "win" },
+      journal: { prompt: "The dream I called unrealistic, how big it felt before I tapped and how it feels now.", type: "win" },
     },
   ],
 };

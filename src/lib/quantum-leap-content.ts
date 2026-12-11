@@ -35,7 +35,7 @@ export const DAYS: LeapDay[] = [
     move: "List 50 things you'd LOVE to experience, own, create or achieve. Fifty, babe, zero limits.",
     emoji: "📝",
     why: "Fifty sounds like a LOTTTT, which is exactly why it works: the first twenty are the dreams you already let yourself have, and somewhere around number thirty-five the reallyyyy juicy stuff starts falling out.",
-    take: "Nothing is too small or too ridiculous for this list. A pink convertible, a villa in Puglia, a $10k month, learning to surf at forty-five, a bookshelf with a secret room behind it: if it makes you grin, it goes ON. Every want on here is a clue about who you're becoming, so let yourself be gloriously greedy for once. 💅",
+    take: "Nothing is too small or too ridiculous for this list. A pink convertible, a villa in Puglia, a $10k month, learning to surf at forty-five, a bookshelf with a secret room behind it: if it makes you grin, it goes ON. Every want on here is a clue about who you're becoming, so let yourself want ALL of it for once. 💅",
     steps: [
       "Number a page from 1 to 50 and set a timer for twenty minutes.",
       "Mix it allll up: places to go, things to own, things to create, money to make, feelings to feel, people to meet.",
