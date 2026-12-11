@@ -4,6 +4,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { sendMemberNotifications } from "@/lib/notify/send";
 import { findRoom } from "@/lib/community-store";
 import { hasAccessFromRow } from "@/lib/membership-gate";
+import { isChatMuted } from "@/lib/chat-muted";
 import { resolveMentionedUserIds } from "@/lib/notify/mentions";
 import { mentionsAll } from "@/lib/community/mention-tokens";
 import { alertAdmins } from "@/lib/notify/admin-alert";
@@ -55,6 +56,7 @@ export async function POST(request: NextRequest) {
     .maybeSingle();
   // Paying members only, decided here on the server whatever the browser shows.
   if (!hasAccessFromRow(me)) return NextResponse.json({ error: "members_only" }, { status: 403 });
+  if (isChatMuted(user.id)) return NextResponse.json({ error: "muted" }, { status: 403 });
   const author = ((me?.name as string | null) ?? "").trim() || "babe";
 
   // A reply has to point at a real message in this same room; anything else is posted as a plain
