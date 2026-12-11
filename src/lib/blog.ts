@@ -1016,6 +1016,154 @@ export const BLOG_POSTS: BlogPost[] = [
     related: ["scorpio-season-2026", "north-node-and-life-purpose", "new-moon-vs-full-moon"],
   },
   {
+    slug: "saturn-neptune-direct-aries-2026",
+    title: "Saturn and Neptune Go Direct in Aries: What December 2026 Means for You",
+    metaTitle: "Saturn & Neptune Direct in Aries December 2026: Meaning & Your Chart",
+    description:
+      "Saturn turns direct at 7°55' Aries on 10 December 2026 and Neptune at 1°37' Aries on 12 December, while Jupiter turns retrograde in Leo. The dates, the meaning, the story of 2026 and what it means for every rising sign.",
+    category: "moon-transits",
+    publishedAt: "2026-12-11",
+    updatedAt: "2026-12-11",
+    readingMinutes: 11,
+    excerpt:
+      "The two planets that rewrote 2026 both turn forward in Aries this weekend. The dream you've been seeing gets clearer, the work starts to stick, and here's exactly where it lands for your rising sign.",
+    intro: [
+      "Okayyy baddies, this is a big weekend. Saturn turned direct at 7°55' Aries on Thursday the 10th of December, and Neptune turns direct at 1°37' Aries on Saturday the 12th, two days apart, in the same sign, after five months of both planets going backwards. The same evening Neptune turns forward, Jupiter turns retrograde in Leo until April.",
+      "In plain language: the dream you've been half-seeing all year comes into focus (that's Neptune), and the effort you put into it starts to stick (that's Saturn), while your luck asks you to check the dream belongs to you (that's Jupiter). Below are the exact dates, the story of how we got here, what each planet is doing and what it all means for your rising sign. For the exact house in your own chart, [the Saturn and Neptune page](/saturn-neptune-direct) reads it for you.",
+    ],
+    sections: [
+      {
+        heading: "Saturn and Neptune direct in Aries: the key dates",
+        body: ["Every time below is New York time, from the same Swiss Ephemeris that powers every chart inside MY SZN."],
+        items: [
+          { name: "20 February 2026: Saturn and Neptune meet at 0°45' Aries", body: "The first meeting of these two planets since 1989, and this time at the very first degree of the zodiac. Their last meeting was exact on the 13th of November 1989, four days after the Berlin Wall came down." },
+          { name: "7 July and 27 July: both planets turn retrograde", body: "Neptune stationed retrograde at 4°25' Aries on the 7th of July and Saturn at 14°45' Aries on the 27th, which opened five months of review." },
+          { name: "10 December, 6:31pm: Saturn turns direct at 7°55' Aries", body: "Saturn starts moving forward again and will re-cross the degrees it covered this spring over the coming months. It stays in Aries until the 13th of April 2028." },
+          { name: "12 December, 5:17pm: Neptune turns direct at 1°37' Aries", body: "Neptune starts moving forward again. It stays in Aries until 2039, so this is the start of a long chapter, not a passing mood." },
+          { name: "12 December, 7:56pm: Jupiter turns retrograde at 27°01' Leo", body: "Jupiter goes backwards until the 12th of April 2027, which turns luck and growth inward for four months." },
+        ],
+      },
+      {
+        heading: "The story of 2026, in three parts",
+        body: [
+          "To understand this weekend you need the whole year. In February, Saturn and Neptune met at the start of Aries. Saturn is structure, time, commitment and results. Neptune is dreams, intuition, imagination and spirituality. When the two meet, the collective dream changes, and the old structures that held the previous dream start to dissolve. A lot of us felt that this spring as a huge pull towards a new life, a new identity or a new direction, often before we had any idea how to get there.",
+          "Then in July both planets turned retrograde. For five months they went back over the same degrees, and for many of us that felt like the plan going foggy, the motivation dipping or something we'd started falling apart. That was the review. The dreams that were fantasy dissolved, and the ones that were real kept coming back, however many times you tried to talk yourself out of them.",
+          "Now both planets turn forward in Aries within two days of each other. Whatever survived the review is yours to build. For the first time since July, the slowest, heaviest planets in the sky are moving in the same direction you want to go.",
+        ],
+      },
+      {
+        heading: "What Saturn direct in Aries means",
+        body: [
+          "Saturn is the planet of structure, discipline, time and results. In Aries, the sign of the self, courage and first moves, Saturn asks you to build yourself on purpose. The bold version of your life is only half the story here: Saturn wants the habits, the boundaries and the decisions that make it last.",
+          "While Saturn was retrograde, a lot of effort seemed to go nowhere. Direct, the work starts to show. Saturn is a slow planet and rewards consistency over intensity, so the results build step by step, and they tend to be the kind that stay. This is the energy for committing to one real thing and seeing it through to the end, especially something you've been starting and restarting all year.",
+          "At its best, Saturn in Aries feels like discipline that comes from self-respect and courage with a plan behind it. The shadow is being harsh with yourself, forcing things to happen faster than they can, or going it alone because asking for help feels like weakness. Saturn will test you either way, so make the structures kind ones.",
+        ],
+      },
+      {
+        heading: "What Neptune direct in Aries means",
+        body: [
+          "Neptune is the planet of dreams, intuition, imagination and spirituality, and in Aries it dreams about YOU: who you could become, a brand-new self you can see before anyone else can. Neptune will be in Aries until 2039, so this is a long chapter of reinventing identity, for each of us and for the collective.",
+          "Retrograde Neptune made the picture blurry. Direct Neptune sharpens it. The vision that kept coming back between July and now is the one to trust, and your intuition gets louder and easier to act on.",
+          "At its best, Neptune in Aries is faith in your own path and a vision of yourself that pulls you forward. The shadow is escaping into the fantasy, waiting to feel ready before you move, or feeling unsure who you are once the old labels fall away. If that's you, it's a sign the old identity has done its job, and you're allowed to take your time getting to know the new one.",
+        ],
+      },
+      {
+        heading: "Why Saturn and Neptune together matter",
+        body: [
+          "Neptune alone can dream forever without building anything. Saturn alone can build forever without any magic in it. Together, the dream gets a skeleton. This is one of the best combinations there is for making a vision real, as long as you give it time.",
+          "Both planets are in Aries, so the dream and the structure are about you: your identity, your courage and the life you're brave enough to claim. Saturn is now about six degrees ahead of Neptune, which means the two are separating. The meeting has happened, and now each of us gets to build on what it showed us.",
+        ],
+      },
+      {
+        heading: "Jupiter retrograde in Leo: the luck check",
+        body: [
+          "The same evening Neptune turns direct, Jupiter turns retrograde at 27°01' Leo until the 12th of April 2027. Jupiter is luck, growth and expansion, and in Leo it's all about being seen, creativity and joy. Retrograde, the growth happens on the inside first.",
+          "This is a gift with this weekend's timing. As Saturn and Neptune ask you to commit to a dream, Jupiter asks whether that dream is yours or the one that would get the most applause. Use the next four months to build confidence from the inside, so that when Jupiter turns direct in April the growth you claim is the right growth.",
+        ],
+      },
+      {
+        heading: "Who feels Saturn and Neptune direct the most",
+        body: [
+          "Everyone has Aries somewhere in their chart, so everyone feels this in one area of life (more on that below). You tend to feel it most strongly if you have planets or angles in the early degrees of the cardinal signs, roughly 0° to 15° of Aries, Cancer, Libra or Capricorn, because Saturn and Neptune are moving across those degrees.",
+          "Aries suns, moons and risings with birthdays or birth times in that range can feel it as a whole identity rebuild. Libras can feel it through partners and the people they sign with, Cancers through career and reputation, and Capricorns through home and family. Not sure what's in your chart? [Get your free birth chart](/chart) and you'll see in under a minute.",
+        ],
+      },
+      {
+        heading: "What Saturn and Neptune direct in Aries mean for your rising sign",
+        body: [
+          "Find your rising sign below. It tells you which house Aries rules in your chart, which is the area of life where you'll feel this weekend. For the exact house from your birth time, [the Saturn and Neptune page](/saturn-neptune-direct) reads your own chart.",
+        ],
+        items: [
+          { name: "Aries rising: you, your body and your identity", body: "This one is about YOU. Neptune has been showing you a new self you could grow into, and Saturn now asks you to become her on purpose: how you look, how you introduce yourself, how you carry yourself into a room. Pick one change to your identity you've been dreaming about and commit to it for the next 90 days." },
+          { name: "Taurus rising: your inner world, rest and spirituality", body: "Neptune feels at home here, and Saturn asks for a real practice: meditation, therapy, dream journaling or time alone. This is preparation for Saturn crossing your rising sign from April 2028, so pick one spiritual practice and keep it every day for a month." },
+          { name: "Gemini rising: your friends, your community and your future", body: "Neptune is showing you the community you belong in, and Saturn asks you to commit to it and show up for the people who get you. Join the group, build the audience or host the gathering, and keep showing up." },
+          { name: "Cancer rising: your career, your reputation and your legacy", body: "Neptune is showing you the career that would feel like a calling, and Saturn turns direct to help you build it step by step, in public. Make one visible career move: apply, pitch, launch or raise your price." },
+          { name: "Leo rising: travel, study, teaching and what you believe", body: "Neptune is pulling you towards a bigger worldview, and Saturn asks you to make it real: the course, the book, the move abroad, the thing you want to teach. Book, enrol or start writing before the end of the year." },
+          { name: "Virgo rising: shared money, intimacy and deep healing", body: "Neptune dissolves old fears around money and closeness, and Saturn wants the paperwork done: the debt plan, the contract, the investment you keep putting off. Sort one shared money thing you've been avoiding." },
+          { name: "Libra rising: love, partnership and who you sign with", body: "Neptune is showing you what a dreamy partnership could feel like, and Saturn asks for real commitment and real standards. The relationships built for you get stronger, and the fantasies show their cracks. Write your non-negotiables and hold one of them this month." },
+          { name: "Scorpio rising: your daily routine, your work and your body", body: "Neptune has been showing you a softer, more spiritual way to live your days, and Saturn turns direct to make that the routine. Build one daily ritual that feels like the woman you're becoming, and keep it." },
+          { name: "Sagittarius rising: pleasure, romance, creativity and joy", body: "Neptune wants you making art and falling for life, and Saturn asks you to make room for it on purpose. Joy counts as a commitment now, so put play in your calendar like it's a meeting with your biggest client." },
+          { name: "Capricorn rising: your home, your family and your roots", body: "Neptune is showing you the home you dream about, and Saturn turns forward to help you build it, whether that's the move, the renovation or new boundaries with family. Take one practical step towards the home you can see in your head." },
+          { name: "Aquarius rising: your voice, your ideas and how you share them", body: "Neptune wants you writing, speaking and channelling, and Saturn wants it on a schedule. Commit to one regular thing: a weekly post, a newsletter, a podcast episode or a class." },
+          { name: "Pisces rising: your money and your worth", body: "Neptune is dissolving the old number you thought you were worth, and Saturn wants a real structure under the new one: your prices, a savings habit, an income stream you can count on. Write the income you're dreaming of, then the one boring system that gets you there." },
+        ],
+      },
+      {
+        heading: "What to do this weekend",
+        body: ["Three moves, one for each planet. Do them on Saturday evening if you can, between Neptune turning direct and Jupiter turning retrograde."],
+        items: [
+          { name: "Name the dream that survived", body: "Write down the dream that kept coming back between July and now, even when you tried to talk yourself out of it. That's the one Neptune is pointing at." },
+          { name: "Give it one structure", body: "A date, a budget, a weekly habit or a person you report to. Saturn rewards one real commitment far more than ten vague plans." },
+          { name: "Let it be slow", body: "Saturn re-crosses the degrees it covered this spring over the next few months, so the results build step by step. Keep going on the days nothing seems to move." },
+        ],
+      },
+      {
+        heading: "What to avoid",
+        body: [
+          "Skip the all-or-nothing launch. Saturn direct is about steady building, and a giant overnight overhaul tends to collapse by February. Watch for Neptune's fog too: if a plan only works in your head, add one real-world detail before you commit money to it. Be careful with yourself as well. Saturn in Aries can turn into self-criticism fast, so if your inner voice gets harsh, treat that as a sign to slow down and ask for support.",
+        ],
+      },
+      {
+        heading: "Journal prompts for Saturn and Neptune direct",
+        body: ["Write them in [your MY SZN journal](/journal), where your entries sit beside your chart."],
+        items: [
+          { name: "The dream that came back", body: "The dream that kept coming back this year, even when I tried to talk myself out of it, is…" },
+          { name: "The me I can already see", body: "The version of my life I can see before anyone else can looks like…" },
+          { name: "One structure", body: "One structure that would make this dream real: a date, a budget, a habit or a person…" },
+          { name: "What fell apart", body: "What fell apart between July and December, and what it taught me…" },
+        ],
+      },
+      {
+        heading: "Saturn and Neptune inside MY SZN",
+        body: [
+          "Inside the Bad B*tch Coven, every transit is read through your own houses, so you know exactly which part of your life Saturn and Neptune are rebuilding, plus a live coven circle with me every month and a coven of baddies building their 2027 alongside you. The [Coven calendar](/coven/calendar) has a ritual, an intention and a journal prompt for each of this weekend's stations.",
+        ],
+      },
+    ],
+    cta: {
+      heading: "See exactly where Saturn and Neptune land in YOUR chart",
+      body: "The Saturn and Neptune page reads your own birth chart and shows the house this weekend is rebuilding, with your move for it.",
+      label: "read it for my chart",
+      href: "/saturn-neptune-direct",
+    },
+    closing: {
+      heading: "read 2027 against",
+      pink: "your chart",
+      body: "Your full chart, every transit read through your own houses, a live coven circle with Betty every month and a coven of baddies building alongside you, inside the Bad B*tch Coven.",
+      label: "join the bad b*tch coven",
+      href: "/baddie-coven",
+    },
+    faqs: [
+      { question: "When does Saturn go direct in 2026?", answer: "Saturn turns direct at 7°55' Aries on 10 December 2026 at 6:31pm New York time, after going retrograde at 14°45' Aries on 27 July." },
+      { question: "When does Neptune go direct in 2026?", answer: "Neptune turns direct at 1°37' Aries on 12 December 2026 at 5:17pm New York time, after going retrograde at 4°25' Aries on 7 July." },
+      { question: "How long is Saturn in Aries?", answer: "Saturn entered Aries for good on 14 February 2026 and stays until 13 April 2028, when it moves into Taurus." },
+      { question: "How long is Neptune in Aries?", answer: "Neptune entered Aries for good on 27 January 2026 and stays until 2039." },
+      { question: "When did Saturn and Neptune last meet?", answer: "Saturn and Neptune met at 0°45' Aries on 20 February 2026. Before that, their last meeting was in Capricorn in 1989, exact on 3 March, 24 June and 13 November that year." },
+      { question: "Is Jupiter retrograde in December 2026?", answer: "Yes. Jupiter turns retrograde at 27°01' Leo on 12 December 2026 at 7:56pm New York time and turns direct on 12 April 2027." },
+    ],
+    related: ["sagittarius-season-2026", "12-houses-in-astrology", "big-three-sun-moon-rising"],
+  },
+  {
     slug: "capricorn-season-2026",
     title: "It's Capricorn Season, Baby: Your Capricorn Season 2026 Guide",
     metaTitle: "Capricorn Season 2026: Dates, Mars Retrograde & Themes",

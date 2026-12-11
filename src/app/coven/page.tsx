@@ -3,6 +3,7 @@
 import { useEffect, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import BringABaddie from "@/components/BringABaddie";
+import SaturnNeptuneBand from "@/components/SaturnNeptuneBand";
 import WorkshopJoin from "@/components/WorkshopJoin";
 import DailyMagicButton from "@/components/DailyMagicButton";
 import { useMember } from "@/lib/use-member";
@@ -235,6 +236,9 @@ export default function CovenHomePage() {
             <img src="/sagittarius-unicorn.webp" alt="A pink-maned unicorn with the Sagittarius glyph on her hip" className="block order-first md:order-none w-[68%] md:w-full" style={{ maxWidth: 440, height: "auto", alignSelf: "end", justifySelf: "center", padding: "18px 18px 0" }} />
           </section>
         )}
+
+        {/* Saturn + Neptune direct in Aries, Dec 2026 */}
+        <SaturnNeptuneBand inCoven />
 
         {/* Today's move in the 30-Day Quantum Leap Challenge */}
         <QuantumLeapBand />

@@ -9,6 +9,7 @@ import MeetBetty from "@/components/MeetBetty";
 import QuoteStrip from "@/components/QuoteStrip";
 import CovenPromoBand from "@/components/CovenPromoBand";
 import BaddieSeasonPromoBand from "@/components/BaddieSeasonPromoBand";
+import SaturnNeptuneBand from "@/components/SaturnNeptuneBand";
 import { OFFERS, PODCAST } from "@/lib/offers";
 
 const poppins = "var(--font-poppins), Poppins, sans-serif";
@@ -128,6 +129,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Saturn + Neptune direct in Aries, Dec 2026 (hides itself after January) */}
+      <SaturnNeptuneBand />
 
       {/* ─── 1b. THE BAD B*TCH COVEN launch, in the slot the event band (EventPromoBand) used for the full moon ─── */}
       {/* ─── 1a. YOUR BADDIE SEASON: 2027, Black Friday reading + activation (15 Nov 2026) ─── */}
