@@ -114,7 +114,7 @@ export function composeMajorTransit(event: MajorTransitInput, chart: ChartData):
       inYourChart: `This lands in your ${ordinalHouse(house)} house of ${houseMeaning.title}, ${houseMeaning.rules}.${houseSpanNote(event.sign, house, chart.houses[house - 1]?.sign, `${bodyLabel.toLowerCase()} ingress`)} For you specifically, that means ${bodyLabel.toLowerCase()}'s themes, ${bodyDomain}, start playing out through ${houseArea} for the years this transit lasts. ${houseMeaning.coach}`,
       bettysTake: `Most people clock the big planetary ingresses as world news, not personal news. It's both. With this one landing in your ${ordinalHouse(house)} house, the collective shift has a very specific address in your life: ${houseArea}. Watch that area for slow, structural change over the coming months, not overnight drama.`,
       theMove: `Start paying attention to ${houseArea} now, before this transit is in full swing. ${houseMeaning.coach}`,
-      journalPrompt: `Where has ${houseArea} already been quietly asking for a different approach, one this transit is about to force anyway?`,
+      journalPrompt: `Where has ${houseArea} already been asking for a different approach, one this transit is about to force anyway?`,
       affirmation: `I'm ready for the shift ${bodyLabel.toLowerCase()} in ${event.sign.toLowerCase()} brings to my ${houseArea}, I'd rather grow with it than get dragged by it.`,
     };
   }

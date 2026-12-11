@@ -206,7 +206,7 @@ function environmentNote(hd: HumanDesignData): EnvironmentNote {
 
   return {
     headline: "Your energy thrives in " + open.map((c) => OPEN_CENTRE_ENVIRONMENT[c].split(".")[0]).join(", "),
-    body: open.map((c) => OPEN_CENTRE_ENVIRONMENT[c]).map((s) => s.charAt(0).toUpperCase() + s.slice(1)).join(" ") + " None of this is about having a nicer home. It's about which rooms let your energy come forward instead of quietly spending it.",
+    body: open.map((c) => OPEN_CENTRE_ENVIRONMENT[c]).map((s) => s.charAt(0).toUpperCase() + s.slice(1)).join(" ") + " None of this is about having a nicer home. It's about which rooms let your energy come forward instead of spending it.",
   };
 }
 

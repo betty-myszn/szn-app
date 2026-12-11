@@ -33,7 +33,7 @@ export const AREA_RECIPES: Record<string, AreaRecipe> = {
     axisLabel: "mindset axis",
     axisFraming: "the gap between the mind you run day to day, how you actually think, talk and process, and the larger belief system underneath it, what you hold to be true about the world and your place in it",
     axisPrompts: [
-      "notice whether your daily self-talk has actually caught up with what you say you believe, or whether the two are quietly running on different tracks.",
+      "notice whether your daily self-talk has actually caught up with what you say you believe, or whether the two are running on different tracks.",
       "watch for a worldview that sounds expansive out loud but keeps getting contradicted by the smaller, faster mental loop underneath it.",
     ],
   },
@@ -44,7 +44,7 @@ export const AREA_RECIPES: Record<string, AreaRecipe> = {
     axisLabel: "confidence axis",
     axisFraming: "the gap between how you arrive and are perceived, your presence and self-image, and how freely you actually let yourself create, play and be visibly, riskily seen",
     axisPrompts: [
-      "notice whether your outward composure is quietly doing the work that real creative or romantic risk-taking is avoiding.",
+      "notice whether your outward composure is doing the work that real creative or romantic risk-taking is avoiding.",
       "watch for confidence that holds up in how you present yourself but thins out the moment something asks you to actually perform, create or be chosen.",
     ],
   },
@@ -79,7 +79,7 @@ export const AREA_RECIPES: Record<string, AreaRecipe> = {
     axisLabel: "money axis",
     axisFraming: "what you build through your own effort versus what moves through you because of other people, debt, investment or merged resources",
     axisPrompts: [
-      "notice whether you try to create security entirely through your own effort while quietly struggling to actually receive support.",
+      "notice whether you try to create security entirely through your own effort while struggling to actually receive support.",
       "watch for how much your self-worth decides your comfort charging, borrowing, investing or letting someone else contribute.",
       "pay attention to how trust, control and power show up the moment money involves another person, not just you.",
     ],
@@ -123,7 +123,7 @@ export const AREA_RECIPES: Record<string, AreaRecipe> = {
     axisLabel: "home axis",
     axisFraming: "the relationship between your private roots, home and emotional security and your public life and direction, the 4th and 10th as the two ends of the same vertical axis",
     axisPrompts: [
-      "notice whether your home actually restores you for your public life, or whether one is quietly being sacrificed for the other.",
+      "notice whether your home actually restores you for your public life, or whether one is being sacrificed for the other.",
       "watch for how much your sense of private security rises or falls with what's happening in your public world, and vice versa.",
     ],
   },
@@ -251,7 +251,7 @@ const AREA_CONTENT: Record<string, AreaContent> = {
   },
   career: {
     bettysTake: "Every ambitious woman I've coached hits the same wall eventually, she's outgrown the strategy that got her here but she's still using it, because it feels safer than the version of success that would actually stretch her identity. If you feel capped right now, it's rarely the market. It's usually you, playing a smaller game than your chart actually supports. And if you're building something of your own, the same thing wears a different costume: it looks like still validating the idea, and the validating never quite finishes. Nothing is de-risked before you start it, it's de-risked by starting and adjusting.",
-    rootFrame: (b) => `The thing quietly capping your career growth isn't your skill, it's ${b} Strategy alone won't fix this, the block has to be worked directly.`,
+    rootFrame: (b) => `The thing capping your career growth isn't your skill, it's ${b} Strategy alone won't fix this, the block has to be worked directly.`,
     shiftBefore: "I need permission or perfect conditions before I make the move.",
     shiftAfter: "I create the conditions by moving, the permission I'm waiting for is mine to give myself.",
     protocolTitle: "the 5-day momentum sprint",
@@ -265,7 +265,7 @@ const AREA_CONTENT: Record<string, AreaContent> = {
     stretchMoves: [
       "apply, pitch or launch the thing you've been \"almost ready\" for, on a real date you commit to this week",
       "have the direct conversation about pay, promotion or title you've been avoiding",
-      "publicly claim the expertise you've been quietly downplaying, one post, one bio line, one introduction",
+      "publicly claim the expertise you've been downplaying, one post, one bio line, one introduction",
     ],
     proofMarkers: [
       "you finish the project you named instead of starting three new ones",
@@ -280,7 +280,7 @@ const AREA_CONTENT: Record<string, AreaContent> = {
     shiftAfter: "My purpose sharpens through the moving, the clarity is the reward for taking the stretch, not the price of admission to it.",
     protocolTitle: "the 5-day direction check",
     protocolDays: [
-      "write down the thing that keeps quietly pulling at you even though it scares you or feels impractical",
+      "write down the thing that keeps pulling at you even though it scares you or feels impractical",
       "spend 30 minutes today actually doing that thing, not researching it, doing it",
       "ask yourself what you'd regret not attempting in ten years, and write the honest answer down",
       "say the unfamiliar direction out loud to one person you trust, and notice what it feels like to claim it",
@@ -288,7 +288,7 @@ const AREA_CONTENT: Record<string, AreaContent> = {
     ],
     stretchMoves: [
       "commit to the unfamiliar direction publicly, even in a small way, before you feel fully ready",
-      "let go of the \"safe path\" plan you've been quietly running as a backup, at least for one real season",
+      "let go of the \"safe path\" plan you've been running as a backup, at least for one real season",
       "ask the person doing the thing you're circling how they actually started, and take their answer seriously",
     ],
     proofMarkers: [
@@ -360,7 +360,7 @@ const AREA_CONTENT: Record<string, AreaContent> = {
     ],
     stretchMoves: [
       "send the honest message you've been drafting in your head, to the person it's actually for",
-      "end or seriously renegotiate the terms of a relationship that's been quietly costing you",
+      "end or seriously renegotiate the terms of a relationship that's been costing you",
       "tell someone exactly what you need from them, without softening it into a suggestion",
     ],
     proofMarkers: [
@@ -451,12 +451,12 @@ const AREA_CONTENT: Record<string, AreaContent> = {
       "name the pattern out loud the next time it fires, in the moment, even just to yourself, no need to stop it yet",
       "write the sentence the wound tells you when it's triggered, then write the true sentence underneath it",
       "do one small, imperfect version of the thing the wound usually stops you from doing, today",
-      "tell one trusted person \"this is a pattern I'm working on\" instead of quietly managing it alone",
+      "tell one trusted person \"this is a pattern I'm working on\" instead of managing it alone",
       "notice one moment today the old trigger shows up, and clock how much faster you move through it than you used to",
     ],
     stretchMoves: [
       "tell someone the full, unfiltered version of the thing you usually soften or leave out",
-      "do the thing the wound has been quietly running your decisions around, once, on purpose",
+      "do the thing the wound has been running your decisions around, once, on purpose",
       "forgive yourself out loud for the last time this pattern cost you something",
     ],
     proofMarkers: [
@@ -571,7 +571,7 @@ const AREA_EXTRAS: Record<string, { affirmations: string[]; activation: AreaActi
     ],
     activation: {
       title: "the one-surface reset",
-      ritual: "Pick the one surface that's been quietly bothering you and clear it completely, right now, start to finish. Notice what shifts in your body the moment it's done.",
+      ritual: "Pick the one surface that's been bothering you and clear it completely, right now, start to finish. Notice what shifts in your body the moment it's done.",
     },
   },
   "spiritual-growth": {
@@ -661,15 +661,15 @@ function natalAspectsFor(chart: ChartData, planetName: string | undefined, limit
 
 // The specific, easy-to-miss behaviour that gives the pattern away, distinct from the deeper root cause
 const BLIND_SPOT_TELLS: Record<string, string> = {
-  mindset: "You explain your hesitation as \"being realistic\" or \"weighing it up properly\", when the research phase has quietly become a way to postpone the decision indefinitely. If you've been thinking about it for longer than it would take to just try it, you already have your answer and you're avoiding it.",
+  mindset: "You explain your hesitation as \"being realistic\" or \"weighing it up properly\", when the research phase has become a way to postpone the decision indefinitely. If you've been thinking about it for longer than it would take to just try it, you already have your answer and you're avoiding it.",
   confidence: "You wait for the nerves to go away before you act, and call that \"waiting until I'm ready\". The nerves were never going to leave first, they leave after, as a result of the action, not a precondition for it.",
   career: "You call it \"not the right time yet\", but notice how the right time keeps sliding further away every time you get close to it. That's not timing, that's the fear of being seen succeeding, or of being seen failing, wearing a scheduling costume.",
   purpose: "You call it \"still figuring out what I actually want\", but notice the same unfamiliar direction keeps showing up every time you're honest with yourself. You're not missing information, you're avoiding the inconvenient answer you already have.",
   money: "You avoid checking the numbers and call it \"not obsessing over money\", when really it's easier to stay vague than to face a concrete truth. Vagueness feels safer than clarity, but it's also where every money block hides.",
   "style-fashion": "You save your best pieces for a future occasion that never quite arrives, and call it \"being practical\". The occasion isn't coming to rescue you, wearing the piece is how you signal to yourself that today already counts.",
-  relationships: "You call it \"keeping the peace\", but notice how often it means quietly resenting someone for something you never actually told them. Peace you have to perform isn't peace, it's suppressed conflict on a delay.",
+  relationships: "You call it \"keeping the peace\", but notice how often it means resenting someone for something you never actually told them. Peace you have to perform isn't peace, it's suppressed conflict on a delay.",
   "health-body": "You call it \"pushing through\" or \"not making excuses\", right up until your body forces the rest anyway, on its terms instead of yours. Ignoring the early signal doesn't make you stronger, it just means the eventual crash is bigger.",
-  "home-environment": "You call the mess \"not a priority right now\", but notice how much mental noise it actually creates every time you walk past it. Your environment isn't neutral, it's either regulating your nervous system or quietly draining it.",
+  "home-environment": "You call the mess \"not a priority right now\", but notice how much mental noise it actually creates every time you walk past it. Your environment isn't neutral, it's either regulating your nervous system or draining it.",
   "spiritual-growth": "You call the constant busyness \"just how life is right now\", but notice it always seems to fill the exact amount of silence that would otherwise let a difficult feeling or decision surface. Busy is sometimes just avoidance with better PR.",
   healing: "You call it \"already dealt with\" or \"old news\", but notice how quickly it can still knock you sideways when it actually shows up. Something you've truly integrated doesn't need the story repeated to prove it's handled, the fact that it still needs defending is the tell.",
 };
@@ -891,7 +891,7 @@ function renderAscendantSynthesis(sign: string, ruler: RulerPlacement | null, ar
 // One paragraph tying the season to the whole framework at once, not just the primary house.
 function renderSeasonFrameworkPara(season: SeasonInfo, houseChains: HouseChain[], areaLabel: string): string {
   const houseList = joinList(houseChains.map((c) => `your ${ordinalHouse(c.house)} house of ${c.title}`));
-  return `${season.sign} season doesn't land on just one corner of this. The season's push this szn is simple: ${focusPhrase(season)}. That presses on the whole framework at once, ${houseList}, asking them to move together rather than letting you fix one and quietly ignore the rest. Expect your ${areaLabel} to keep surfacing this season wherever these houses overlap in real life, as one connected pattern rather than separate items on a list.`;
+  return `${season.sign} season doesn't land on just one corner of this. The season's push this szn is simple: ${focusPhrase(season)}. That presses on the whole framework at once, ${houseList}, asking them to move together rather than letting you fix one and ignore the rest. Expect your ${areaLabel} to keep surfacing this season wherever these houses overlap in real life, as one connected pattern rather than separate items on a list.`;
 }
 
 // The prioritisation lead: the engine's judgement of the single most salient factor in THIS chart,

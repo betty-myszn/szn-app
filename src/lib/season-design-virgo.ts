@@ -21,7 +21,7 @@ export const VIRGO_SEASON: SeasonDesign = {
   title: "Virgo Season",
   element: "earth",
   intro:
-    "Virgo season turns the collective volume down on performance and up on practice. The Sun moves into the sign of refinement, health and devotion, so for everyone this is the part of the year that stops asking how it looks and starts asking whether it actually works. It is precise, grounded, useful energy, the season where your daily life gets rebuilt on purpose instead of by accident, and where the small things you keep doing quietly become the whole of who you are.",
+    "Virgo season turns the collective volume down on performance and up on practice. The Sun moves into the sign of refinement, health and devotion, so for everyone this is the part of the year that stops asking how it looks and starts asking whether it actually works. It is precise, grounded, useful energy, the season where your daily life gets rebuilt on purpose instead of by accident, and where the small things you keep doing become the whole of who you are.",
   encouraging:
     "This season is encouraging refinement, healthy routines, honest editing, devotion to the work and getting your systems to hold you. It rewards the woman who improves the thing she already has rather than abandoning it for a shinier start, and who lets good enough go out into the world instead of keeping it safe and unfinished.",
   activates: ["routines", "health", "refinement", "devotion", "discernment", "follow-through"],
@@ -37,7 +37,7 @@ export const VIRGO_SEASON: SeasonDesign = {
       "You are the life force, and Virgo turns your yes into a practice.",
       "You carry a deep, renewable engine of energy that is designed to be spent on work that genuinely lights you up. In the right thing your energy is endless and magnetic, and in the wrong thing it drains and goes flat no matter how good the thing looks on paper.",
       "Virgo asks a harder question than the last season did, which is whether the thing that lights you up survives the boring middle. Your gut still answers, and this season it answers about routines, repetitions and the daily shape of your work rather than about big shiny openings.",
-      "Keep responding, and then commit to the repetition. Notice which parts of the work you would still do on a flat Tuesday, build your week around those, and let the parts that only ever ran on excitement quietly fall away."
+      "Keep responding, and then commit to the repetition. Notice which parts of the work you would still do on a flat Tuesday, build your week around those, and let the parts that only ever ran on excitement fall away."
     ),
     "Manifesting Generator": block(
       "You are the multi-passionate powerhouse, and Virgo is the season you finish.",
@@ -54,7 +54,7 @@ export const VIRGO_SEASON: SeasonDesign = {
     Reflector: block(
       "You are the mirror, and Virgo shows you what your environment is doing to your health.",
       "You take in and amplify the energy around you, which makes you a rare barometer of your environment and deeply wise about people. You are designed to change day to day rather than stay fixed.",
-      "Virgo brings your attention to the body and the daily rhythm, and because you sample everything around you, this season makes it very clear which rooms, people and routines leave you well and which ones quietly make you unwell. What you notice now is real information rather than fussiness.",
+      "Virgo brings your attention to the body and the daily rhythm, and because you sample everything around you, this season makes it very clear which rooms, people and routines leave you well and which ones make you unwell. What you notice now is real information rather than fussiness.",
       "Track how you feel across the whole month rather than judging any single day, and change the environments that keep showing up on the wrong side of that list. Give any big decision the full lunar cycle, and let your routine be gentler and more flexible than everyone else's."
     ),
   },
@@ -181,7 +181,7 @@ export const VIRGO_SEASON: SeasonDesign = {
       "Reach out to the handful of people who matter and actually follow through on what you promised them. Live in a way you would be happy for someone to copy, because with a 6 line they are copying it."
     ),
     "4/1": block(
-      "A fixed way of working that quietly steadies everyone around you.",
+      "A fixed way of working that steadies everyone around you.",
       "This is the one Juxtaposition profile, unusually fixed in how it operates. Line 4 lives through relationships and line 1 needs a deep foundation, so you have a stable way of being that influences the people around you.",
       "Virgo suits your fixedness completely, because a season about systems and consistency is a season built for someone who already works the same way every day. Your routine is the thing others borrow from now.",
       "Deepen your expertise and let it move through your close network. Stop trying to be more flexible than you are, your steadiness is the contribution, and surround yourself with people who value exactly how you work."
@@ -200,7 +200,7 @@ export const VIRGO_SEASON: SeasonDesign = {
     ),
     "6/2": block(
       "You are becoming the example, in your own time and your own way.",
-      "Line 6 matures through three life phases into a role model, and line 2 carries natural gifts and needs solitude. You are building, often quietly, toward a way of living others learn from.",
+      "Line 6 matures through three life phases into a role model, and line 2 carries natural gifts and needs solitude. You are building toward a way of living others learn from.",
       "Virgo is a quiet, practical season, which is where your kind of authority actually gets built. Nothing about this month asks you to perform, it asks you to live well enough that living well becomes the point.",
       "Honour retreat before you step forward, and let your standards be about self-respect rather than proving anything. In time people look to how you live, so keep building a life you would stand behind."
     ),
@@ -251,7 +251,7 @@ export const VIRGO_SEASON: SeasonDesign = {
       open: block(
         "Speak when there is something worth saying, not to prove you are on it.",
         "Your Throat is open, so you can channel many ways of expressing, and you may feel pressure to speak or act to get noticed.",
-        "Virgo turns that pressure into announcing your plans and progress, which quietly spends the energy you needed for doing the thing.",
+        "Virgo turns that pressure into announcing your plans and progress, which spends the energy you needed for doing the thing.",
         "Wait for the right moment or the invitation, and let the finished work be the announcement."
       ),
     },
@@ -307,7 +307,7 @@ export const VIRGO_SEASON: SeasonDesign = {
       open: block(
         "You are carrying the room's tension about not being on top of things.",
         "Your Solar Plexus is open, so you absorb and amplify the emotions around you, and can avoid conflict to keep the peace.",
-        "Virgo has everyone quietly anxious about their own standards, and you will pick that up and experience it as your own inadequacy.",
+        "Virgo has everyone anxious about their own standards, and you will pick that up and experience it as your own inadequacy.",
         "Notice when the anxiety arrived the moment you walked into a room, and put it down. Do not reorganise your life to soothe a feeling that was never yours."
       ),
     },
@@ -447,7 +447,7 @@ export const VIRGO_SEASON: SeasonDesign = {
       "The money is in the repeat, not the launch.",
       "You earn most when you are doing work you genuinely love, your lit-up energy is the real asset.",
       "Virgo rewards refining what already earns, so a better version of your current work pays more than a new direction now.",
-      "Improve the thing people already buy and keep responding to what they ask for. The shadow is quietly resenting the work because it is no longer new."
+      "Improve the thing people already buy and keep responding to what they ask for. The shadow is resenting the work because it is no longer new."
     ),
     "Manifesting Generator": block(
       "Bank the unfinished thing.",
@@ -481,7 +481,7 @@ export const VIRGO_SEASON: SeasonDesign = {
     sacral: "The big one this season, working past your limit because everyone around you seems to be producing, and calling the exhaustion productivity.",
     solarplexus: "Absorbing the room's low-level anxiety about not being on top of things and experiencing it as your own inadequacy.",
     spleen: "Health worry dressed up as being responsible, endless researching and tracking, and clinging to a routine you already know is not working.",
-    root: "A contagious rush to get on top of everything, hurrying through a list that quietly refills the moment you finish it.",
+    root: "A contagious rush to get on top of everything, hurrying through a list that refills the moment you finish it.",
   },
 
   practices: {
@@ -541,7 +541,7 @@ export const VIRGO_SEASON: SeasonDesign = {
     "What did I actually finish this week, and what am I still carrying unfinished?",
     "Where did I follow my strategy to {strategy}, and where did I push because I felt behind?",
     "Did I honour my {authority} way of deciding, or did I let a plan on paper decide for me?",
-    "Which part of my routine gave me energy this week, and which part quietly took it?",
+    "Which part of my routine gave me energy this week, and which part took it?",
     "Where did I turn improving myself into criticising myself?",
     "What is one small thing I can make easier for next week?",
   ],

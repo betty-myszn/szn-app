@@ -522,9 +522,9 @@ export const HOUSE_MEANINGS: HouseMeaning[] = [
   },
   {
     house: 6, title: "habits & wellbeing", rules: "daily routines, health, work rituals and acts of devotion", lifeAreas: ["habits", "health", "routines", "service"],
-    coach: "Your daily life house, the small repeated choices that quietly decide your future. Glow-ups are built here, not in grand gestures.",
+    coach: "Your daily life house, the small repeated choices that decide your future. Glow-ups are built here, not in grand gestures.",
     naturalSign: "Virgo",
-    deepDive: "Naturally linked to Virgo and Mercury, the sixth house governs the unglamorous machinery of daily life, health, routines, and the day-to-day experience of work, as distinct from the tenth house's career reputation. It's the house of maintenance and devotion, the small repeated acts that either quietly build a life or quietly erode one. Planets here tend to describe your relationship with discipline, service and your own body's needs.",
+    deepDive: "Naturally linked to Virgo and Mercury, the sixth house governs the unglamorous machinery of daily life, health, routines, and the day-to-day experience of work, as distinct from the tenth house's career reputation. It's the house of maintenance and devotion, the small repeated acts that either build a life or erode one. Planets here tend to describe your relationship with discipline, service and your own body's needs.",
   },
   {
     house: 7, title: "partnership", rules: "committed relationships, business partners and one-to-one dynamics", lifeAreas: ["love", "partnership", "collaboration", "commitment"],
@@ -554,7 +554,7 @@ export const HOUSE_MEANINGS: HouseMeaning[] = [
     house: 11, title: "community & future", rules: "friendships, networks, audiences and your vision for the future", lifeAreas: ["friendships", "networks", "audience", "dreams"],
     coach: "Your people house, communities, audiences and the friendships that shape your future. Your network genuinely is your net worth here.",
     naturalSign: "Aquarius",
-    deepDive: "Naturally linked to Aquarius and Uranus (with Saturn as traditional co-ruler), the eleventh house governs friendships, communities, audiences and your hopes for the future, the people and causes you choose rather than the family you were born into. It's a more collective house than the deeply personal seventh, this is about your tribe, not your one-to-one person. Planets here often describe the kind of community that actually energises you, and the vision of the future you're quietly building toward with other people.",
+    deepDive: "Naturally linked to Aquarius and Uranus (with Saturn as traditional co-ruler), the eleventh house governs friendships, communities, audiences and your hopes for the future, the people and causes you choose rather than the family you were born into. It's a more collective house than the deeply personal seventh, this is about your tribe, not your one-to-one person. Planets here often describe the kind of community that actually energises you, and the vision of the future you're building toward with other people.",
   },
   {
     house: 12, title: "inner world & release", rules: "your subconscious, spirituality, rest and what happens behind the scenes", lifeAreas: ["spirituality", "rest", "subconscious", "healing"],
@@ -759,7 +759,7 @@ export function composePlanetLayer(planetId: string, chart: ChartData): PlanetLa
 
   const rulesClause =
     rulesHouses.length > 0
-      ? ` In your chart ${pName} also rules your ${rulesHouses.map((h) => ordinalHouse(h)).join(" and ")} house${rulesHouses.length > 1 ? "s" : ""} of ${rulesHouses.map((h) => HOUSE_MEANINGS[h - 1].title).join(" and ")}, so this placement quietly wires this area to ${rulesHouses.map((h) => HOUSE_MEANINGS[h - 1].lifeAreas[0]).join(" and ")} too.`
+      ? ` In your chart ${pName} also rules your ${rulesHouses.map((h) => ordinalHouse(h)).join(" and ")} house${rulesHouses.length > 1 ? "s" : ""} of ${rulesHouses.map((h) => HOUSE_MEANINGS[h - 1].title).join(" and ")}, so this placement wires this area to ${rulesHouses.map((h) => HOUSE_MEANINGS[h - 1].lifeAreas[0]).join(" and ")} too.`
       : "";
   const dignityClause = dignity ? ` ${pName} is in ${dignityGloss(dignity)}.` : "";
 
@@ -873,7 +873,7 @@ export const BLOCK_THEMES: Record<string, string> = {
   Uranus: "a fear of losing your freedom or individuality the moment you actually commit to something",
   Neptune: "a habit of avoiding the hard, clear action in favour of dreaming, doubting, numbing or waiting for certainty that never comes",
   Pluto: "an old pattern of controlling everything so tightly that you never let it be easy, easy feels unsafe, so you make it harder than it needs to be",
-  Chiron: "a wound around not being enough that quietly runs the whole show unless you name it out loud",
+  Chiron: "a wound around not being enough that runs the whole show unless you name it out loud",
 };
 
 // Finds a real hard aspect (square or opposition) touching the given planet, so a "root block"
@@ -914,7 +914,7 @@ const BETTY_OPENERS: Record<string, string> = {
   neptune: "Your neptune either makes you the most intuitive person in the room or the most avoidant, and the difference is entirely whether you're using it consciously.",
   pluto: "Pluto placements scare people because they think it means darkness. It means depth. You were built to go further than most people are willing to.",
   chiron: "Every woman I've coached with a strong chiron placement eventually realises the wound and the gift are the same address. You just haven't fully moved in yet.",
-  north_node: "This is the direction your whole chart is quietly pointing you. Resistance here means you are close.",
+  north_node: "This is the direction your whole chart is pointing you. Resistance here means you are close.",
   south_node: "This is your comfort zone talking. Useful in a crisis, expensive as a permanent address.",
   lilith: "Lilith is the part of you that got edited out to make other people comfortable. I'd put it back in.",
   part_of_fortune: "This is the one placement I tell clients to actually trust without overthinking. When something here feels easy and joyful, that's not a red flag, that's the answer.",
@@ -1014,7 +1014,7 @@ export function composePlacement(bodyId: string, sign: string, house?: number): 
     bettysTake: `${BETTY_OPENERS[bodyId] || "This placement matters more than most people give it credit for."} With your ${signLower} ${bodyLower} specifically, that plays out through ${traits.essence}. That's the pattern this placement points to.`,
     blindSpot: `You probably call it ${PROTECTIVE_LABELS[bodyId] || "being sensible"}. The chart says it's actually ${traits.shadow}. That gap, between what you call it and what it actually is, is exactly why it's still running the show.`,
     whyItRepeats: repeatLine,
-    thisWeeksMove: WEEK_MOVES[bodyId] || `do one small, visible action this week that your ${signLower} ${bodyLower} has been quietly asking for`,
+    thisWeeksMove: WEEK_MOVES[bodyId] || `do one small, visible action this week that your ${signLower} ${bodyLower} has been asking for`,
     howYoullKnow: `You'll know it's shifting when the old pattern still shows up, but you catch it faster than before, and you choose the ${flavour} response instead of the automatic one. The trigger doesn't disappear, your reaction time does.`,
   };
 }

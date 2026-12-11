@@ -25,7 +25,7 @@ export const LIBRA_SEASON: SeasonDesign = {
   title: "Libra Season",
   element: "air",
   intro:
-    "Libra season moves the collective focus onto the space between you and other people. The Sun enters the sign of relationships, beauty and balance, so for everyone this is the part of the year that asks what your connections are actually built on, and whether the agreements you live inside still feel fair to you. In Human Design the Sun spends almost the whole month crossing the Spleen, the centre of instinct, timing and wellbeing, which is why this season has a way of showing you very quickly, and very quietly, who is good for you and who has been costing you.",
+    "Libra season moves the collective focus onto the space between you and other people. The Sun enters the sign of relationships, beauty and balance, so for everyone this is the part of the year that asks what your connections are actually built on, and whether the agreements you live inside still feel fair to you. In Human Design the Sun spends almost the whole month crossing the Spleen, the centre of instinct, timing and wellbeing, which is why this season has a way of showing you very quickly, who is good for you and who has been costing you.",
   encouraging:
     "This season is encouraging honest preferences, fair agreements, beautiful surroundings, clean boundaries and relationships that match your worth. It rewards the woman who says what she wants early and kindly, who trusts the first read she gets on a person, and who lets a little friction exist in the room so that she stops carrying all of it inside herself.",
   activates: ["relationships", "boundaries", "balance", "beauty", "instinct", "self-worth"],
@@ -34,7 +34,7 @@ export const LIBRA_SEASON: SeasonDesign = {
     Manifestor: block(
       "You are the initiator, and Libra asks you to bring your people with you.",
       "You are one of the rare few designed to start things from your own inner spark, without waiting for a cue. Your energy comes in fast, closed bursts that are meant to make an impact and then rest, rather than humming along steadily like everyone else's.",
-      "Libra is the season everyone is thinking about their relationships, so the way you move lands harder on the people close to you now. Your signature is peace, and this month shows you the gap between the peace you feel when you act on your own urge and the peace you buy by holding that urge back so nobody gets upset. Swallowed urges turn into anger, and a season this focused on harmony can quietly stack a lot of them.",
+      "Libra is the season everyone is thinking about their relationships, so the way you move lands harder on the people close to you now. Your signature is peace, and this month shows you the gap between the peace you feel when you act on your own urge and the peace you buy by holding that urge back so nobody gets upset. Swallowed urges turn into anger, and a season this focused on harmony can stack a lot of them.",
       "Act on the urge that is genuinely yours, and tell the people it affects before you move, simply and without asking for their approval. Informing is how you keep your relationships smooth while your freedom stays completely intact, and it usually takes about thirty seconds."
     ),
     Generator: block(
@@ -175,7 +175,7 @@ export const LIBRA_SEASON: SeasonDesign = {
     "3/6": block(
       "You experiment early, then become the example of a good relationship.",
       "Line 3 learns through trial and error, and line 6 matures across three life phases into a role model, so your messy early experiments are building the wisdom you later embody.",
-      "Libra puts relationships under the light, which suits both of your lines. If you are in your early phase, expect some bonds to be made and broken, and if you are maturing, notice how many people are quietly learning from the way you do relationships.",
+      "Libra puts relationships under the light, which suits both of your lines. If you are in your early phase, expect some bonds to be made and broken, and if you are maturing, notice how many people are learning from the way you do relationships.",
       "Be gentle with the relationships that taught you through trial and error, and keep your standards high, because your line 6 is looking for the real thing. Live your relationships in a way you would be happy for someone to copy."
     ),
     "4/6": block(
@@ -185,7 +185,7 @@ export const LIBRA_SEASON: SeasonDesign = {
       "Invest in the few relationships that genuinely hold you up and let the one-sided ones loosen. Line up your next secure connection before you let an old one go, and model the kind of friendship and partnership you want to see."
     ),
     "4/1": block(
-      "A fixed way of relating that quietly steadies everyone around you.",
+      "A fixed way of relating that steadies everyone around you.",
       "This is the one Juxtaposition profile, unusually fixed in how it operates. Line 4 lives through relationships and line 1 needs a deep foundation, so you have a stable way of being that influences the people around you.",
       "Libra prizes compromise and meeting people halfway, and your design is built to stay steady in its own way. The pressure this season is to bend yourself to keep a relationship balanced, and your fixed nature feels that pressure as deeply uncomfortable, for good reason.",
       "Stay true to how you operate and surround yourself with people who value it. Your steadiness is what you bring to your relationships, so let the right ones meet you where you already stand."
@@ -204,9 +204,9 @@ export const LIBRA_SEASON: SeasonDesign = {
     ),
     "6/2": block(
       "You are becoming the example, and your standards for love are part of it.",
-      "Line 6 matures through three life phases into a role model, and line 2 carries natural gifts and needs solitude. You are building, often quietly, toward a way of living others learn from.",
+      "Line 6 matures through three life phases into a role model, and line 2 carries natural gifts and needs solitude. You are building toward a way of living others learn from.",
       "Libra puts partnership and fairness in front of everyone, and your line 6 holds relationships to an unusually high standard. This season shows you how much of your life you have been living by that standard, and where you have been settling to keep the peace.",
-      "Keep your standards, they are part of what makes you a role model, and give yourself the solitude you need to know what you actually want. Let people see how you do relationships, because that is quietly teaching them."
+      "Keep your standards, they are part of what makes you a role model, and give yourself the solitude you need to know what you actually want. Let people see how you do relationships, because that is teaching them."
     ),
     "6/3": block(
       "You have lived relationships all the way through, and now you model them.",
@@ -545,7 +545,7 @@ export const LIBRA_SEASON: SeasonDesign = {
     "Where did I say yes this week when my body was a no?",
     "Where did I follow my strategy to {strategy}, and where did I agree to something just to keep the peace?",
     "Did I honour my {authority} way of deciding, or did I let someone else's need for an answer decide for me?",
-    "Which relationship gave me energy this week, and which one quietly took it?",
+    "Which relationship gave me energy this week, and which one took it?",
     "Where did I choose myself this week, even when it caused a little friction?",
     "What is one preference I can say out loud next week?",
   ],

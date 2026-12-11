@@ -16,7 +16,7 @@ interface HouseContent {
 const HOUSE_CONTENT: Record<number, HouseContent> = {
   1: {
     bettysTake: "Your first house isn't vanity, it's the first sentence of every story anyone tells about you before they know a single fact. Women who neglect this house wonder why they keep getting misread, and it's rarely a personality problem, it's an arrival problem, they're not showing up as the woman they actually are.",
-    rootFrame: (b) => `The pattern quietly shaping your first impression isn't nerves, it's ${b} Editing your presentation won't fix this, the block underneath has to be worked directly.`,
+    rootFrame: (b) => `The pattern shaping your first impression isn't nerves, it's ${b} Editing your presentation won't fix this, the block underneath has to be worked directly.`,
     shiftBefore: "I need to feel fully ready before I let people see the real me.",
     shiftAfter: "The real me is the strongest possible first impression, readiness is a story I no longer need.",
     protocolTitle: "the 5-day presence reset",
@@ -29,7 +29,7 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
     ],
     stretchMoves: [
       "walk into the room you've been dreading exactly as yourself, no armour, no performance",
-      "introduce yourself with the title or claim you've been quietly avoiding saying out loud",
+      "introduce yourself with the title or claim you've been avoiding saying out loud",
       "let someone see you mid-process, not just the polished result",
     ],
     proofMarkers: [
@@ -44,21 +44,21 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
     ],
   },
   2: {
-    bettysTake: "Every money block I've ever coached a woman through turned out to be a worth block wearing a budgeting spreadsheet as a disguise. This house isn't really about the numbers, it's about what you've quietly decided you're allowed to have.",
+    bettysTake: "Every money block I've ever coached a woman through turned out to be a worth block wearing a budgeting spreadsheet as a disguise. This house isn't really about the numbers, it's about what you've decided you're allowed to have.",
     rootFrame: (b) => `The real ceiling on what you earn and keep isn't the market, it's ${b} No amount of budgeting fixes this, the belief underneath has to be met directly.`,
     shiftBefore: "My worth depends on proving myself before I can ask for more.",
     shiftAfter: "My worth was never up for negotiation, my price is allowed to reflect that starting now.",
     protocolTitle: "the 5-day worth audit",
     protocolDays: [
       "write down the actual number in every account, today, no rounding, no avoiding it",
-      "name one thing you own or earn that you quietly feel guilty about, and sit with why",
+      "name one thing you own or earn that you feel guilty about, and sit with why",
       "state a price or a number out loud today without softening it with a nervous laugh",
       "list three things you'd buy, do or charge if worth was never a question",
       "spend on one thing today that feels expensive and good, on purpose, and notice the guilt without obeying it",
     ],
     stretchMoves: [
       "ask for the raise, rate or deal you've been putting off, this week",
-      "cancel or renegotiate the one thing that's been quietly draining your resources",
+      "cancel or renegotiate the one thing that's been draining your resources",
       "buy the thing you've decided you don't deserve yet",
     ],
     proofMarkers: [
@@ -81,7 +81,7 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
     protocolDays: [
       "send the message you've been drafting in your head, exactly as it first came out, unedited",
       "say the true, slightly unpolished thing out loud to someone today instead of the safe version",
-      "ask the question you've been sitting on instead of quietly researching around it",
+      "ask the question you've been sitting on instead of researching around it",
       "post or share the half-formed idea instead of waiting until it's complete",
       "notice one moment today you stay quiet to avoid sounding uncertain, and speak anyway",
     ],
@@ -202,7 +202,7 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
       "say no to one thing in a relationship that doesn't serve you, and notice it survives",
     ],
     stretchMoves: [
-      "have the direct conversation about the relationship terms that have been quietly bothering you",
+      "have the direct conversation about the relationship terms that have been bothering you",
       "end or seriously renegotiate the arrangement that's been costing you",
       "tell someone exactly what you need from them, without softening it into a suggestion",
     ],
@@ -256,13 +256,13 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
       "read, watch or listen to something today that challenges how small you've been thinking",
       "book or plan the trip, course or experience you've been putting off researching to death",
       "have a real conversation with someone whose worldview genuinely differs from yours",
-      "write down the belief you've outgrown but are still quietly operating from",
+      "write down the belief you've outgrown but are still operating from",
       "say the bigger vision out loud to someone today instead of keeping it private",
     ],
     stretchMoves: [
       "book the trip, the course or the leap you've been endlessly researching instead of taking",
       "publish or teach the thing you know, even before you feel like enough of an expert",
-      "commit publicly to the bigger vision you've been quietly downsizing to feel safe",
+      "commit publicly to the bigger vision you've been downsizing to feel safe",
     ],
     proofMarkers: [
       "you take the trip or the leap instead of researching it one more time",
@@ -277,7 +277,7 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
   },
   10: {
     bettysTake: "Every ambitious woman I've coached hits the same wall eventually, she's outgrown the strategy that got her here but keeps using it anyway, because it's familiar. This house doesn't reward the safest version of your reputation, it rewards the one you're actually building toward.",
-    rootFrame: (b) => `The thing quietly capping your public reputation isn't your ability, it's ${b} Strategy alone won't fix this, the block has to be worked directly.`,
+    rootFrame: (b) => `The thing capping your public reputation isn't your ability, it's ${b} Strategy alone won't fix this, the block has to be worked directly.`,
     shiftBefore: "I need permission or perfect conditions before I claim what I'm building toward.",
     shiftAfter: "I create the conditions by moving, the permission I'm waiting for is mine to give myself.",
     protocolTitle: "the 5-day legacy sprint",
@@ -289,7 +289,7 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
       "tell one person in your field what you're actually building toward, out loud",
     ],
     stretchMoves: [
-      "publicly claim the expertise or title you've been quietly downplaying",
+      "publicly claim the expertise or title you've been downplaying",
       "have the direct conversation about recognition, pay or promotion you've been avoiding",
       "apply, pitch or launch the thing you've been 'almost ready' for, on a date you commit to now",
     ],
@@ -311,7 +311,7 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
     shiftAfter: "I build the specific community that actually energises me, belonging everywhere was never the goal.",
     protocolTitle: "the 5-day community audit",
     protocolDays: [
-      "name one community or friendship that's been quietly draining rather than energising you",
+      "name one community or friendship that's been draining rather than energising you",
       "reach out to someone outside your usual circle today, just to connect",
       "share the vision for your future with someone who'll actually take it seriously",
       "say no to one social obligation that doesn't serve who you're becoming",
@@ -319,7 +319,7 @@ const HOUSE_CONTENT: Record<number, HouseContent> = {
     ],
     stretchMoves: [
       "step back from the community or group that no longer matches who you're becoming",
-      "join or build the community you've been quietly wishing existed",
+      "join or build the community you've been wishing existed",
       "share the future vision publicly instead of keeping it private out of fear of judgement",
     ],
     proofMarkers: [

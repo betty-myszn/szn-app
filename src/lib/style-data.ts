@@ -9,7 +9,7 @@ export const RISING_VIBES: Record<string, { desc: string; energy: string }> = {
   Aries: { desc: "bold, fierce, and unapologetically first", energy: "fierce, magnetic, ahead of everyone else in the room" },
   Taurus: { desc: "luxe, sensual, and effortlessly expensive-looking", energy: "luxurious, grounded, radiating wealth energy" },
   Gemini: { desc: "playful, trend-setting, and never boring", energy: "versatile, witty, the most interesting person in every room" },
-  Cancer: { desc: "soft, romantic, and quietly powerful", energy: "nurturing, intuitive, giving main character-in-a-romcom vibes" },
+  Cancer: { desc: "soft, romantic, and powerful", energy: "nurturing, intuitive, giving main character-in-a-romcom vibes" },
   Leo: { desc: "dramatic, golden, and impossible to ignore", energy: "magnetic, regal, born to be looked at" },
   Virgo: { desc: "minimal, curated, and devastatingly chic", energy: "polished, intentional, giving 'she has her life together' energy" },
   Libra: { desc: "balanced, beautiful, and gallery-opening gorgeous", energy: "charming, stylish, the aesthetic benchmark for everyone around you" },

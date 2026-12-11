@@ -95,7 +95,7 @@ export const HOOKS: Record<SkyPlanet, Record<string, string>> = {
     Gemini: "Venus in Gemini falls for the conversation first. Flirty texts, curious crushes and a craving for variety.",
     Cancer: "Venus in Cancer wants to be held. Love feels like safety and money feels like security.",
     Leo: "Venus in Leo wants to be ADORED 👑 Publicly, generously and with a little bit of drama. Let yourself be the main event.",
-    Virgo: "Venus in Virgo shows love in the details. The remembered coffee order, the fixed thing, the quietly paid bill.",
+    Virgo: "Venus in Virgo shows love in the details. The remembered coffee order, the fixed thing, the paid bill.",
     Libra: "Venus is HOME in Libra, so beauty, harmony and a very high standard for how you get treated 💅",
     Scorpio: "Venus in Scorpio wants ALL of you or nothing 🖤 Deep intimacy, total honesty and zero tolerance for half-in energy.",
     Sagittarius: "Venus in Sagittarius loves freedom. Adventure dates, generous spending and a hard no to anything that feels like a cage.",

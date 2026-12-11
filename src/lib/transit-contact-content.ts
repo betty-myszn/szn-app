@@ -49,7 +49,7 @@ const VERB_SOFT: Record<string, string> = {
   Saturn: "is steadying and giving structure to",
   Uranus: "is opening up fresh room in",
   Neptune: "is adding imagination to",
-  Pluto: "is quietly deepening",
+  Pluto: "is deepening",
   Chiron: "is helping you make peace with",
 };
 
@@ -63,7 +63,7 @@ const DEMAND: Record<string, { hard: string[]; soft: string[] }> = {
     ],
     soft: [
       "There is a warmth to it that makes this part of you easier to own than usual",
-      "It is a good few days for being seen doing this rather than doing it quietly",
+      "It is a good few days for being seen doing this, out loud and in public",
     ],
   },
   Moon: {
@@ -153,7 +153,7 @@ const DEMAND: Record<string, { hard: string[]; soft: string[] }> = {
     ],
     soft: [
       "Depth is available without the crisis, which is rare with this planet",
-      "It quietly strengthens this, in the way that only shows up when something tests it",
+      "It strengthens this, in the way that only shows up when something tests it",
     ],
   },
   Chiron: {
@@ -163,7 +163,7 @@ const DEMAND: Record<string, { hard: string[]; soft: string[] }> = {
     ],
     soft: [
       "There is a chance to handle this differently without forcing some enormous breakthrough",
-      "What you have learned the hard way about this is quietly available to other people right now",
+      "What you have learned the hard way about this is available to other people right now",
     ],
   },
   "North Node": {
@@ -208,7 +208,7 @@ const ASPECT_LINE: Record<string, Record<AspectFamily, string>> = {
   Mars: {
     conjunction: "Mars sitting on it is the accelerator. Direct, fast and short lived.",
     opposition: "Mars opposite tends to arrive as somebody else's aggression, or as a fight you did not plan to have.",
-    square: "Mars at a square is the frustrating one: the energy is real and the obstacle is real, and neither is going anywhere quietly.",
+    square: "Mars at a square is the frustrating one: the energy is real and the obstacle is real, and neither is going anywhere.",
     soft: "Mars supporting it means the drive is here and it is pointed somewhere useful for once.",
   },
   Jupiter: {
@@ -239,7 +239,7 @@ const ASPECT_LINE: Record<string, Record<AspectFamily, string>> = {
     conjunction: "Pluto sitting on it is the deepest contact in the chart. It works over years, not weeks.",
     opposition: "Pluto opposite usually shows up as a power dynamic with somebody else, which is considerably easier to see than your own.",
     square: "Pluto at a square applies pressure until the structure changes, and it has no interest in whether you are ready.",
-    soft: "Pluto supporting it deepens this quietly, which tends to be noticed only in hindsight.",
+    soft: "Pluto supporting it deepens this, which tends to be noticed only in hindsight.",
   },
   Chiron: {
     conjunction: "Chiron sitting on it brings the old wound right to the surface, which is uncomfortable and unusually workable.",
@@ -267,7 +267,7 @@ const NATAL_SUBJECT: Record<string, string> = {
   Uranus: "your need for freedom and the part of you that breaks rules",
   Neptune: "your imagination, your intuition and your blind spots",
   Pluto: "your deepest power and the things you would rather not look at",
-  Chiron: "your core wound and where you are quietly still healing",
+  Chiron: "your core wound and where you are still healing",
   "North Node": "your growth direction, the way your chart keeps pointing you",
   "South Node": "the familiar pattern you keep returning to",
   Ascendant: "the way you meet the world and how people first read you",

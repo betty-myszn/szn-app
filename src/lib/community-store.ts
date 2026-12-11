@@ -210,7 +210,7 @@ const SEED_POSTS: SeedPost[] = [
   },
   {
     id: "seed-10", author: "gigi", sign: "aquarius sun", space: "challenges", likes: 13, minutesAgo: 540,
-    content: "day 4 of this szn's challenge done. posting the win here so i can't quietly quit. accountability, i choose you.",
+    content: "day 4 of this szn's challenge done. posting the win here so i can't quit. accountability, i choose you.",
     comments: [
       { author: "maya", content: "in it with you, day 4 too", minutesAgo: 480 },
     ],

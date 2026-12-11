@@ -180,7 +180,7 @@ function watchNowFor(eventDate: string, area: string, isLunar: boolean, now: Dat
   if (days > 1) {
     return {
       label: `${days} days to go`,
-      body: `You are inside the run-up. The fortnight before an eclipse is usually where things start quietly moving, so watch for what is already shifting around your ${area} without you pushing it: the conversation that keeps almost happening, the situation that has started wobbling, the thing you have begun thinking about differently. That is the eclipse arriving early. Resist the urge to force any of it into a conclusion this week.`,
+      body: `You are inside the run-up. The fortnight before an eclipse is usually where things start moving, so watch for what is already shifting around your ${area} without you pushing it: the conversation that keeps almost happening, the situation that has started wobbling, the thing you have begun thinking about differently. That is the eclipse arriving early. Resist the urge to force any of it into a conclusion this week.`,
     };
   }
   if (days >= -1) {
@@ -306,7 +306,7 @@ export function composeEclipse(event: CalendarEventInput, chart: ChartData, now?
       ? onNorth
         ? `It sits on the north node, currently in ${north}, the growth end of the axis the whole collective is moving along, and right now that growth end runs through this house of yours. What this house is asking of you over the next eighteen months is ${northNote.growingToward}, and an eclipse here tends to shove you a chapter further into it whether or not you felt ready. Growth this direct rarely feels comfortable: ${nNode.northFeels}. That discomfort is the sensation of doing something for the first time, not a sign you got it wrong.`
         : `It sits on the south node, currently in ${south}, the familiar end of the collective axis being asked to release, and right now that release end runs through this house of yours. Your strength here is genuine and you keep every bit of it, ${sNode.southGift}, but the reflex being retired is ${sNode.southReflex}. An eclipse on the south node tends to close something here so the growth end of the axis finally has room to move.`
-      : `This one belongs to the eclipse family that has been working on ${eSign} for close to two years, so what it touches in this house of yours is almost certainly not new. It is the same theme you have been quietly living with, arriving at the point where it wants a conclusion rather than more patience. ${eh.coach} Expect it to read as the moment the thing you already suspected becomes impossible to keep filing away.`,
+      : `This one belongs to the eclipse family that has been working on ${eSign} for close to two years, so what it touches in this house of yours is almost certainly not new. It is the same theme you have been living with, arriving at the point where it wants a conclusion rather than more patience. ${eh.coach} Expect it to read as the moment the thing you already suspected becomes impossible to keep filing away.`,
 
     `An eclipse is always an axis, so the other end is holding the pressure too. Your ${ordinalHouse(farHouse)} house of ${fh.title} sets the terms underneath this, ${fh.rules}. ${onNorth ? `That south-node end is the comfort you will be most tempted to retreat into exactly as the growth end asks more of you.` : `That north-node end is where the space this ending clears is actually meant to go, so notice what wants to grow there once you stop holding the old thing open.`}`,
 
@@ -408,7 +408,7 @@ export function composeEclipse(event: CalendarEventInput, chart: ChartData, now?
         title: "let the eclipse complete",
         intro: `A lunar eclipse is for release, not repair. Twenty minutes, gently, ideally after the peak rather than during it.`,
         steps: [
-          `Name what is actually ending around your ${eclipseArea}, including the part of it you have been quietly trying to keep alive past its time.`,
+          `Name what is actually ending around your ${eclipseArea}, including the part of it you have been trying to keep alive past its time.`,
           `Write what it gave you and what it cost you, so the ending is grieved honestly instead of argued with.`,
           `Choose one way you will let it finish this week rather than reopen it, and protect the space it clears for your ${northArea} instead of rushing to fill it.`,
         ],

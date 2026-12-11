@@ -204,7 +204,7 @@ export const LEO_SEASON: SeasonDesign = {
     ),
     "6/2": block(
       "You are becoming the example, in your own time.",
-      "Line 6 matures through three life phases into a role model, and line 2 carries natural gifts and needs solitude. You are building, often quietly, toward a way of living others learn from.",
+      "Line 6 matures through three life phases into a role model, and line 2 carries natural gifts and needs solitude. You are building toward a way of living others learn from.",
       "Leo will pull you toward the stage, but your power comes from choosing when to shine, not performing on demand.",
       "Honour retreat before you step forward, and honour your need for alone time as you grow. Trust that in time people will look to how you live, so keep living toward your own truth."
     ),
@@ -451,7 +451,7 @@ export const LEO_SEASON: SeasonDesign = {
       "Money follows your yes.",
       "You earn most when you are doing work you genuinely love, your lit-up energy is the real asset.",
       "Leo turns up opportunities to respond to and makes your work magnetic.",
-      "Respond to the paid opportunities that excite you and let the flat ones go. The shadow is saying yes to money that drains you, which quietly kills the golden goose."
+      "Respond to the paid opportunities that excite you and let the flat ones go. The shadow is saying yes to money that drains you, which kills the golden goose."
     ),
     "Manifesting Generator": block(
       "Multiple streams, kept if they have energy.",
@@ -542,7 +542,7 @@ export const LEO_SEASON: SeasonDesign = {
   },
 
   weeklyQuestions: [
-    "What felt expansive this week, and what quietly drained you?",
+    "What felt expansive this week, and what drained you?",
     "Where did you follow your strategy to {strategy}, and where did you force things instead?",
     "Did you honour your {authority} way of deciding, or did you rush a yes?",
     "Where did you let yourself be seen this week?",

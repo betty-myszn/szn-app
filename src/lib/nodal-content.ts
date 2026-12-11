@@ -67,7 +67,7 @@ export const NORTH_HOUSE: NorthHouseNote[] = [
   },
   {
     growingToward:
-      "your own voice, used often and in public, and the ordinary daily learning that quietly turns into real expertise",
+      "your own voice, used often and in public, and the ordinary daily learning that turns into real expertise",
     moves: [
       "starting the newsletter, the podcast or the account before it is polished",
       "saying the thing in the room instead of drafting it perfectly afterwards",
@@ -105,7 +105,7 @@ export const NORTH_HOUSE: NorthHouseNote[] = [
       "building one routine you can genuinely keep, small enough to survive a bad week",
       "booking the health appointment you have been postponing",
       "learning a skill properly instead of dabbling in five",
-      "fixing the boring logistics that have been quietly draining you",
+      "fixing the boring logistics that have been draining you",
       "choosing work that fits your daily life, not only your ambitions",
     ],
   },
@@ -127,7 +127,7 @@ export const NORTH_HOUSE: NorthHouseNote[] = [
       "letting someone all the way in, past the presentable version of you",
       "sorting the shared money honestly, the joint account, the equity, the debt, the inheritance",
       "doing the deeper therapeutic work rather than the maintenance version of it",
-      "ending something that is technically fine and quietly already over",
+      "ending something that is technically fine and already over",
       "investing in something you cannot fully control",
     ],
   },
@@ -170,8 +170,8 @@ export const NORTH_HOUSE: NorthHouseNote[] = [
     moves: [
       "resting before you have earned it, which is the whole exercise",
       "starting or restarting therapy, or a spiritual practice you take seriously",
-      "working quietly on something that is not ready to be shown",
-      "letting go of a routine that has quietly become a cage",
+      "working on something that is not ready to be shown",
+      "letting go of a routine that has become a cage",
       "protecting solitude the way you would protect a meeting",
     ],
   },
@@ -181,12 +181,12 @@ export const SOUTH_HOUSE: SouthHouseNote[] = [
   {
     comfort: "doing it all yourself, deciding fast, and moving before anyone can complicate the plan",
     gift: "courage, decisiveness and a strong instinct for who you are, you have never needed a committee in order to act",
-    outgrow: "independence worn as armour, the self-sufficiency that quietly keeps everyone at arm's length",
+    outgrow: "independence worn as armour, the self-sufficiency that keeps everyone at arm's length",
   },
   {
     comfort: "staying where things are familiar and materially safe, and measuring a good life by how little has had to change",
     gift: "steadiness, resourcefulness and a nervous system that is genuinely hard to panic, you can build something solid and keep it",
-    outgrow: "comfort used as the reason not to move, and stability quietly mistaken for safety",
+    outgrow: "comfort used as the reason not to move, and stability mistaken for safety",
   },
   {
     comfort: "collecting information, staying busy in your head, and keeping every conversation moving so none of it has to land",
@@ -196,7 +196,7 @@ export const SOUTH_HOUSE: SouthHouseNote[] = [
   {
     comfort: "staying close to the familiar, the family script, the room whose rules you already know",
     gift: "emotional intelligence, loyalty, and a real understanding of what makes people feel safe",
-    outgrow: "privacy used as hiding, and the comfort of home quietly setting the ceiling on your life",
+    outgrow: "privacy used as hiding, and the comfort of home setting the ceiling on your life",
   },
   {
     comfort: "the spotlight, the applause, and the thing you already know you are admired for",
@@ -254,7 +254,7 @@ const COLLECTIVE: Record<string, CollectiveShift> = {
     pull: "self-determination",
     release: "keeping the peace at the cost of the truth",
     collective:
-      "For the next eighteen months the collective pull is towards self-determination. Expect the culture to reward people who move first and decide alone, solo founders over committees, direct speech over careful diplomacy, conviction over consensus. Business gets faster and more willing to break something. Technology leans towards tools that let one person do what used to take a team. Relationships get an honesty audit, and the polite arrangements that were quietly costing somebody their identity tend not to survive this axis. What the collective is loosening is the Libra habit of smoothing everything over. The wisdom worth carrying forward is Libra's fairness, because independence without it is just selfishness with better branding.",
+      "For the next eighteen months the collective pull is towards self-determination. Expect the culture to reward people who move first and decide alone, solo founders over committees, direct speech over careful diplomacy, conviction over consensus. Business gets faster and more willing to break something. Technology leans towards tools that let one person do what used to take a team. Relationships get an honesty audit, and the polite arrangements that were costing somebody their identity tend not to survive this axis. What the collective is loosening is the Libra habit of smoothing everything over. The wisdom worth carrying forward is Libra's fairness, because independence without it is just selfishness with better branding.",
   },
   Taurus: {
     pull: "what is real, slow and touchable",
@@ -406,7 +406,7 @@ export const SIGN_NODE: Record<string, SignNodeNote> = {
   },
   Virgo: {
     essence:
-      "the craft and service end of the zodiac, concerned with the useful detail, doing the work properly and getting quietly better at things",
+      "the craft and service end of the zodiac, concerned with the useful detail, doing the work properly and getting better at things",
     northAsk:
       "showing up for the unglamorous daily version of your ambition, refining rather than expanding, and being genuinely useful to real people",
     northFeels:
@@ -515,7 +515,7 @@ const SIGN_COLLECTIVE: Record<string, SignCollective> = {
     asNorth:
       "With the north node in aquarius, the growth direction for everyone alive right now points away from the individual and towards the whole. Aquarius is the sign of the collective, the network, the system and the future, and it is fundamentally uninterested in who gets the credit. For the next eighteen months the question sitting underneath almost every conversation becomes some version of whether a thing works for everybody, or only for the person standing at the front. That is a genuinely different question to the one we have been asking, and it reorganises what gets rewarded. Aquarius is also the sign of the outsider, so this cycle tends to hand influence to the people who were previously considered too strange, too early or too far outside the room, and it asks the rest of us to actually listen to them.",
     asNorthWorld:
-      "In practice this looks like a return to the group. Expect community to stop being a marketing word and start being the actual product, audiences that participate rather than watch, and movements that outlive whoever started them. Work reorganises around networks, collaboration and shared ownership, and the lone genius model starts to look dated. Technology accelerates hard and becomes openly political, because aquarius rules both innovation and the ethics of who it is for, so the fights of this cycle are about access, automation, data and who exactly benefits. Reform energy rises: systems that have quietly not worked for most people get named and challenged rather than tolerated. Relationships widen towards chosen family, friendship as a primary bond, and structures that suit the people in them rather than the traditional template. It can feel impersonal and occasionally cold, and that is the trade of this axis being made in public.",
+      "In practice this looks like a return to the group. Expect community to stop being a marketing word and start being the actual product, audiences that participate rather than watch, and movements that outlive whoever started them. Work reorganises around networks, collaboration and shared ownership, and the lone genius model starts to look dated. Technology accelerates hard and becomes openly political, because aquarius rules both innovation and the ethics of who it is for, so the fights of this cycle are about access, automation, data and who exactly benefits. Reform energy rises: systems that have not worked for most people get named and challenged rather than tolerated. Relationships widen towards chosen family, friendship as a primary bond, and structures that suit the people in them rather than the traditional template. It can feel impersonal and occasionally cold, and that is the trade of this axis being made in public.",
     asSouth:
       "For the last cycle the collective has been living the aquarius end, and it built real things. We got radical individuality, an enormous appetite for the new, technology adopted at speed, and a genuine loosening of the rules about who is allowed to belong to what. Aquarius taught the culture to question the system rather than assume it was correct, to organise across distance, and to treat difference as interesting rather than shameful. Whole communities that could never have found each other did, because aquarius makes the network do the work that geography used to do.",
     asSouthRelease:
@@ -535,7 +535,7 @@ const SIGN_COLLECTIVE: Record<string, SignCollective> = {
     asNorth:
       "With the north node in aries, the collective growth direction points towards self-determination, courage and the willingness to move first. Aries is the raw start of the zodiac, and it has no patience for consensus that never resolves into action. For eighteen months the culture rewards deciding, going, and being willing to be wrong in public rather than being carefully undecided in private. The invitation is to stop waiting for everyone to agree before anything is allowed to happen.",
     asNorthWorld:
-      "Expect speed. Solo founders over committees, direct speech over careful diplomacy, conviction over consensus, and a general impatience with process for its own sake. Business gets faster and more willing to break something. Technology favours tools that let one person do what used to take a team. Relationships get an honesty audit, and the polite arrangements that were quietly costing somebody their identity tend not to survive it. Conflict rises, because aries would rather have the argument than maintain a peace that is not real.",
+      "Expect speed. Solo founders over committees, direct speech over careful diplomacy, conviction over consensus, and a general impatience with process for its own sake. Business gets faster and more willing to break something. Technology favours tools that let one person do what used to take a team. Relationships get an honesty audit, and the polite arrangements that were costing somebody their identity tend not to survive it. Conflict rises, because aries would rather have the argument than maintain a peace that is not real.",
     asSouth:
       "The aries end built genuine courage into the culture: a willingness to start from nothing, to back yourself, and to act without a committee's blessing. It taught people that wanting something openly is not shameful and that beginning badly beats not beginning.",
     asSouthRelease:
@@ -573,7 +573,7 @@ const SIGN_COLLECTIVE: Record<string, SignCollective> = {
   },
   Virgo: {
     asNorth:
-      "With the north node in virgo, the collective growth direction points towards craft, usefulness and the unglamorous daily detail. Virgo is the sign of doing the work properly, and this cycle rewards competence, repair and getting quietly better at things over vision that never touches the ground.",
+      "With the north node in virgo, the collective growth direction points towards craft, usefulness and the unglamorous daily detail. Virgo is the sign of doing the work properly, and this cycle rewards competence, repair and getting better at things over vision that never touches the ground.",
     asNorthWorld:
       "Expect a turn towards health, routine, food, systems that actually function, and work that is genuinely useful to real people. Craft and expertise regain status. Culture gets impatient with grand promises and interested in whether the thing works. Repair, maintenance and improvement start to matter as much as invention.",
     asSouth:

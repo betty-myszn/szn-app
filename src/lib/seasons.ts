@@ -68,7 +68,7 @@ export const SEASONS: SeasonInfo[] = [
       "I build things that are still standing in ten years.",
     ],
     ritual: "Audit one recurring expense or commitment this season and ask honestly whether it reflects the value you actually place on yourself, then change it.",
-    watchFor: "comfort curdling into avoidance, this season can quietly talk you out of any change that disturbs the status quo, even a good one",
+    watchFor: "comfort curdling into avoidance, this season can talk you out of any change that disturbs the status quo, even a good one",
     weeklyArc: [
       "the settle, you slow down and notice what actually feels good versus what you've just tolerated",
       "the build, small, unglamorous, repeated actions start compounding",
@@ -227,7 +227,7 @@ export const SEASONS: SeasonInfo[] = [
     ritual: "Say your actual preference out loud once this season instead of defaulting to whatever keeps the peace, notice that the room doesn't fall apart.",
     watchFor: "keeping harmony at your own expense, agreeing your way out of your own needs so nobody has to feel friction but you",
     weeklyArc: [
-      "the mirror, relationships and comparisons highlight where your standards have quietly slipped",
+      "the mirror, relationships and comparisons highlight where your standards have slipped",
       "the ask, you start voicing preferences you'd usually have swallowed to keep things smooth",
       "the recalibration, one relationship or agreement shifts to actually reflect what you want",
       "the balance, ease returns, but this time it's built on honesty instead of avoidance",
@@ -318,7 +318,7 @@ export const SEASONS: SeasonInfo[] = [
       "I don't need the finish line to feel proud of the climb.",
     ],
     ritual: "Set one long-term structure this season, a savings rule, a work boundary, a standing habit, that your future self will still be benefiting from in five years.",
-    watchFor: "measuring your entire worth in output and postponing joy until some finish line that keeps quietly moving further away",
+    watchFor: "measuring your entire worth in output and postponing joy until some finish line that keeps moving further away",
     weeklyArc: [
       "the survey, you get honest about where the gap is between where you are and where you're building toward",
       "the grind, unglamorous, repeated effort becomes the whole strategy, not a means to skip past",

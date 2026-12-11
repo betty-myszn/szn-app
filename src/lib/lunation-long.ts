@@ -85,7 +85,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         `**Start one thing, and decide now what you'll do on the day it stops feeling exciting.**`,
       ],
       shadow: [
-        `The shadow of a New Moon in Aries is **impatience eating its own beginning**. The decision gets made at speed, the result doesn't arrive at the same speed, and something in you quietly withdraws before anybody notices you'd started.`,
+        `The shadow of a New Moon in Aries is **impatience eating its own beginning**. The decision gets made at speed, the result doesn't arrive at the same speed, and something in you withdraws before anybody notices you'd started.`,
 
         `Boredom is the mechanism, and it's worth respecting rather than moralising about. Aries runs on adrenaline, and when the novelty burns off, the same energy that made it exciting makes it unbearable.`,
 
@@ -197,7 +197,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
   Libra: {
     peak: {
       bettysTake: [
-        `Libra Full Moon is the one where somebody finally says the thing, and half the time it's you at the end of a very polite dinner. If a relationship comes to a head this week, notice that it isn't arriving out of nowhere. You've been running the numbers quietly for months and this is simply the meeting where they get presented.`,
+        `Libra Full Moon is the one where somebody finally says the thing, and half the time it's you at the end of a very polite dinner. If a relationship comes to a head this week, notice that it isn't arriving out of nowhere. You've been running the numbers for months and this is simply the meeting where they get presented.`,
 
         `My advice, and I give this one constantly: lead with the difficult sentence. Libra can conduct a forty minute conversation with beautiful warmth and never once reach the point, and then feel unheard afterwards. Say the unpopular thing in the first ninety seconds and use the rest of the time for the actual discussion.`,
 
@@ -219,7 +219,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `What surfaces is whatever has been out of balance. The friendship where you do all the initiating, the relationship where your needs are the flexible ones, the working arrangement that only functions because you keep absorbing the extra, the dynamic everybody can see and nobody has named.`,
 
-        `Venus rules this one, so the conversation is often about value as much as fairness: what you bring, what you're getting back, and whether the exchange has quietly stopped being an exchange. Somebody may say the thing out loud this week, and there's a decent chance it's you.`,
+        `Venus rules this one, so the conversation is often about value as much as fairness: what you bring, what you're getting back, and whether the exchange has stopped being an exchange. Somebody may say the thing out loud this week, and there's a decent chance it's you.`,
 
         `Libra's real gift is proportion. When you're not busy keeping everybody comfortable, you can see the whole picture with unusual accuracy, including your own part in it, and this Moon is a good week to use that on your own behalf.`,
 
@@ -232,7 +232,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Waiting for them to raise it can eat the entire lunation. If the plan is to behave impeccably until somebody notices you're unhappy, book the next twelve months off.`,
 
-        `Scorekeeping surfaces here too. Libra tallies quietly and accurately, and a tally delivered in one breath lands very differently from a thing mentioned when it happened.`,
+        `Scorekeeping surfaces here too. Libra tallies and accurately, and a tally delivered in one breath lands very differently from a thing mentioned when it happened.`,
 
         `Both-sidesing yourself is a real hazard. Understanding their position so thoroughly that your own dissolves is a disappearing act with excellent manners.`,
 
@@ -257,7 +257,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Indecision reappears here as a shield. Refusing to land on a position means never being the person who made the wrong call, and the cost is a life full of choices you didn't actually make.`,
 
-        `There's the performance too. Looking serene while quietly furious is a skill you built for good reasons, and it means nobody ever gets the real information in time to do anything with it.`,
+        `There's the performance too. Looking serene while furious is a skill you built for good reasons, and it means nobody ever gets the real information in time to do anything with it.`,
 
         `Charm can become the escape route when honesty is required, and it works, which is exactly the problem.`,
 
@@ -313,7 +313,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `The prettier the plan, the more suspicious I'd be of it. Libra can build something that looks gorgeous, sounds reasonable and asks nothing difficult of anybody, which is the most elegant procrastination on the market.`,
 
-        `Peacekeeping gets expensive. Letting something slide once is generous. Letting it slide for two years while the tally quietly compounds means it eventually arrives at somebody who had no idea there was a problem, at roughly triple the volume, on a random Tuesday.`,
+        `Peacekeeping gets expensive. Letting something slide once is generous. Letting it slide for two years while the tally compounds means it eventually arrives at somebody who had no idea there was a problem, at roughly triple the volume, on a random Tuesday.`,
 
         `The opposite swing is just as Libra: skipping the conversation entirely and going straight to cold, fair and finished. Cutting somebody off can feel deliciously boundaried while functioning as the version of the discussion where nobody gets to disagree with you.`,
 
@@ -344,7 +344,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `There's some vanity threaded through it too, and honesty helps. Part of the accommodating is wanting to be known as the reasonable one, the easy one, the one nobody could possibly complain about. That reputation costs considerably more than it pays.`,
 
-        `Looking calm while quietly furious is avoidance with excellent lighting.`,
+        `Looking calm while furious is avoidance with excellent lighting.`,
 
         `The way through starts before anybody else is in the room. Write what you want, unconsulted and unsoftened, and keep the page. Libra thinks best in dialogue, which is exactly why the pre-dialogue version has to exist somewhere in writing, or it gets negotiated away before you notice it's gone.`,
 
@@ -373,7 +373,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         steps: [
           `Set the number: the rate, the price, the amount going into savings, the thing you'll no longer do for free. Write it down where you'll see it.`,
           `Do one concrete act within seven days. Money moved, account opened, invoice sent, date booked.`,
-          `Then build in the pleasure on purpose, because a plan you don't enjoy is a plan this sign quietly abandons by the third month.`,
+          `Then build in the pleasure on purpose, because a plan you don't enjoy is a plan this sign abandons by the third month.`,
         ],
       },
       bringsUp: [
@@ -392,11 +392,11 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       lookOutFor: [
         `Taurus takes a verrrry long time to start and then never stops, so the risk is spending the whole cycle getting comfortable with the idea instead of planting it.`,
 
-        `Readiness can be a disguise. Waiting for the right month, the right money and the right conditions is how a beginning quietly becomes a topic you discuss rather than a thing you do.`,
+        `Readiness can be a disguise. Waiting for the right month, the right money and the right conditions is how a beginning becomes a topic you discuss rather than a thing you do.`,
 
         `Making it lovely is not the same as making it real. A gorgeous plan, a new notebook and an aesthetically coherent vision board have never once moved money into an account.`,
 
-        `Comfort will veto this quietly if you let it. When a beginning threatens the current arrangement, this sign finds extremely reasonable grounds to postpone it and calls them logistics.`,
+        `Comfort will veto this if you let it. When a beginning threatens the current arrangement, this sign finds extremely reasonable grounds to postpone it and calls them logistics.`,
 
         `Stubbornness sets fast here. Whatever you decide in the next fortnight, you'll be defending for months, so decide it slowly and on purpose rather than in a mood.`,
 
@@ -442,7 +442,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       bettysTake: [
         `This is the Moon where I go through my clients' numbers with them, and I'd suggest you do the same, because Taurus Full Moons are allergic to vague. What are you actually paid. What actually leaves your account each month. What is that arrangement really costing you in hours. Feelings are welcome and the spreadsheet is the oracle this week.`,
 
-        `The pattern I see most is the rate that hasn't moved in three years while the work quietly doubled. You'll tell me the timing isn't right. The timing is never right for a Taurus, that's the condition. Send the new number and let it be awkward for the four minutes it takes them to say fine.`,
+        `The pattern I see most is the rate that hasn't moved in three years while the work doubled. You'll tell me the timing isn't right. The timing is never right for a Taurus, that's the condition. Send the new number and let it be awkward for the four minutes it takes them to say fine.`,
 
         `On the softer side, this sign rules the body and it's worth listening to yours rather than negotiating with it this week. Taurus holds everything in the neck, jaw and shoulders, and the thing you're refusing to say out loud is usually in there waiting for a massage to find it.`,
       ],
@@ -469,13 +469,13 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         `The energy asks: **What is this costing me, and am I still getting my money's worth?**`,
       ],
       lookOutFor: [
-        `Taurus doesn't react, it accumulates. You can feel something for six weeks, say nothing at all, and quietly arrive at a verdict nobody else knew was being reached, which is a very tidy way to end something without ever holding the conversation.`,
+        `Taurus doesn't react, it accumulates. You can feel something for six weeks, say nothing at all, and arrive at a verdict nobody else knew was being reached, which is a very tidy way to end something without ever holding the conversation.`,
 
         `Soothing is the big one. The feeling comes up and gets fed, poured, scrolled or slept off within about nine minutes. None of that is a crime, and all of it will stop this Moon finishing its sentence if you reach for it before you've heard the message.`,
 
         `Once Taurus has decided how things are, moving becomes personally offensive. Making that decision at peak intensity and then defending it for a year, because changing your mind feels like losing, is verrrry on brand for this Moon.`,
 
-        `Money makes a lot of decisions quietly. Staying because leaving costs, accepting because asking feels risky, tolerating because the security is genuinely real. All legitimate, all a cage the moment you stop admitting they're the reason.`,
+        `Money makes a lot of decisions. Staying because leaving costs, accepting because asking feels risky, tolerating because the security is genuinely real. All legitimate, all a cage the moment you stop admitting they're the reason.`,
 
         `Comfort can become the entire strategy. Build a life cushioned enough and growth starts registering as a threat, which is why this Moon is so good at showing you exactly which comforts you've been guarding and what they've been guarding you from doing.`,
 
@@ -490,7 +490,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       shadow: [
         `The shadow of a Full Moon in Taurus is **comfort defending itself**, and it's world-class at the job, because it never once shows up as fear. It shows up as sensible. Not the right month, not the right money, not quite yet, and every single one of those sentences survives inspection.`,
 
-        `Underneath sits something simple: if anything moves, you might lose what you built. So the whole arrangement gets held in place, including the parts that are quietly costing you, because dismantling one bit feels like gambling the lot.`,
+        `Underneath sits something simple: if anything moves, you might lose what you built. So the whole arrangement gets held in place, including the parts that are costing you, because dismantling one bit feels like gambling the lot.`,
 
         `That's how a life gets slightly too small with nothing dramatic ever happening. Movement stops, the stillness gets called stability, and the years do what years do.`,
 
@@ -500,7 +500,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `There's a worth wound in here, and this Moon locates it every time. At some point you learned that what you have is what you're worth, or that security gets earned by being useful, and that belief has been negotiating on your behalf ever since without checking in.`,
 
-        `It shows up as undercharging, as the extra thing thrown in free because invoicing for it felt greedy, as accepting the first number offered, as a favour that quietly became a job. **You are allowed to cost money.**`,
+        `It shows up as undercharging, as the extra thing thrown in free because invoicing for it felt greedy, as accepting the first number offered, as a favour that became a job. **You are allowed to cost money.**`,
 
         `Then comes the resentment of having been the reliable one for so long that nobody thinks to ask whether it still suits you.`,
 
@@ -510,7 +510,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Then get concrete, because this sign only believes evidence. Real numbers, real hours, real energy going out against what comes back. Write down what this situation costs you weekly, in money and in life, and let the maths be as unromantic as it likes.`,
 
-        `Then finish this sentence honestly: what I'd change about this if I knew I wouldn't lose my security. Whatever falls out is the message, and the reason it's taken months to surface is that the second half is the part you've been quietly negotiating with.`,
+        `Then finish this sentence honestly: what I'd change about this if I knew I wouldn't lose my security. Whatever falls out is the message, and the reason it's taken months to surface is that the second half is the part you've been negotiating with.`,
 
         `Change one thing this week rather than all of it. Move the money, send the new rate, cancel the thing, clear the cupboard, book the appointment you've rescheduled twice. Taurus builds by increment and keeps what it builds, so one real act beats a magnificent plan you'll be too tired to start.`,
 
@@ -581,7 +581,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Suspicion starts reading motive into ordinary behaviour, and Scorpio is persuasive enough to build a watertight case out of a slow reply and a changed tone.`,
 
-        `Underneath all of it sits the vow: never again that unprotected. It was made for good reasons and it has been quietly declining things on your behalf ever since.`,
+        `Underneath all of it sits the vow: never again that unprotected. It was made for good reasons and it has been declining things on your behalf ever since.`,
 
         `Control also shows up as emotional management of other people. Deciding what they can handle, editing what you say, running the room, all of which keeps you in charge and keeps you unknown.`,
 
@@ -633,7 +633,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       lookOutFor: [
         `Scorpio keeps its cards face down, so the classic misfire at this Moon is starting something so privately that it never gets any help. Saying nothing until it's finished feels powerful and looks impressive, and it leaves you alone with the exact thing that needed one other person in the room.`,
 
-        `Strategy can quietly replace action. A whole cycle disappears into reading the situation, working out everybody's motives and positioning yourself immaculately, while the plain obvious move that would have shifted it in a week sits there untouched.`,
+        `Strategy can replace action. A whole cycle disappears into reading the situation, working out everybody's motives and positioning yourself immaculately, while the plain obvious move that would have shifted it in a week sits there untouched.`,
 
         `Testing is the other one. Scorpio would often rather set a quiet exam and observe how somebody handles it than ask a direct question, which means people fail tests they never knew they were sitting.`,
 
@@ -660,13 +660,13 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Scorpio's ledger is nothing like Libra's polite one. Every slight, every disappointment, every moment somebody showed you who they were gets filed with the date, and the file remains admissible four years later.`,
 
-        `Withdrawal becomes the weapon of choice. No fight, no explanation, just the temperature dropping and the access quietly closing, which is an extremely effective way to make somebody feel your absence and an extremely poor way to be known.`,
+        `Withdrawal becomes the weapon of choice. No fight, no explanation, just the temperature dropping and the access closing, which is an extremely effective way to make somebody feel your absence and an extremely poor way to be known.`,
 
         `Then there's the sting. You usually know the one sentence that would genuinely wound a person, and under pressure the temptation to use it is real. Accuracy and fairness are different sports, and that one can't be taken back.`,
 
         `Obsession is the same instinct pointed at a loop: the replaying, the reconstructing of what they meant, the imagined confrontation you keep staging in the shower. It feels like processing while functioning as pain on a spin cycle.`,
 
-        `The deepest layer is the vow. Somewhere you promised yourself you'd never need anybody that much again, and it has been quietly declining things on your behalf ever since.`,
+        `The deepest layer is the vow. Somewhere you promised yourself you'd never need anybody that much again, and it has been declining things on your behalf ever since.`,
 
         `Getting through it means being witnessed on purpose, before it feels safe. Tell one trusted person the real thing you're starting while it could still fail. Scorpio's shadow loses most of its power the moment something hidden gets seen and nothing terrible happens.`,
 
@@ -799,7 +799,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Half-truths are the real hazard here, and they're rarely lies. Technically accurate, slightly edited, missing the one sentence that matters. The edit is the thing worth catching.`,
 
-        `Research can pass as due diligence for weeks. Another article, another opinion, another friend consulted, and by the end there are so many perspectives in the room that yours has quietly left.`,
+        `Research can pass as due diligence for weeks. Another article, another opinion, another friend consulted, and by the end there are so many perspectives in the room that yours has left.`,
 
         `Telling everybody except the person concerned is very Gemini and very tempting under this Moon. It discharges the feeling without any of the risk, and guarantees nothing changes.`,
 
@@ -1051,7 +1051,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         `**Ask for one thing directly this week. Out loud, in plain words, to the person who can answer it.**`,
       ],
       shadow: [
-        `The shadow of a New Moon in Cancer is **protection that quietly became a cage**, built at some point for excellent reasons and never once reviewed since.`,
+        `The shadow of a New Moon in Cancer is **protection that became a cage**, built at some point for excellent reasons and never once reviewed since.`,
 
         `The instinct stops distinguishing between a real threat and an ordinary risk, so wanting something visible registers as dangerous, and retreat registers as wisdom.`,
 
@@ -1084,7 +1084,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       bettysTake: [
         `Cancer Full Moons are the ones where my inbox fills up with variations of I don't know why I'm crying. You're crying because you've been the emotional janitor for everybody in your life since roughly 2019 and this Moon has finally let the feeling through the door. There's nothing wrong with you. You're just very, verrrry tired.`,
 
-        `The thing I'd have you watch is the family group chat. Cancer rules home and lineage, and under this Moon a throwaway comment from a relative can detonate something that's been quietly loaded since childhood. Your reaction isn't about the comment. Feel it fully, and please don't reply at midnight.`,
+        `The thing I'd have you watch is the family group chat. Cancer rules home and lineage, and under this Moon a throwaway comment from a relative can detonate something that's been loaded since childhood. Your reaction isn't about the comment. Feel it fully, and please don't reply at midnight.`,
 
         `Witchy note, because this is the Moon's own sign and she's at full strength: work with water this week. Sea, bath, rain, a long shower with the lights off. Cancer processes through water in a way that isn't metaphorical, and twenty minutes in it will do more than three hours of analysis.`,
       ],
@@ -1166,7 +1166,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
   Capricorn: {
     peak: {
       bettysTake: [
-        `Capricorn Full Moon is where the structure finally objects, and it usually presents as exhaustion rather than insight. Before you decide you're failing, check the arrangement. Most of my clients under this Moon aren't underperforming, they're holding up something that was badly designed and quietly took on four extra jobs.`,
+        `Capricorn Full Moon is where the structure finally objects, and it usually presents as exhaustion rather than insight. Before you decide you're failing, check the arrangement. Most of my clients under this Moon aren't underperforming, they're holding up something that was badly designed and took on four extra jobs.`,
 
         `The pattern I watch is handling it. You'll absorb the extra rather than have the conversation, because the conversation feels riskier than the workload. It isn't, and the workload compounds while the conversation takes eleven minutes.`,
 
@@ -1214,7 +1214,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         `**Put one thing down this week. Choose it deliberately rather than waiting until it falls.**`,
       ],
       shadow: [
-        `The shadow of a Full Moon in Capricorn is **the belief that you're the only one who can be relied on**, and it's been quietly building the architecture of your life for years.`,
+        `The shadow of a Full Moon in Capricorn is **the belief that you're the only one who can be relied on**, and it's been building the architecture of your life for years.`,
 
         `It starts as competence and ends as isolation. You handle it, so people let you, and eventually nobody offers because nobody has ever needed to.`,
 
@@ -1258,7 +1258,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         intro: `Saturn rewards maintenance over heroics, so this one is about structure rather than ambition.`,
         steps: [
           `Write why you want this in one sentence with no mention of anybody else's approval. If it doesn't survive that edit, change the goal.`,
-          `Put the rest into the calendar before the work, protected, where a busy fortnight can't quietly negotiate it away.`,
+          `Put the rest into the calendar before the work, protected, where a busy fortnight can't negotiate it away.`,
           `Pick one repeatable action small enough to manage on a bad week, and commit to it for the whole cycle. That's the actual magic of this sign and nobody wants to hear it.`,
         ],
       },
@@ -1280,7 +1280,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Borrowed goals are the expensive one. This sign will work extremely hard for a prize it doesn't want purely because the prize is respectable, and you can lose years being excellent at something that was never yours.`,
 
-        `Worth quietly becomes conditional on output. If the plan leaves no room in it for being a person, you've designed a machine for proving something rather than a route to anywhere.`,
+        `Worth becomes conditional on output. If the plan leaves no room in it for being a person, you've designed a machine for proving something rather than a route to anywhere.`,
 
         `Pessimism does a convincing impression of realism. Deciding upfront how hard it'll be, how unlikely it is and how long it'll take sounds grounded while functioning perfectly as a reason to not begin.`,
 
@@ -1342,7 +1342,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
         intro: `Leo builds confidence privately and spends it publicly, and starts things through pleasure.`,
         steps: [
           `Write the want with nothing trimmed for modesty, then name the smallest piece you can start doing privately this week.`,
-          `Tell one person the real version out loud, and let it be awkward. Said aloud, it stops being something you can quietly downgrade.`,
+          `Tell one person the real version out loud, and let it be awkward. Said aloud, it stops being something you can downgrade.`,
           `Then do something purely for the pleasure of it. Dress up for no reason, dance, flirt with your own life. The Sun rules vitality and this sign runs on joy.`,
         ],
       },
@@ -1389,7 +1389,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Underneath sits a question formed young. Am I actually special, or have I simply been performing well, and what happens to me if I stop performing.`,
 
-        `Dimming to keep other people comfortable is the version nobody talks about. Shrinking preemptively so nobody can accuse you of arrogance, then quietly resenting the room for not noticing you.`,
+        `Dimming to keep other people comfortable is the version nobody talks about. Shrinking preemptively so nobody can accuse you of arrogance, then resenting the room for not noticing you.`,
 
         `There's a fear of being ordinary in here, and it will happily stop you starting anything where you might be average for a while, which is every single thing worth doing.`,
 
@@ -1397,7 +1397,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Write the want at full size with nothing trimmed for modesty, then name the smallest piece you can start doing privately this week. Leo needs both halves.`,
 
-        `Tell one person the real version out loud and let it be awkward. Said aloud, it stops being something you can quietly discount later.`,
+        `Tell one person the real version out loud and let it be awkward. Said aloud, it stops being something you can discount later.`,
 
         `Then make something with no audience attached. Badly, unposted, unshared. That's where the actual confidence gets built, and it's the only version that lasts.`,
 
@@ -1451,7 +1451,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Other people's wins can sting under this Moon, and that sting is information. It's usually pointing directly at something you want and haven't let yourself say out loud.`,
 
-        `Generosity with strings attached is very Leo and rarely intentional. You give enormously, quietly expect to be adored for it, and the disappointment when that doesn't arrive turns into a resentment nobody saw coming.`,
+        `Generosity with strings attached is very Leo and rarely intentional. You give enormously, expect to be adored for it, and the disappointment when that doesn't arrive turns into a resentment nobody saw coming.`,
 
         `The apology you're refusing to make is probably one sentence long. Pride can hold a position for three weeks over something that would take thirty seconds to resolve.`,
 
@@ -1474,13 +1474,13 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Jealousy in Leo is really grief. Somebody got the thing, it stings, and underneath the sting is a want you haven't let yourself admit to, because admitting it means risking being seen not getting it.`,
 
-        `Dimming is the least obvious version and by far the most common. Shrinking preemptively so nobody can accuse you of thinking too much of yourself, then quietly resenting the room for not noticing you.`,
+        `Dimming is the least obvious version and by far the most common. Shrinking preemptively so nobody can accuse you of thinking too much of yourself, then resenting the room for not noticing you.`,
 
         `Start by finding the hurt underneath the outrage and naming it privately in one sentence. Not the argument, not the principle, the wound, which is almost always some version of I felt unimportant.`,
 
         `Then go and make something for nobody. Badly, unposted, unshared, no outcome attached. Leo shadow dissolves the moment you rediscover that you enjoy this without an audience, and that's the only reliable route back to actual confidence.`,
 
-        `Say the want out loud at full size to one person who loves you, skipping the modest version. A desire said out loud stops being something you can quietly downgrade at the first sign of difficulty.`,
+        `Say the want out loud at full size to one person who loves you, skipping the modest version. A desire said out loud stops being something you can downgrade at the first sign of difficulty.`,
 
         `If there's an apology sitting there, go first. It costs nothing real and usually returns the exact closeness you were trying to force with a performance.`,
 
@@ -1608,7 +1608,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Detachment arrives dressed as perspective. Rising above a feeling, analysing it beautifully and never actually having it is a very sophisticated way of not being in your own life.`,
 
-        `The group can quietly become the identity. Check whether the community you're in was chosen or simply inherited, and whether you'd pick these rooms again from scratch today.`,
+        `The group can become the identity. Check whether the community you're in was chosen or simply inherited, and whether you'd pick these rooms again from scratch today.`,
 
         `Independence is a superpower until it turns into never needing anybody, at which point it starts functioning as insurance against being disappointed.`,
 
@@ -1673,7 +1673,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       bringsUp: [
         `A New Moon is the reset. The Sun and Moon meet in the same degree, the Moon goes fully dark, and the next twenty nine days start from scratch, which makes this the planting end of the cycle. Whatever you decide now gets the whole month to grow into something, while whatever you leave hovering tends to still be hovering when the next one comes round.`,
 
-        `A **New Moon in Virgo** resets **the daily mechanics of your life**. Mutable earth ruled by Mercury, Virgo governs work, health, routine, craft and service, so this one seeds the unglamorous stuff that quietly determines everything else.`,
+        `A **New Moon in Virgo** resets **the daily mechanics of your life**. Mutable earth ruled by Mercury, Virgo governs work, health, routine, craft and service, so this one seeds the unglamorous stuff that determines everything else.`,
 
         `What wants starting here is practical and specific. A system you'd actually keep, a way of working that doesn't require you to be superhuman, a health thing you've been postponing, a skill learned properly rather than approximately.`,
 
@@ -1715,7 +1715,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Anxiety does an excellent impression of diligence here too: the lists, the rehearsals, the worst case considered in forensic detail, all presenting as responsibility.`,
 
-        `Martyrdom is the Virgo flavour of service, doing everybody's invisible jobs and then feeling quietly furious that nobody noticed the labour you deliberately hid.`,
+        `Martyrdom is the Virgo flavour of service, doing everybody's invisible jobs and then feeling furious that nobody noticed the labour you deliberately hid.`,
 
         `Control shows up as helpfulness, managing the details so tightly that nobody gets to be human inside the process, yourself included.`,
 
@@ -1754,7 +1754,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `A **Full Moon in Virgo** brings it to a head **in the details, the routine and the body**. Mutable earth ruled by Mercury, Virgo governs work, health, systems, service, craft and the daily mechanics of a life, so this Moon tends to arrive as an accumulation rather than a bombshell.`,
 
-        `What surfaces is everything that's been quietly not working. The schedule that only functions if you never get ill, the job where you're doing two roles for one salary, the ache you've been ignoring since spring, the admin pile with genuine consequences in it, the habit you know is costing you and keep booking in for anyway.`,
+        `What surfaces is everything that's been not working. The schedule that only functions if you never get ill, the job where you're doing two roles for one salary, the ache you've been ignoring since spring, the admin pile with genuine consequences in it, the habit you know is costing you and keep booking in for anyway.`,
 
         `Mercury runs this sign, so the mind gets precise and slightly relentless. Clarity arrives about exactly what needs fixing and exactly whose job each piece is, which is enormously useful right up until the same sharpness turns inward at 2am.`,
 
@@ -1773,7 +1773,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `The perfectionism will stall the actual repair. Researching the ideal system for four days means four more days of the current one, which is not what the research was for.`,
 
-        `Martyrdom is the Virgo flavour of service. Doing everybody's unglamorous jobs without mentioning it, then feeling quietly furious that nobody noticed the invisible labour you deliberately kept invisible.`,
+        `Martyrdom is the Virgo flavour of service. Doing everybody's unglamorous jobs without mentioning it, then feeling furious that nobody noticed the invisible labour you deliberately kept invisible.`,
 
         `Body stuff can get obsessive rather than caring under this Moon. There's a difference between listening to your body and putting it on trial.`,
 
@@ -1804,7 +1804,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `Then repair one thing today, small and concrete. Virgo shadow dissolves in useful action and absolutely thrives on lists that never get touched.`,
 
-        `Set a done line before you start the next thing, deliberately modest, decided in advance, so the goalposts can't quietly relocate while you're working.`,
+        `Set a done line before you start the next thing, deliberately modest, decided in advance, so the goalposts can't relocate while you're working.`,
 
         `Give the body something kind rather than corrective: a walk without tracking it, an early night, actual food, hands in something physical. This sign holds stress in the gut, and the nervous system needs the message that it isn't being assessed.`,
 
@@ -1868,7 +1868,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       shadow: [
         `The shadow of a Full Moon in Pisces is **the blur**, where boundaries dissolve and you lose track of where you end and everybody else begins.`,
 
-        `You absorb a mood that wasn't yours, take responsibility for a feeling you didn't cause, and end up quietly resentful about something you technically volunteered for.`,
+        `You absorb a mood that wasn't yours, take responsibility for a feeling you didn't cause, and end up resentful about something you technically volunteered for.`,
 
         `Availability becomes the identity. Being endlessly there for everybody is genuinely lovely and also a very effective way to disappear from your own life.`,
 
@@ -1899,7 +1899,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
       bettysTake: [
         `Pisces New Moons are the most intuitive window of the year and also the easiest to sleep straight through. This is the cycle where the dream, the image or the strange coincidence is carrying actual information, so write it down before it evaporates, because Neptune erases the evidence by about Thursday.`,
 
-        `My real take is that this sign confuses rest with escape constantly. One restores you and the other quietly costs you the month. The difference is simple enough: after genuine rest you want to do something, and after escape you want more escape. Check which one you've been having.`,
+        `My real take is that this sign confuses rest with escape constantly. One restores you and the other costs you the month. The difference is simple enough: after genuine rest you want to do something, and after escape you want more escape. Check which one you've been having.`,
 
         `Witchy note: this is the best Moon of the year for anything involving water, dreams, art or forgiveness. Pisces closes the zodiac, so something usually wants laying down before the new wheel turns. If there's a resentment you've been carrying out of principle, this is the cycle to set it down, mostly because it's heavy and it's yours to carry, not theirs.`,
       ],
@@ -1949,7 +1949,7 @@ export const LUNATION_LONG: Record<string, Partial<Record<LunationPhase, LongSec
 
         `When the beginning asks for something concrete, Pisces drifts: back to the dream, the distraction, the substance, the rescue mission, the long bath of imagining it rather than doing it.`,
 
-        `The fantasy quietly replaces the pursuit. Imagining the finished thing delivers a version of the same feeling, at zero risk, which makes it very hard to give up.`,
+        `The fantasy replaces the pursuit. Imagining the finished thing delivers a version of the same feeling, at zero risk, which makes it very hard to give up.`,
 
         `Martyrdom is the other route out. Giving away so much of yourself that there's nothing left to begin with is a socially applauded way of never having to try for your own thing.`,
 

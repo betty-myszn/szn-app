@@ -193,7 +193,7 @@ const LIBRA: SeasonEmbodiment = {
       ticker: ["me vs we", "the audit", "where i bent", "what it cost", "reclaim"],
       eyebrow: "the me vs we szn",
       title: ["the compromise", "audit."],
-      intro: "You're allowed the me AND the we. This one shows you exactly where the we has been quietly taking more than its share, and what you want back.",
+      intro: "You're allowed the me AND the we. This one shows you exactly where the we has been taking more than its share, and what you want back.",
       steps: [
         "List three places you said yes to keep the peace.",
         "Score what each one cost YOU, 0 to 10.",

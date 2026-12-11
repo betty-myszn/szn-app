@@ -14,7 +14,7 @@ const PATTERNS_BY_SIGN: Record<string, PatternBreaking> = {
   Gemini: { pattern: "scattering your energy across ten interests so none of them ever get finished, or judged", replacingWith: "a woman who commits to one thing long enough to actually see what she's capable of" },
   Cancer: { pattern: "abandoning your own needs and calling it being low-maintenance", replacingWith: "a woman who names what she needs early, clearly, and without a three-paragraph apology" },
   Leo: { pattern: "shrinking your visibility to keep other people comfortable", replacingWith: "a woman who takes up the space she was always going to take up eventually, just sooner" },
-  Virgo: { pattern: "perfectionism dressed up as high standards, quietly keeping everything unfinished and unseen", replacingWith: "a woman who ships the good-enough version and improves it in public, in real time" },
+  Virgo: { pattern: "perfectionism dressed up as high standards, keeping everything unfinished and unseen", replacingWith: "a woman who ships the good-enough version and improves it in public, in real time" },
   Libra: { pattern: "people pleasing, abandoning your own preference the second there's a hint of friction", replacingWith: "a woman whose \"no\" is as fast and clean as her \"yes\"" },
   Scorpio: { pattern: "controlling every outcome so tightly that nothing is ever allowed to be easy", replacingWith: "a woman who can let something be simple without needing to earn it the hard way first" },
   Sagittarius: { pattern: "staying so busy chasing the next thing that you never have to sit with whether the current thing worked", replacingWith: "a woman who finishes what she starts before she chases the next horizon" },
@@ -130,7 +130,7 @@ const FUTURE_SELF_TRAITS: Record<string, { thinks: string; behaves: string; deci
     behaves: "she asks for what she needs directly, the first time, without testing people first",
     decides: "from a place of emotional safety she built herself, not one she waits for someone else to provide",
     treats: "herself like someone worth protecting, out loud, in front of other people",
-    experienced: "as deeply safe to be around, and quietly, unmistakably powerful",
+    experienced: "as deeply safe to be around, and unmistakably powerful",
   },
   Leo: {
     thinks: "her light was never supposed to be rationed",

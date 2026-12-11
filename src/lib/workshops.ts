@@ -89,7 +89,7 @@ export const WORKSHOPS: Workshop[] = [
     replayPublishedAt: "2026-08-20",
     paragraphs: [
       "You weren't born to be the internet's best kept secret.",
-      "If you've been sitting on ideas, rewriting captions seventeen times, waiting until you feel more confident, or watching everyone else take up space while you quietly cheer them on from the sidelines… we're changing that.",
+      "If you've been sitting on ideas, rewriting captions seventeen times, waiting until you feel more confident, or watching everyone else take up space while you cheer them on from the sidelines… we're changing that.",
       "This is a tapping workshop, so we work underneath the mindset advice, down at the wiring. The shrinking, the over-editing, the waiting until you feel ready, all of it is your nervous system reading visibility as danger and money as unsafe, and we tap through those exact charges, the fear of being seen, judged, too much or wrong, until your body stops bracing every time you go to put yourself out there.",
       "By the end you'll have started reprogramming the beliefs that kept you hidden and small, so showing up, talking about your offers and charging what you're worth begins to feel natural instead of terrifying. You leave with the tapping rounds to keep going at home, and the settled, backed-yourself energy of a woman who has already decided she's getting paid.",
     ],
@@ -147,7 +147,7 @@ export const WORKSHOPS: Workshop[] = [
     paragraphs: [
       "This is the perfect reset for the woman you are becoming. A new moon hands you a completely clean twenty nine days, and what you decide to do with the first night of it tends to set the tone for the whole thing.",
       "New moons are for telling the universe what you actually want. Not the softened, sensible, easier-to-say-out-loud version, the real one. We are going to get yours written down, out of your head and into a sentence you would recognise if it came true.",
-      "And there is no better moon for this than a Virgo one. Virgo is the part of the sky that wants the plan as well as the wish, so this is where you name the thing you want AND decide how you are going to get there: the habits, the standards, the small unglamorous moves that quietly build the woman who already has it.",
+      "And there is no better moon for this than a Virgo one. Virgo is the part of the sky that wants the plan as well as the wish, so this is where you name the thing you want AND decide how you are going to get there: the habits, the standards, the small unglamorous moves that build the woman who already has it.",
       "We will look at where this new moon lands in your own chart, so you are setting an intention about the area of your life actually being reset rather than one the sky is not even touching. There is astrotapping to clear whatever comes up when you try to want something honestly, and you leave with your intention written and your first moves decided.",
       "We are together in the hours before it goes exact, so you walk into the new cycle with all of it already set rather than remembering three days later that you meant to.",
     ],

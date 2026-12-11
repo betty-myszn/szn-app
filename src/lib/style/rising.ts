@@ -102,7 +102,7 @@ export const RISING_ARCHITECTURE: Record<Sign, RisingArchitecture> = {
     metals: "mixed metals worn together on purpose",
   },
   Cancer: {
-    readAs: "soft, approachable, and quietly the emotional centre of the room",
+    readAs: "soft, approachable, and the emotional centre of the room",
     silhouette: "soft, curved and fluid, with give in every seam",
     proportion: "emphasis high and soft across the collarbone, edges left unsharp",
     necklines: ["sweetheart", "soft wrap", "round"],

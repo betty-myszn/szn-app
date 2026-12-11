@@ -62,9 +62,9 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
 
         "So this retrograde takes all of Venus's questions and drags them somewhere deeeeper: intimacy rather than romance, trust rather than compatibility, what you'd have to admit rather than what you'd post. It touches sex, vulnerability, jealousy, secrecy, emotional power, taboo desire, money that's tangled up with another person's, and the specific fear of being properly known by somebody who could use it.",
 
-        "Scorpio also refuses the surface read. Under this retrograde, a situation you've been describing one way for two years may quietly reveal what it's actually been. Not through drama, necessarily. Usually through a sentence somebody says in passing that you can't stop thinking about.",
+        "Scorpio also refuses the surface read. Under this retrograde, a situation you've been describing one way for two years may reveal what it's actually been. Not through drama, necessarily. Usually through a sentence somebody says in passing that you can't stop thinking about.",
 
-        "Worth knowing: Scorpio energy is slow and it does not forget. What surfaces over these six weeks has usually been forming since long before the retrograde started, which is why it can feel less like news and more like a confirmation you'd been quietly avoiding.",
+        "Worth knowing: Scorpio energy is slow and it does not forget. What surfaces over these six weeks has usually been forming since long before the retrograde started, which is why it can feel less like news and more like a confirmation you'd been avoiding.",
       ],
     },
     {
@@ -78,7 +78,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
 
         "Trust comes up too, specifically the mechanics of it. Who you trust, what they did to earn it, what makes you withdraw, and how quickly you reclassify somebody after one disappointing conversation. Scorpio tends toward absolutes here, and six weeks of review is a good opportunity to notice whether your all-or-nothing setting is protecting you or simply keeping the circle small.",
 
-        "Unspoken resentment often surfaces as well, since this is a sign that stores things rather than airs them. Something you decided not to mention eight months ago has been quietly accruing interest, and this transit is when you notice the balance.",
+        "Unspoken resentment often surfaces as well, since this is a sign that stores things rather than airs them. Something you decided not to mention eight months ago has been accruing interest, and this transit is when you notice the balance.",
       ],
     },
     {
@@ -124,7 +124,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
       body: [
         "Modern spirituality has decided that jealousy is a low vibration and obsession is a red flag, which leaves most people with nowhere useful to put either. Scorpio disagrees, and so do I. These are information-dense emotions and this transit is an excellent time to read them.",
 
-        "Jealousy usually points at one of three things: a fear you've been carrying quietly, a comparison you've been running without consent, or a want you haven't admitted to. The interesting move is to ask which one, rather than to perform serenity about it.",
+        "Jealousy usually points at one of three things: a fear you've been carrying, a comparison you've been running without consent, or a want you haven't admitted to. The interesting move is to ask which one, rather than to perform serenity about it.",
 
         "Obsession tells you where an enormous amount of your emotional energy has been invested, and that energy is real regardless of whether the object deserved it. A thing you cannot stop thinking about is telling you something about your own unfinished business more often than it's telling you about them.",
 
@@ -136,11 +136,11 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
       body: [
         "Venus retrograde is not only relationship astrology, and Scorpio is the sign of shared resources, so this is a genuinely significant money transit. Anything financial that connects you to another person comes up for review: joint accounts, debt, investments, inheritance, the loan nobody mentions, the arrangement that made sense three years ago.",
 
-        "Unequal contribution becomes noticeable under this sky. Who earns, who pays, who covers the gap, who has been quietly subsidising whom, and whether the arrangement everybody agreed to still reflects what's actually happening. Six weeks is enough to renegotiate something properly rather than resentfully.",
+        "Unequal contribution becomes noticeable under this sky. Who earns, who pays, who covers the gap, who has been subsidising whom, and whether the arrangement everybody agreed to still reflects what's actually happening. Six weeks is enough to renegotiate something properly rather than resentfully.",
 
         "Receiving is the subtler theme, and it's very Scorpio. Plenty of women are entirely comfortable earning and deeply uncomfortable being given to, because receiving creates obligation and obligation creates exposure. If somebody offers to pay, help, support or take something off your plate and your whole body says no, that's worth examining this month. There's usually a story underneath it about what accepting makes you.",
 
-        "The harder one to look at is financial dependence keeping you somewhere. Money is a legitimate reason to stay in an arrangement and it's also the most common invisible tether there is. Venus retrograde in Scorpio tends to surface whether the security is genuinely serving you or whether it's been quietly buying your compliance.",
+        "The harder one to look at is financial dependence keeping you somewhere. Money is a legitimate reason to stay in an arrangement and it's also the most common invisible tether there is. Venus retrograde in Scorpio tends to surface whether the security is genuinely serving you or whether it's been buying your compliance.",
 
         "There's an inheritance and legacy flavour to this sign as well, so old family money dynamics, a will, a debt you took on for somebody else or a financial pattern you learned at home can all resurface with unusual clarity.",
       ],
@@ -150,7 +150,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
       body: [
         "Venus rules value, so a retrograde through Scorpio inevitably reaches the question of what makes you valuable, and specifically what you've been using as the measure.",
 
-        "A lot of people discover, mid-transit, that they've been quietly scoring themselves on who wants them, how attractive they look, what they own or how much somebody is willing to give them. Those metrics work beautifully right up until they don't, and Scorpio has a habit of removing one of them temporarily so you can find out what's underneath.",
+        "A lot of people discover, mid-transit, that they've been scoring themselves on who wants them, how attractive they look, what they own or how much somebody is willing to give them. Those metrics work beautifully right up until they don't, and Scorpio has a habit of removing one of them temporarily so you can find out what's underneath.",
 
         "What tends to change is not your worth but the scoreboard. Status stops being interesting. Being desired stops being the main event. Something quieter and considerably harder to perform starts mattering more, and it's usually connected to being known rather than being admired.",
       ],
@@ -194,7 +194,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
 
       `Old messages, old conversations and unfinished exchanges tend to resurface. Sometimes literally, in the form of a text thread you scroll too far back in. More usefully, it's the conversation you never had, with somebody still in your life, that becomes harder to keep postponing.`,
 
-      `Sibling dynamics and long-running local relationships can come up for review too, particularly where an old pattern from childhood has been running quietly inside an adult friendship.`,
+      `Sibling dynamics and long-running local relationships can come up for review too, particularly where an old pattern from childhood has been running inside an adult friendship.`,
 
       `Scorpio in this house also means your words carry more weight than you think this month. A single honest sentence can reset a dynamic that six months of careful management never touched, and the retrograde is a good window to use that rather than keep translating yourself into something easier to hear.`,
     ],
@@ -225,7 +225,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
 
       `Venus reviewing here examines the exchange in your working life. What you give, what you get back, who takes and who reciprocates, and whether the arrangement that looked reasonable on paper is reasonable in practice at four o'clock on a Thursday. Scorpio makes the power dynamics at work particularly legible over these six weeks.`,
 
-      `Colleagues and everyday relationships come up specifically. The one who drains you, the one you've been carrying, the dynamic you've decided to tolerate because addressing it would be awkward. Venus retrograde is a good window to change the terms rather than continue quietly resenting them.`,
+      `Colleagues and everyday relationships come up specifically. The one who drains you, the one you've been carrying, the dynamic you've decided to tolerate because addressing it would be awkward. Venus retrograde is a good window to change the terms rather than continue resenting them.`,
 
       `Your body and daily habits are the other half of this house. Routines can stop working, the thing you've been ignoring physically can get louder, and what you find pleasurable about daily life can shift considerably.`,
 
@@ -258,7 +258,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
     9: [
       `Scorpio falls across your ninth house, so this retrograde reviews **what you believe, what you're studying, where you travel and the people who come from somewhere other than where you do**.`,
 
-      `Venus here examines the values underneath your relationships rather than their day to day mechanics. Whether you actually share a worldview with the people closest to you, or whether you've been quietly translating yourself for years to keep things comfortable.`,
+      `Venus here examines the values underneath your relationships rather than their day to day mechanics. Whether you actually share a worldview with the people closest to you, or whether you've been translating yourself for years to keep things comfortable.`,
 
       `Long distance and cross cultural relationships are specifically ninth house territory, and this transit tends to bring the question of whether the arrangement still works into unavoidable focus. Something about the distance, the commitment or the eventual plan usually needs saying out loud.`,
 
@@ -275,7 +275,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
 
       `The deeper question this house asks is whose definition of success you've been working to. Six weeks of Venus in review tends to reveal whether the thing you're climbing toward is genuinely yours or borrowed from somebody whose opinion mattered a long time ago.`,
 
-      `Scorpio in this house also brings the private cost of your public life into focus. What the role is actually taking from you, what you've stopped doing to keep it, and who in your life has quietly been absorbing the overflow. That accounting rarely happens outside a transit like this one.`,
+      `Scorpio in this house also brings the private cost of your public life into focus. What the role is actually taking from you, what you've stopped doing to keep it, and who in your life has been absorbing the overflow. That accounting rarely happens outside a transit like this one.`,
     ],
     11: [
       `Scorpio falls across your eleventh house, so this retrograde goes into **friendship, community, networks and the future you're building with other people**.`,
@@ -334,7 +334,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
       1: `Change something about how you present yourself that's reversible, and notice who reacts. The reaction is the information.`,
       2: `Audit your own numbers before you touch anybody else's: your rate, your spending, and one price you've been too polite to raise.`,
       3: `Have the specific conversation you've been drafting for months, and say the part you usually leave out.`,
-      4: `Look at one family or household arrangement that's quietly unequal, and start the renegotiation at home first.`,
+      4: `Look at one family or household arrangement that's unequal, and start the renegotiation at home first.`,
       5: `Revisit the creative thing you abandoned, and notice which of your pleasures you're genuinely enjoying rather than performing.`,
       6: `Change the terms of one daily arrangement that's been running on your goodwill rather than on anything mutual.`,
       7: `Put the actual terms of your closest partnership into words, including the ones you've both been operating on without ever agreeing to.`,
@@ -346,7 +346,7 @@ export const VENUS_RX_SCORPIO: TransitGuide = {
     },
   },
   journalPrompt:
-    "What have I been calling love, chemistry or a fair deal that this retrograde is quietly asking me to look at properly?",
+    "What have I been calling love, chemistry or a fair deal that this retrograde is asking me to look at properly?",
   affirmation:
     "I let my wanting change, and I trust what's left once the wanting has quieted down.",
 };
@@ -386,7 +386,7 @@ export const PLUTO_DIRECT_AQUARIUS: TransitGuide = {
       body: [
         `Pluto entered Aquarius properly in 2024 and stays until the mid 2040s, so whatever it's doing, it isn't in a rush and neither are you. Aquarius is fixed air, traditionally ruled by Saturn and modernly by Uranus, and it governs community, friendship, networks, systems, technology, innovation, collective identity and the whole question of belonging.`,
 
-        `Put Pluto's obsession with power into that territory and you get a two decade excavation of how power actually moves through groups. Who's included, who's excluded, who decides, who gets platformed, who quietly sets the terms everybody else operates inside, and what belonging costs the people who want it badly enough.`,
+        `Put Pluto's obsession with power into that territory and you get a two decade excavation of how power actually moves through groups. Who's included, who's excluded, who decides, who gets platformed, who sets the terms everybody else operates inside, and what belonging costs the people who want it badly enough.`,
 
         `The previous stretch, Pluto in Capricorn, spent fifteen years taking apart institutions, hierarchies, governments and anything built on the assumption that authority deserves automatic trust. Aquarius takes the same forensic attention and points it at the horizontal version: networks, communities, platforms, movements, group consensus and the strange new power structures that don't have a building or a CEO.`,
 
@@ -426,7 +426,7 @@ export const PLUTO_DIRECT_AQUARIUS: TransitGuide = {
       body: [
         `Friendship is properly Aquarian territory and it gets much less astrological attention than romance, which is ridiculous given how much of your life it accounts for. Pluto here turns the volume up on it for years at a time.`,
 
-        `A friendship can reveal a power dynamic that's been running quietly since the beginning. One of you always initiates. One of you is the entertainment and one is the audience. One has been the reliable one for so long that nobody remembers she's allowed to have a crisis. Pluto tends to surface that rather than let it stay comfortable.`,
+        `A friendship can reveal a power dynamic that's been running since the beginning. One of you always initiates. One of you is the entertainment and one is the audience. One has been the reliable one for so long that nobody remembers she's allowed to have a crisis. Pluto tends to surface that rather than let it stay comfortable.`,
 
         `Outgrowing a community that once defined you is one of the loneliest experiences available, and it's extremely common under this transit. The group was right for the woman you were when you found it, and staying inside it now requires you to keep being her. That's usually what makes it unbearable before it makes it obvious.`,
 
@@ -498,7 +498,7 @@ export const PLUTO_DIRECT_AQUARIUS: TransitGuide = {
     3: [
       `Aquarius sits across your third house, so Pluto is transforming **how you think, speak, learn and handle information**, along with siblings, neighbours and the everyday people you deal with without thinking.`,
 
-      `This is a long excavation of your own mind. What you believe and why, where your opinions came from, which thoughts run automatically. Aquarius makes the information layer loud: what you consume, who you follow, and which discourse has quietly been shaping your conclusions.`,
+      `This is a long excavation of your own mind. What you believe and why, where your opinions came from, which thoughts run automatically. Aquarius makes the information layer loud: what you consume, who you follow, and which discourse has been shaping your conclusions.`,
 
       `Your voice tends to change across this transit. People with this placement often end up writing, speaking or teaching something they would never have touched before, usually the thing they understand from the inside.`,
 
@@ -604,7 +604,7 @@ export const PLUTO_DIRECT_AQUARIUS: TransitGuide = {
 
       `This is the most intensified version of Pluto in Aquarius available. Friendship groups transform or end. Communities that defined you stop fitting. New networks appear and become central faster than you expect. Your relationship with belonging gets rebuilt from the foundations.`,
 
-      `Power inside groups becomes extremely visible with this placement. Who is included, who quietly sets the terms, who gets frozen out, and what it costs to be the one who names any of it. You will see the architecture, which is a gift and occasionally an inconvenience.`,
+      `Power inside groups becomes extremely visible with this placement. Who is included, who sets the terms, who gets frozen out, and what it costs to be the one who names any of it. You will see the architecture, which is a gift and occasionally an inconvenience.`,
 
       `Online life features heavily: audiences, platforms, digital community, the version of you that exists in other people's feeds, and the particular power dynamics of being perceived by people you have never met.`,
 
@@ -623,7 +623,7 @@ export const PLUTO_DIRECT_AQUARIUS: TransitGuide = {
 
       `The shadow to watch is hiding: staying unavailable, choosing situations that cannot fully happen, and self-sabotage quiet enough to look like circumstance. Pluto in the twelfth asks you to bring one hidden thing into the light, generally one at a time.`,
 
-      `There is frequently a spiritual or therapeutic thread here as well. Pluto in the twelfth tends to send people toward whatever practice actually reaches the unconscious, and the work done quietly during this transit shows up in the external life years later.`,
+      `There is frequently a spiritual or therapeutic thread here as well. Pluto in the twelfth tends to send people toward whatever practice actually reaches the unconscious, and the work done during this transit shows up in the external life years later.`,
     ],
   },
   shadow: [
@@ -635,7 +635,7 @@ export const PLUTO_DIRECT_AQUARIUS: TransitGuide = {
 
     `Rebellion for its own sake belongs here too. Aquarius can reject the mainstream option purely because it's mainstream, which is still letting the group decide, just backwards. Real independence occasionally chooses the popular thing because it happens to be right.`,
 
-    `Then there's the consumption: getting swallowed by a cause, a community, a discourse or an online world, to the point that your own life quietly stops being the main event. Pluto intensifies whatever it touches, and a movement or a platform can absorb a person entirely while feeling like purpose.`,
+    `Then there's the consumption: getting swallowed by a cause, a community, a discourse or an online world, to the point that your own life stops being the main event. Pluto intensifies whatever it touches, and a movement or a platform can absorb a person entirely while feeling like purpose.`,
 
     `Groupthink is the flipside, and it's rarely obvious from inside. Holding a position because your people hold it, softening a disagreement into silence, and mistaking consensus for conviction. Aquarius is supposed to be the sign that notices this, which is exactly why it gets caught by it.`,
 

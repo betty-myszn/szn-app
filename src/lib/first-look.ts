@@ -15,11 +15,11 @@ export const SUN_FIRST_LOOK: Record<string, string> = {
   Gemini: "You collect ideas, people and open tabs like it's a sport, with a brain that runs about six conversations at once and gets bored the second something stops teaching you anything new.",
   Cancer: "You feel everything first and explain it later, you remember what everyone told you three years ago, and the people you love get a level of care that borders on witchcraft.",
   Leo: "You were made to be seen and to make other people feel seen too, so when you walk in fully lit the whole room gets warmer, and when you dim yourself everyone can tell.",
-  Virgo: "You notice the tiny detail everyone else missed and quietly fix it, because your standards come from being able to see exactly how good things could be if people just tried a little harder.",
+  Virgo: "You notice the tiny detail everyone else missed and fix it, because your standards come from being able to see exactly how good things could be if people just tried a little harder.",
   Libra: "You make everything prettier, fairer and more fun just by being involved, and you can see every side of an argument at once, which is exactly why choosing a restaurant takes you forty minutes.",
   Scorpio: "You clock what's really going on within about four seconds, you only let a tiny handful of people all the way in, and when you want something you go after it with a focus that scares people a little.",
   Sagittarius: "You say the true thing out loud before anyone else dares to, and your optimism is soooo contagious that people end up following you on adventures they swore they'd never go on.",
-  Capricorn: "You think in decades when most of the group chat is thinking about the weekend, quietly building the empire while they're still talking about theirs, and you're funnier than anyone expects once they've earned it.",
+  Capricorn: "You think in decades when most of the group chat is thinking about the weekend, building the empire while they're still talking about theirs, and you're funnier than anyone expects once they've earned it.",
   Aquarius: "You were born slightly ahead of everyone, you poke at every rule to see if it holds up, and your weird little ideas have a habit of becoming everybody else's normal a few years later.",
   Pisces: "You pick up on moods, dreams and vibes that other people can't even name, and you drift between this world and a much prettier one, with an imagination big enough to live inside.",
 };
@@ -41,7 +41,7 @@ export const MOON_FIRST_LOOK: Record<string, string> = {
 
 export const RISING_FIRST_LOOK: Record<string, string> = {
   Aries: "People clock you as bold, quick and a tiny bit intimidating before you've said a word, like you've got somewhere much more exciting to be.",
-  Taurus: "People read you as calm, grounded and quietly expensive, the friend with the best skin, the best playlist and the most reassuring energy in the room.",
+  Taurus: "People read you as calm, grounded and expensive, the friend with the best skin, the best playlist and the most reassuring energy in the room.",
   Gemini: "Strangers find you instantly chatty, funny and easy to talk to, and you probably look a few years younger than you are, which you will absolutely take.",
   Cancer: "People feel safe with you within minutes, which is why they tell you their whole life story at parties, and your face gives away every single thing you're feeling.",
   Leo: "The room notices you the second you walk in, with main character hair, a big warm laugh and a presence that makes people want to be in your orbit.",

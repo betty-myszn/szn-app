@@ -1284,7 +1284,7 @@ export const BLOG_POSTS: BlogPost[] = [
           },
           {
             name: "26 September: full moon in Aries",
-            body: "The full moon lands at 3°37' Aries at 12:48pm, within a degree of Neptune, with the Sun trining Pluto a few hours earlier. It is the moment of the season where the ME energy of Aries lights up the WE energy of Libra, so the desires you have been quietly editing down come up to the surface, loudly.",
+            body: "The full moon lands at 3°37' Aries at 12:48pm, within a degree of Neptune, with the Sun trining Pluto a few hours earlier. It is the moment of the season where the ME energy of Aries lights up the WE energy of Libra, so the desires you have been editing down come up to the surface, loudly.",
           },
           {
             name: "27 September: Mars enters Leo",
@@ -1323,7 +1323,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "While Venus is retrograde in Scorpio, love and money get deeeep. Scorpio rules intimacy, trust, shared resources, debt, power and everything you would rather not say out loud at brunch, so this is the part of the retrograde where you might get the ick from somebody who had you feral six months ago, realise that chemistry has kept you attached waaaay longer than the relationship deserved, or find that shared money (the joint account, the business split, the thing you lent a friend in 2024) needs an honest conversation.",
           "Venus also moves in an eight year rhythm, so this retrograde is a near perfect repeat of the one that began on 5 October 2018. Cast your mind back to autumn 2018, to who you were dating, what you were earning, what you thought you deserved and what you found beautiful, and you will often find the storyline this retrograde has come back to finish.",
           "Venus retrograde has a reputation for bringing exes back, and while nobody can promise you that (or threaten you with it), what it reliably brings back is your own pattern: the type you keep choosing, the price you keep charging, the version of love you keep accepting as the best on offer. That is the gold, because once you can see the pattern clearly you get to make a different choice, and your own [Venus sign](/blog/venus-sign-and-how-you-love) tells you a lot about which pattern is yours.",
-          "The move during a Venus retrograde is to re-value. Go through your prices, your subscriptions and the places your money quietly leaks out each month. Pull out the clothes, the music, the perfume and the style you loved before you started dressing for somebody else's approval. Return to the creative project you abandoned, and say the thing in the relationship you have been avoiding, gently and clearly, then let the answer tell you what you need to know.",
+          "The move during a Venus retrograde is to re-value. Go through your prices, your subscriptions and the places your money leaks out each month. Pull out the clothes, the music, the perfume and the style you loved before you started dressing for somebody else's approval. Return to the creative project you abandoned, and say the thing in the relationship you have been avoiding, gently and clearly, then let the answer tell you what you need to know.",
         ],
       },
       {
@@ -1354,7 +1354,7 @@ export const BLOG_POSTS: BlogPost[] = [
         body: [
           "Every sign has a shadow, and Libra's is sneaky because it looks so nice. The shadow side of Libra season is keeping the peace at your own expense, agreeing your way out of your own needs so that nobody has to feel any friction except you. It shows up as people pleasing, as saying yes when your whole body said no, and as the \"I don't mind, you choose\" that you absolutely do mind about.",
           "Indecision is the other classic. Libra can see every side of everything, and when that gift runs on fear it turns into fence sitting, where every choice gets delayed because every choice might disappoint somebody. Then there is mirroring, where you slowly become whoever the person across from you wants you to be, the scorekeeping that happens when fairness becomes a ledger, and the perfectionism that uses beauty as armour so nobody gets close enough to see the mess.",
-          "With Venus retrograde in Scorpio this year, the shadow gets a little darker and more psychological. Jealousy, comparison, possessiveness and power games around love and money can flare up, especially wherever you have been giving more than you get and resenting it quietly. That resentment is information. It shows you exactly which deal needs renegotiating.",
+          "With Venus retrograde in Scorpio this year, the shadow gets a little darker and more psychological. Jealousy, comparison, possessiveness and power games around love and money can flare up, especially wherever you have been giving more than you get and resenting it. That resentment is information. It shows you exactly which deal needs renegotiating.",
           "The medicine is simple and uncomfortable in equal measure. Say your real preference out loud at least once this season, in a room where you would usually default to whatever keeps things smooth, and watch the room survive it. Every honest preference you voice teaches your nervous system that you can be loved and have an opinion at the same time.",
         ],
       },
@@ -1543,7 +1543,7 @@ export const BLOG_POSTS: BlogPost[] = [
           },
           {
             name: "Sixth house: routines, health and work",
-            body: "Naturally linked to Virgo and Mercury, the sixth house governs the unglamorous machinery of daily life: health, habits, routines and the day-to-day experience of work, as opposed to the tenth house's career reputation. It is the house of maintenance and devotion, the small repeated acts that either quietly build a life or quietly erode one. Planets here describe your relationship with discipline, service and your own body's signals. Real change gets built in this house rather than in grand gestures.",
+            body: "Naturally linked to Virgo and Mercury, the sixth house governs the unglamorous machinery of daily life: health, habits, routines and the day-to-day experience of work, as opposed to the tenth house's career reputation. It is the house of maintenance and devotion, the small repeated acts that either build a life or erode one. Planets here describe your relationship with discipline, service and your own body's signals. Real change gets built in this house rather than in grand gestures.",
           },
           {
             name: "Seventh house: partnership and one-to-one relationships",
@@ -1563,7 +1563,7 @@ export const BLOG_POSTS: BlogPost[] = [
           },
           {
             name: "Eleventh house: friendship, community and the future",
-            body: "Naturally linked to Aquarius and Uranus, with Saturn as traditional co-ruler, the eleventh house governs friendships, networks, audiences, causes and your hopes for the future. These are the people you choose rather than the family you were born into, which makes it a more collective house than the deeply personal seventh. Planets here describe the kind of community that genuinely energises you and the future you are quietly building towards with other people. Your network really does function as net worth in this house.",
+            body: "Naturally linked to Aquarius and Uranus, with Saturn as traditional co-ruler, the eleventh house governs friendships, networks, audiences, causes and your hopes for the future. These are the people you choose rather than the family you were born into, which makes it a more collective house than the deeply personal seventh. Planets here describe the kind of community that genuinely energises you and the future you are building towards with other people. Your network really does function as net worth in this house.",
           },
           {
             name: "Twelfth house: the inner world, rest and release",
@@ -1682,7 +1682,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "What a full moon in Aquarius actually does",
         body: [
           "Every full moon puts the Sun and Moon in opposite signs, so it always reads as a tension between two things that both want something. Here it is Leo and Aquarius: the individual and the collective, being adored and being useful, your own name and everybody else's.",
-          "Aquarius is the sign of the group, the network, the system and the future. When the Moon is full here, what tends to surface is everything you have been feeling about where you belong. Friendships get clarified. Group dynamics that have quietly stopped working become impossible to keep ignoring. The distance between the version of you a community expects and the version you actually are becomes visible.",
+          "Aquarius is the sign of the group, the network, the system and the future. When the Moon is full here, what tends to surface is everything you have been feeling about where you belong. Friendships get clarified. Group dynamics that have stopped working become impossible to keep ignoring. The distance between the version of you a community expects and the version you actually are becomes visible.",
           "The Leo side matters just as much, because that is where the Sun is. Something in you wants to be seen as yourself, not as a function of the group. This full moon is where those two needs stop coexisting politely and ask to be reconciled.",
         ],
       },
@@ -1787,7 +1787,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Why this Leo Season feels different",
         body: [
           "This isn't just another Leo Season where we all feel a little more confident for a few weeks before moving on. The astrology surrounding this particular season suggests that many of us are standing at the beginning of a completely different chapter, one that's likely to unfold over the next eighteen months as the Lunar Nodes travel through Leo and Aquarius.",
-          "The South Node moving through Aquarius asks us to release the versions of ourselves that have hidden inside groups, sought validation from communities that no longer fit, worried about what everybody else thinks or quietly dimmed our light because shining too brightly felt uncomfortable. At the very same time, [the North Node](/blog/north-node-and-life-purpose) in Leo begins pulling us towards a future where we're encouraged to create, lead, express ourselves more fully and stop waiting for permission from other people before deciding we're ready.",
+          "The South Node moving through Aquarius asks us to release the versions of ourselves that have hidden inside groups, sought validation from communities that no longer fit, worried about what everybody else thinks or dimmed our light because shining too brightly felt uncomfortable. At the very same time, [the North Node](/blog/north-node-and-life-purpose) in Leo begins pulling us towards a future where we're encouraged to create, lead, express ourselves more fully and stop waiting for permission from other people before deciding we're ready.",
           "For many people, this will feel uncomfortable before it feels exciting because stepping into visibility almost always requires leaving behind an older identity that once kept you safe. That's exactly why so many friendships, careers, communities and long held beliefs can begin shifting around this time. You're changing, and naturally your life begins changing alongside you.",
         ],
       },
@@ -1826,7 +1826,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Questions to reflect on this Leo Season",
         body: [
-          "As you move through the next few weeks, spend some time reflecting on where life is gently encouraging you to become bigger instead of smaller. Ask yourself where you've been waiting for permission, which parts of your personality you've hidden because they once felt unsafe and what version of yourself you're quietly becoming behind the scenes. Think about what Future You would choose if she wasn't worried about disappointing anyone else, and allow those answers to guide your decisions throughout the season.",
+          "As you move through the next few weeks, spend some time reflecting on where life is gently encouraging you to become bigger instead of smaller. Ask yourself where you've been waiting for permission, which parts of your personality you've hidden because they once felt unsafe and what version of yourself you're becoming behind the scenes. Think about what Future You would choose if she wasn't worried about disappointing anyone else, and allow those answers to guide your decisions throughout the season.",
           "You might also ask yourself which dreams you've been putting on hold because they feel too big, too unrealistic or too visible. Leo reminds us that every successful business, every incredible piece of art and every person who inspires millions all began with someone choosing to believe in an idea before anybody else did.",
         ],
       },
@@ -1995,14 +1995,14 @@ export const BLOG_POSTS: BlogPost[] = [
           "Your sun sign is the placement most people already know, because it is set by your date of birth and forms the basis of newspaper horoscopes. The sun represents your identity, your life force, your purpose, your confidence, your vitality and the qualities your soul keeps encouraging you to develop.",
           "One of the biggest misconceptions is that your sun sign perfectly describes who you already are. In reality, your sun often represents who you are growing into. Think back to who you were at eighteen compared with today, more confident expressing yourself, clearer on what genuinely matters, less interested in becoming the version other people expected. That is your sun beginning to shine more brightly.",
           "The sun is not interested in helping you fit in, it is interested in helping you become authentic. A Leo sun is not simply here to enjoy attention, they are learning to express their creativity without apologising for taking up space. A Virgo sun is not here to be endlessly productive, they are learning to refine their gifts so they genuinely improve the lives of others. A Pisces sun is not simply emotional, they are here to develop compassion and intuition while learning where healthy boundaries matter as much as kindness.",
-          "This is also why people often feel more connected to their sun sign as they move into their thirties and forties. With every year that passes, we strip away more conditioning, release identities that no longer fit, and grow more comfortable expressing the qualities our sun has quietly been encouraging all along.",
+          "This is also why people often feel more connected to their sun sign as they move into their thirties and forties. With every year that passes, we strip away more conditioning, release identities that no longer fit, and grow more comfortable expressing the qualities our sun has been encouraging all along.",
         ],
       },
       {
         heading: "Your moon sign: the emotional blueprint nobody else can see",
         body: [
           "While your sun represents the conscious part of your personality, your moon governs the deeply personal emotional world that usually stays hidden beneath the surface. It describes your instincts, your subconscious habits, your emotional needs, your inner child and the things that help you feel safe when life becomes uncertain.",
-          "If your sun is the version of yourself you confidently introduce to the world, your moon is the person sitting quietly at home after everyone else has gone. It becomes most visible under stress: the part of you that decides whether you reach out for support or pull away, whether you need conversation or solitude, whether you process emotions immediately or carry them quietly for weeks before talking about them.",
+          "If your sun is the version of yourself you confidently introduce to the world, your moon is the person sitting at home after everyone else has gone. It becomes most visible under stress: the part of you that decides whether you reach out for support or pull away, whether you need conversation or solitude, whether you process emotions immediately or carry them for weeks before talking about them.",
           "A Cancer moon may naturally seek comfort through family, familiar spaces and emotional connection. A Gemini moon often processes emotions by talking them through. An Aquarius moon might need space before opening up, processing feelings through observation and perspective. A Scorpio moon often feels everything with extraordinary intensity while revealing very little on the surface. None of these is healthier than another, they are simply different emotional languages.",
           "Once you understand your moon sign, you stop trying to regulate your nervous system in ways designed for somebody else, and start building a life that genuinely supports how you are wired. That usually leads to healthier relationships, stronger boundaries and a much deeper sense of emotional self trust.",
         ],
@@ -2020,7 +2020,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "When your big three seem to contradict each other",
         body: [
           "One of the most reassuring things to discover is that you were never supposed to feel like just one zodiac sign. Human beings are wonderfully complex, and your big three often explain why you have felt pulled in different directions throughout your life.",
-          "You might have an Aries sun constantly dreaming up new ideas, a Pisces moon that feels deeply sensitive beneath the surface, and a Virgo rising that carefully analyses every decision before acting. Or a Capricorn sun that is incredibly ambitious, a Sagittarius moon that needs freedom and adventure, and a Cancer rising that quietly nurtures everyone around them first. These placements are not competing, they are collaborating.",
+          "You might have an Aries sun constantly dreaming up new ideas, a Pisces moon that feels deeply sensitive beneath the surface, and a Virgo rising that carefully analyses every decision before acting. Or a Capricorn sun that is incredibly ambitious, a Sagittarius moon that needs freedom and adventure, and a Cancer rising that nurtures everyone around them first. These placements are not competing, they are collaborating.",
           "Different parts of your personality naturally step forward in different situations. Your rising sign often takes the lead when you meet new people or step into unfamiliar environments. Your moon becomes more visible in intimate relationships and emotionally vulnerable moments. Your sun gradually grows stronger as you build confidence and move towards the person you are here to become.",
           "Learning to recognise which part of yourself is leading at any given moment creates an extraordinary level of self awareness, because you stop expecting every part of your personality to behave the same way all the time.",
         ],
@@ -2072,7 +2072,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "The order to read a chart in, in five layers, so you build a real picture instead of drowning in symbols on the very first look.",
     intro: [
-      "Most people open their birth chart, stare at it for a few minutes and quietly close the tab, because they are trying to understand every symbol, planet, house, aspect, degree and sign at exactly the same time. A chart holds dozens of pieces of information, and given equal attention from the start they seem to contradict one another until the whole thing feels more confusing than useful.",
+      "Most people open their birth chart, stare at it for a few minutes and close the tab, because they are trying to understand every symbol, planet, house, aspect, degree and sign at exactly the same time. A chart holds dozens of pieces of information, and given equal attention from the start they seem to contradict one another until the whole thing feels more confusing than useful.",
       "You might read that your sun makes you confident, your moon makes you private, your rising makes you appear calm and your Mars suggests you act impulsively, then wonder which one is the real you. They are all describing different functions within the same person, and the way to see how they fit is to read the chart in the right order.",
       "The easiest way to read a chart is in layers. Start with your big three, move into the houses, explore the aspects between your planets, find the themes that repeat, and only then look at timing through transits. Each layer refines the one before it rather than replacing it.",
     ],
@@ -2237,7 +2237,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { name: "Venus in Gemini", body: "You fall for a mind. Conversation is foreplay, curiosity is affection, and you need to stay interested to stay in love. Variety and mental stimulation keep you engaged, and the fastest way to lose you is to become predictable and stop talking." },
           { name: "Venus in Cancer", body: "You love protectively and emotionally. You nurture the people you care about, you remember everything, and you need to feel safe before you can properly open. You want to be someone's home, and you need reassurance more than you tend to admit." },
           { name: "Venus in Leo", body: "You love wholeheartedly and generously, and you want to be adored back. Romance, effort and being visibly chosen matter to you, and none of that is vanity, it is how you know it is real. You wilt in relationships where affection is quiet, ironic or withheld." },
-          { name: "Venus in Virgo", body: "You love through usefulness. You show it in the practical, unglamorous things: the noticed detail, the sorted problem, the way you make someone's life work better. You need appreciation for that effort, and you can be quietly hard on yourself and on the people you love." },
+          { name: "Venus in Virgo", body: "You love through usefulness. You show it in the practical, unglamorous things: the noticed detail, the sorted problem, the way you make someone's life work better. You need appreciation for that effort, and you can be hard on yourself and on the people you love." },
           { name: "Venus in Libra", body: "You love beautifully and fairly. Harmony, courtesy and genuine partnership matter to you, and you are unusually good at making someone feel considered. Your risk is conceding too much to keep the peace, so the growth is saying the true thing before the resentment builds." },
           { name: "Venus in Scorpio", body: "You love intensely and all the way in. Surface-level connection reads as rejection to you, and you want the real, private version of a person. You need loyalty and depth, and you feel betrayal for a long time, so trust is slow and worth everything once given." },
           { name: "Venus in Sagittarius", body: "You love freely and adventurously. You want a partner who is also a co-conspirator, someone to learn with and go places with, literally or otherwise. Space is not rejection for you, it is oxygen, and you disappear from anything that starts feeling like an obligation." },
@@ -2263,7 +2263,7 @@ export const BLOG_POSTS: BlogPost[] = [
           { name: "Venus in the 9th house", body: "You love expansively. You are drawn to people who widen your world, through culture, distance, study or belief, and shared meaning matters more to you than shared logistics." },
           { name: "Venus in the 10th house", body: "Your relationships are somewhat public, and your charm is a genuine professional asset. You may meet partners through work, and you care how a relationship reflects on the life you are building." },
           { name: "Venus in the 11th house", body: "You love through friendship and community. Your closest relationships often start as friendships, you value chosen family, and you want a partner who fits into the future you are heading towards." },
-          { name: "Venus in the 12th house", body: "You love quietly and inwardly. This Venus is private, compassionate and sometimes secretive, and the work is letting yourself be seen and loved in the ordinary daylight rather than only imagined." },
+          { name: "Venus in the 12th house", body: "You love and inwardly. This Venus is private, compassionate and sometimes secretive, and the work is letting yourself be seen and loved in the ordinary daylight rather than only imagined." },
         ],
       },
       {
@@ -2341,7 +2341,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Where the north node fits in",
         body: [
           "Your midheaven describes what you are known for. [Your north node](/blog/north-node-and-life-purpose) describes the direction you are growing in, which is not always the same thing.",
-          "When they point the same way, career tends to feel like a natural expression of purpose. When they diverge, it usually shows up as a successful person who is quietly restless, because the thing they are recognised for is not the thing they are actually here to develop.",
+          "When they point the same way, career tends to feel like a natural expression of purpose. When they diverge, it usually shows up as a successful person who is restless, because the thing they are recognised for is not the thing they are actually here to develop.",
         ],
       },
     ],

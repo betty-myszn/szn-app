@@ -47,9 +47,9 @@ const SECTION_CONTENT: Record<SectionKey, SectionContent> = {
     protocolPool: [
       "write down one compliment you've received more than three times in your life, and take it seriously as data instead of brushing it off",
       "do the thing that comes easily to you in front of someone whose opinion matters this week, and notice how little effort it actually took",
-      "stop giving away for free something you've been quietly undercharging for, because it doesn't feel like real work",
+      "stop giving away for free something you've been undercharging for, because it doesn't feel like real work",
       "explain how you do this gift to someone else this week, teaching it out loud will make you believe it's real",
-      "list three moments this year this gift quietly saved the day, and notice the pattern forming",
+      "list three moments this year this gift saved the day, and notice the pattern forming",
       "say 'thank you, I know' the next time someone compliments this in you, instead of deflecting it automatically",
       "put this gift in writing somewhere public this week, a bio line, a post, an introduction",
     ],
@@ -140,7 +140,7 @@ const SECTION_CONTENT: Record<SectionKey, SectionContent> = {
     stretchMoves: [
       "apply, pitch or launch the thing you've been 'almost ready' for, on a real date you commit to this week",
       "have the direct conversation about pay, promotion or partnership you've been avoiding",
-      "publicly claim the expertise you've been quietly downplaying, one post, one bio line, one introduction",
+      "publicly claim the expertise you've been downplaying, one post, one bio line, one introduction",
     ],
     proofMarkers: [
       "you finish the project you named instead of starting three new ones",
@@ -160,7 +160,7 @@ const SECTION_CONTENT: Record<SectionKey, SectionContent> = {
       "check every account balance today, no avoiding it, write the real total down in one place",
       "name the actual number you want to earn this year, specific, not vague, somewhere you'll see it daily",
       "raise one price, rate or ask by 10% this week and hold the line without over-explaining it",
-      "cancel or renegotiate one recurring cost that's been quietly draining you",
+      "cancel or renegotiate one recurring cost that's been draining you",
       "spend on one thing today that feels expensive and good, on purpose, and notice the guilt without obeying it",
       "name one income stream you could grow or start, and take one concrete step, a pitch, a listing, a rate card",
       "state a price out loud today without softening it with a nervous laugh afterwards",
@@ -195,7 +195,7 @@ const SECTION_CONTENT: Record<SectionKey, SectionContent> = {
     ],
     stretchMoves: [
       "send the honest message you've been drafting in your head, to the person it's actually for",
-      "end or seriously renegotiate the terms of a relationship that's been quietly costing you",
+      "end or seriously renegotiate the terms of a relationship that's been costing you",
       "tell someone exactly what you need from them, without softening it into a suggestion",
     ],
     proofMarkers: [
@@ -210,7 +210,7 @@ const SECTION_CONTENT: Record<SectionKey, SectionContent> = {
   growth: {
     traitField: "growth",
     chartFrame: (b, s, t) => `Your ${s} ${b} growth edge is ${t}.`,
-    bettysTakeGeneric: "Growth edges get treated like homework, something to feel guilty about not doing yet. I coach mine differently. Your growth edge isn't a deficiency, it's the exact direction your whole chart is quietly pointing you. Resistance to it isn't proof you're on the wrong path, it's usually proof you're close.",
+    bettysTakeGeneric: "Growth edges get treated like homework, something to feel guilty about not doing yet. I coach mine differently. Your growth edge isn't a deficiency, it's the exact direction your whole chart is pointing you. Resistance to it isn't proof you're on the wrong path, it's usually proof you're close.",
     protocolTitle: "the 5-day growth edge",
     protocolPool: [
       "name the exact thing you're avoiding growing into, write it down in one honest sentence",

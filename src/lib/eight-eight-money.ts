@@ -71,7 +71,7 @@ const houseLine = (house: number) => `${ordinalHouse(house)} house of ${HOUSE_ME
 const ASPECT_WORD: Record<string, string> = {
   conjunction: "sitting together",
   trine: "in easy flow",
-  sextile: "quietly supporting each other",
+  sextile: "supporting each other",
   square: "in productive tension",
   opposition: "pulling against each other",
 };
@@ -124,7 +124,7 @@ export function buildEightEightMoney(chart: ChartData): EightEightReading | null
     summary: `${cap(t(venusSign).money)}.`,
     deep: `your venus sits in ${lower(venusSign)}, in your ${houseLine(venusHouse)}, so this is where your sense of worth and your way of receiving actually live: ${t(venusSign).essence}. because it colours your ${houseLine(venusHouse)}, that is the arena where money and value tend to reach you first, and your income grows fastest when you stop treating it as separate from the rest of your life.`,
     gift: `${cap(t(venusSign).money)}, and people can feel it. lean into that instead of apologising for it, because ${t(venusSign).gift}.`,
-    shadow: `the money shadow of a ${lower(venusSign)} venus is ${t(venusSign).shadow}. notice where that quietly keeps your rates, and your asking, smaller than they need to be.`,
+    shadow: `the money shadow of a ${lower(venusSign)} venus is ${t(venusSign).shadow}. notice where that keeps your rates, and your asking, smaller than they need to be.`,
   });
 
   // ── Jupiter ──
