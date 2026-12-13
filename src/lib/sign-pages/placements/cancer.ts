@@ -15,7 +15,7 @@ export const CANCER_PLACEMENTS: SignPlacements = {
     intro: "The Moon rules your Sun, so you were born psychic, sentimental and with a memory that would terrify a lawyer. The Cancer Sun woman builds homes, families, communities and brands where people feel safe enough to be themselves. The world has spent centuries cashing in on women like you for free. 2027 is the year you start sending the invoice. 🌙",
     know: [
       { title: "Your feelings are field research", body: "You read rooms, people and energy before anyone's said a word, and your read is usually spot on. That sensitivity is intelligence, so trust what you pick up." },
-      { title: "The nest comes first", body: "When home is calm you can take on the world. When home is chaos, everything else wobbles. Protect your nest like the queen protects the crown jewels." },
+      { title: "The nest comes first", body: "When home is calm you can take on the world. When home is a mess, everything else wobbles. Protect your nest like the queen protects the crown jewels." },
       { title: "The shell is a velvet rope", body: "You can come across guarded or moody at first, because the shell decides who's allowed in. Once someone earns it, they get the warmest heart in the zodiac." },
       { title: "You move in tides", body: "The Moon changes shape every night and so do you. Plan around your cycles instead of expecting yourself to be the same woman every Tuesday." },
     ],
@@ -139,7 +139,7 @@ export const CANCER_PLACEMENTS: SignPlacements = {
     },
     money: "Leo rules your 2nd house of money in whole sign houses, so you earn by being seen, celebrated and creative, which is hilarious for a sign that likes to hide in her shell. Your money grows when you put yourself front and centre, ring light and all. Jupiter is in Leo until the 26th of July 2027, which makes this a verrry lucky money year, so raise the prices before it leaves. 💸",
     life: [
-      { title: "Her type: the grown-up", body: "Capricorn on your 7th house pulls you toward steady, ambitious, reliable partners who protect you and plan the future with spreadsheets. The lunar eclipse in Capricorn on the 18th of July makes 2027 a turning-point year for partnerships." },
+      { title: "Her type: the builder", body: "Capricorn on your 7th house pulls you toward steady, ambitious, reliable partners who protect you and plan the future with spreadsheets. The lunar eclipse in Capricorn on the 18th of July makes 2027 a turning-point year for partnerships." },
       { title: "Everyone's favourite house", body: "Friends come to you for comfort, home cooking and advice they'll actually take. Your kitchen has seen more breakthroughs than most therapy rooms." },
       { title: "A balanced, beautiful home", body: "Libra rules your home in whole sign houses, so your space should be pretty, harmonious and calm, with fresh flowers and nothing ugly in sight. Your body loves water, baths and gentle movement." },
     ],

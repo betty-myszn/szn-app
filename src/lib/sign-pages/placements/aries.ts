@@ -19,7 +19,7 @@ export const ARIES_PLACEMENTS: SignPlacements = {
     know: [
       { title: "Starting things is your actual job", body: "The new business, the new city, the new fringe you cut at 1am with kitchen scissors: beginnings light you up like nothing else on earth, because Aries opens the whole zodiac. The world needs women who go first, and that's you, so stop apologising for being early to everything." },
       { title: "Your rage is a compass", body: "Somebody taught you that angry women are ugly. Mars says absolutely f*ck that. Your temper is a smoke alarm for unfairness, and the moment you start saying \"that doesn't work for me\" OUT LOUD, in the moment, you stop exploding three weeks later over a dishwasher." },
-      { title: "Bored Aries = feral Aries", body: "With nothing to chase you start picking fights with your own life, your hair and occasionally your partner. Give yourself something slightly terrifying to win, a number, a deadline, a race, and watch the chaos turn into an absolute WEAPON." },
+      { title: "Bored Aries = feral Aries", body: "With nothing to chase you start picking fights with your own life, your hair and occasionally your partner. Give yourself something slightly terrifying to win, a number, a deadline, a race, and watch all that restless energy turn into an absolute WEAPON." },
       { title: "Your body thinks faster than your brain", body: "Sitting with a problem makes it grow legs. Box it, sprint it, lift it, scream it into a pillow, then decide. You were never meant to process like a Pisces in a bubble bath." },
     ],
     light: [
