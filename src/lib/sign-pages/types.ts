@@ -58,6 +58,8 @@ export interface SignPageData {
   placements: SignPlacement[];
   dates: SignDate[];
   feature: { kicker: string; title: string; pink: string; body: string[]; facts: { k: string; v: string }[]; cta: string };
+  /** Three concrete things to DO with this sign's 2027, tied to its real dates. */
+  moves: { emoji: string; title: string; body: string }[];
   themes: SignTheme[];
   offers: SignOffer[];
   famous: { name: string; born: string }[];

@@ -218,6 +218,23 @@ export default function SignPage({ data }: { data: SignPageData }) {
         </div>
       </section>
 
+      {/* The moves: what she actually does with her 2027 */}
+      <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--dark)", color: "#fff", borderBottom: "var(--border)" }}>
+        <div className="max-w-5xl mx-auto">
+          <div style={{ ...tag, color: "var(--pink)" }}>🔥 do this, babe</div>
+          <h2 style={{ ...h2, color: "#fff" }}>your 2027 <span className="pk">baddie moves.</span></h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {data.moves.map((m) => (
+              <div key={m.title} style={card}>
+                <div style={{ fontSize: 28 }} aria-hidden="true">{m.emoji}</div>
+                <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 18, margin: "6px 0 8px" }}>{m.title}</div>
+                <p style={{ fontSize: 15, lineHeight: 1.6, margin: 0 }}>{m.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Made for Leos */}
       <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "#fff", borderBottom: "var(--border)" }}>
         <div className="max-w-5xl mx-auto">
