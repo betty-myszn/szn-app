@@ -5,7 +5,7 @@ import EventBookingForm from "@/components/EventBookingForm";
 import { getEvent } from "@/lib/events";
 import { SITE_URL } from "@/lib/site";
 
-// The Winter Solstice Witchy Dinner (Betty, 8 Dec 2026), the LA coven's next gathering after the
+// Winter Solstice: A Coven Dinner (Betty, 8 Dec 2026; renamed 13 Dec), the LA coven's next gathering after the
 // 5 Dec Baddie Brunch. Opens the LA coven page the way the brunch did (hero = h1). LA, hosted by
 // Sublime, Monday 21 Dec, 6:30pm to 9pm, $33 for everyone (seat only, food and drinks paid on the night).
 // Venue: The Wolves DTLA, read from `venue` in events.ts.
@@ -26,8 +26,8 @@ const GETS = [
 
 /** Dinner questions, merged into the LA page's FAQ list. */
 export const DINNER_FAQS: [string, string][] = [
-  ["Do I have to join anything to come to the dinner?", "Not at all, babe. Anyone can grab a $33 seat at the Winter Solstice Witchy Dinner, no membership and nothing to cancel."],
-  ["When is the Winter Solstice Witchy Dinner?", "Monday 21st of December, 6:30pm to 9pm, the longest night of the year, hosted by Sublime Luv, our LA Head Baddie."],
+  ["Do I have to join anything to come to the dinner?", "Not at all, babe. Anyone can grab a $33 seat at Winter Solstice: A Coven Dinner, no membership and nothing to cancel."],
+  ["When is Winter Solstice: A Coven Dinner?", "Monday 21st of December, 6:30pm to 9pm, the longest night of the year, hosted by Sublime Luv, our LA Head Baddie."],
   ["Where in LA is it?", "The Wolves, 519 S Spring St in Downtown LA, a gorgeous old-world cocktail bar and restaurant."],
   ["What does the $33 cover?", "Your $33 saves your seat for the night; food and drinks are ordered and paid for on the night."],
 ];
@@ -40,7 +40,7 @@ export default function SolsticeDinner({ afterHero, middle }: { afterHero?: Reac
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Event",
-    name: `${event.title}: ${event.subtitle}`,
+    name: `${event.title}, in LA`,
     description: event.shortDescription,
     startDate: event.startsAt,
     endDate: "2026-12-21T21:00:00-08:00",
@@ -61,7 +61,7 @@ export default function SolsticeDinner({ afterHero, middle }: { afterHero?: Reac
           <div>
             <span className="holo-sticker">🖤 {event.badge}</span>
             <h1 className="display" style={{ fontSize: "clamp(46px, 6.4vw, 88px)", color: "#fff", lineHeight: 0.92, marginTop: 22 }}>
-              the winter solstice <span className="pk">witchy dinner.</span>
+              winter solstice: <span className="pk">a coven dinner.</span>
             </h1>
             <div className="display" style={{ fontSize: "clamp(26px, 3.4vw, 44px)", color: "var(--lav)", lineHeight: 1, marginTop: 10 }}>the longest night, then your brightest year.</div>
             <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", color: "#fff", marginTop: 22 }}>The Wolves, DTLA · Monday 21st of December · 6:30pm</div>

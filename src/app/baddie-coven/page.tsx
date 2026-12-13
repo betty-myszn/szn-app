@@ -541,7 +541,7 @@ export default function BaddieCovenPage() {
           <div>
             <div className="tag mb-5">🌴 in LA?</div>
             <h2 className="display" style={h2}>meet your coven <span className="pk">IRL in LA.</span></h2>
-            <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>LOS ANGELES BADDIESSSSS 🖤 Our Winter Solstice Witchy Dinner is Monday 21st of December, 6:30pm to 9pm, hosted by Sublime Luv, our LA Head Baddie.</p>
+            <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>LOS ANGELES BADDIESSSSS 🖤 Winter Solstice: A Coven Dinner is Monday 21st of December, 6:30pm to 9pm at The Wolves in Downtown LA, hosted by Sublime Luv, our LA Head Baddie.</p>
             <p style={copy}>Solstice rituals to close out 2026, manifesting a BIGGGG 2027 and meeting your new baddie besties on the longest night of the year.</p>
             <p style={{ ...copy, fontWeight: 700 }}>Anyone can grab a $33 seat, no membership needed. Want more of your LA girls? The in-person coven is $88 a month and gets you EVERYTHING online plus a free place at one Baddie Brunch every month.</p>
             <Link href="/baddie-coven/la" className="no-underline" style={{ ...cta, marginTop: 10 }}>meet the LA coven 🌴</Link>
@@ -550,7 +550,7 @@ export default function BaddieCovenPage() {
             <div style={{ border: "var(--border)", borderRadius: 18, overflow: "hidden", transform: "rotate(1.5deg)" }}>
               <Image src="/events/bacari/candlelit-table.jpg" alt="A long dinner table set with candles, lilac flowers and velvet cushions" width={1200} height={1600} loading="eager" sizes="(max-width: 768px) 100vw, 480px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
-            <span className="holo-sticker" style={{ position: "absolute", left: 12, bottom: -14, transform: "rotate(-3deg)" }}>🖤 solstice witchy dinner · mon 21st of december</span>
+            <span className="holo-sticker" style={{ position: "absolute", left: 12, bottom: -14, transform: "rotate(-3deg)" }}>🖤 solstice coven dinner · mon 21st of december</span>
           </Link>
         </div>
       </Section>

@@ -130,14 +130,14 @@ export const EVENTS: CosmicEvent[] = [
       "We're locking in the exact time right now, and I'll email it to you the moment it's confirmed.",
     ],
   },
-  // The Winter Solstice Witchy Dinner (Betty, 8 Dec 2026): LA, hosted by Sublime, Monday 21 Dec 2026,
+  // Winter Solstice: A Coven Dinner (Betty, 8 Dec 2026; renamed from "Witchy Dinner" 13 Dec): LA, hosted by Sublime, Monday 21 Dec 2026,
   // 6:30pm to 9pm LA, $33 for everyone. Venue: The Wolves DTLA (Betty, 13 Dec). The $33 is the seat only;
   // food and drinks are ordered and paid for on the night. The page, confirmation email and calendar link pick `venue` up. The solstice is exact at 12:50pm LA
   // that day (20:50 UTC), so the dinner is on the longest night itself.
   {
     slug: "winter-solstice-dinner",
     href: "/baddie-coven/la#dinner",
-    title: "The Winter Solstice Witchy Dinner",
+    title: "Winter Solstice: A Coven Dinner",
     subtitle: "The Longest Night of the Year, in LA",
     edition: "Winter Solstice",
     badge: "LA Coven Dinner · IRL",
@@ -148,12 +148,12 @@ export const EVENTS: CosmicEvent[] = [
     timezoneLabel: "Los Angeles",
     price: 33,
     priceText: "$33 · anyone can come",
-    format: "In-person witchy dinner at The Wolves, Downtown LA",
+    format: "In-person coven dinner at The Wolves, Downtown LA",
     venue: { name: "The Wolves", address: "519 S Spring St, Los Angeles, CA 90013", mapUrl: "https://maps.google.com/?q=The+Wolves+519+S+Spring+St+Los+Angeles+CA+90013" },
     image: "/events/bacari/candlelit-table.jpg",
     imageAlt: "A long dinner table set with candles, lilac flowers and velvet cushions",
     shortDescription:
-      "A witchy dinner on the longest night of the year, hosted by Sublime, Head Baddie of LA: rituals to close out 2026, manifesting a BIGGGG 2027 and a table full of new baddie besties.",
+      "A coven dinner on the longest night of the year, hosted by Sublime, Head Baddie of LA: rituals to close out 2026, manifesting a BIGGGG 2027 and a table full of new baddie besties.",
     cta: "SAVE MY SEAT 🖤",
     checkoutUrl: "https://buy.stripe.com/bJeaEY2g7bI3cu6ddb7kc1f",
     collectsBirth: false,

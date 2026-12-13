@@ -12,12 +12,12 @@ import BrunchMagicBand from "@/components/BrunchMagicBand";
 // brunch: those members pay the $49 ticket or upgrade. Voice follows Betty's launch caption.
 
 export const metadata: Metadata = {
-  title: "The Winter Solstice Witchy Dinner LA, Monday 21st of December | The LA Bad B*tch Coven",
+  title: "Winter Solstice: A Coven Dinner, LA, Monday 21st of December | The LA Bad B*tch Coven",
   description:
-    "The Winter Solstice Witchy Dinner: Monday 21st of December, 6:30pm to 9pm in LA, hosted by Sublime Luv. Solstice rituals, manifesting a BIG 2027 and new baddie besties. $33, no membership needed.",
+    "Winter Solstice: A Coven Dinner, Monday 21st of December, 6:30pm to 9pm in LA, hosted by Sublime Luv. Solstice rituals, manifesting a BIG 2027 and new baddie besties. $33, no membership needed.",
   alternates: { canonical: "/baddie-coven/la" },
   openGraph: {
-    title: "The LA Bad B*tch Coven + The Winter Solstice Witchy Dinner 🖤",
+    title: "The LA Bad B*tch Coven + Winter Solstice: A Coven Dinner 🖤",
     description: "Monday 21st of December, 6:30pm to 9pm in LA. $33, anyone can come, no membership needed.",
     url: "/baddie-coven/la",
     type: "website",
@@ -61,7 +61,7 @@ const card = { border: "2px solid var(--dark)", borderRadius: 18, background: "#
 export default function LaCovenPage() {
   return (
     <>
-      {/* The next LA gathering opens the page: the Winter Solstice Witchy Dinner, 21 Dec 2026 (Betty, 8 Dec),
+      {/* The next LA gathering opens the page: Winter Solstice: A Coven Dinner, 21 Dec 2026 (Betty, 8 Dec),
           replacing the 5 Dec Baddie Brunch that opened it before. */}
       <SolsticeDinner
         afterHero={
