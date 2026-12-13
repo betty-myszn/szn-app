@@ -150,8 +150,8 @@ export const EVENTS: CosmicEvent[] = [
     priceText: "$33 · anyone can come",
     format: "In-person coven dinner at The Wolves, Downtown LA",
     venue: { name: "The Wolves", address: "519 S Spring St, Los Angeles, CA 90013", mapUrl: "https://maps.google.com/?q=The+Wolves+519+S+Spring+St+Los+Angeles+CA+90013" },
-    image: "/events/bacari/candlelit-table.jpg",
-    imageAlt: "A long dinner table set with candles, lilac flowers and velvet cushions",
+    image: "/events/solstice/coven-table.jpg",
+    imageAlt: "A candlelit solstice dinner table with crystals, dark roses, velvet and coupe glasses",
     shortDescription:
       "A coven dinner on the longest night of the year, hosted by Sublime, Head Baddie of LA: rituals to close out 2026, manifesting a BIGGGG 2027 and a table full of new baddie besties.",
     cta: "SAVE MY SEAT 🖤",

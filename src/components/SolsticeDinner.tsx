@@ -15,7 +15,7 @@ const pp = "var(--font-poppins), Poppins, sans-serif";
 const button = (bg: string, ink = "#fff") => ({ display: "inline-block", background: bg, color: ink, fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" as const, padding: "20px 32px", border: "2px solid var(--dark)" });
 const frame = { border: "2px solid var(--dark)", borderRadius: 18, overflow: "hidden", background: "#fff" } as const;
 
-const TABLE = { src: "/events/bacari/candlelit-table.jpg", w: 1200, h: 1600, alt: "A long dinner table set with candles, lilac flowers and velvet cushions" };
+const TABLE = { src: "/events/solstice/coven-table.jpg", w: 1536, h: 1024, alt: "A candlelit solstice dinner table with crystals, dark roses, velvet and coupe glasses" };
 const CLINK = { src: "/events/brunch-mood/glasses-clink.jpg", w: 1067, h: 1600, alt: "Two women clinking glasses of bubbles" };
 
 const GETS = [
@@ -88,10 +88,10 @@ export default function SolsticeDinner({ afterHero, middle }: { afterHero?: Reac
             </div>
           </div>
           <div className="relative" style={{ paddingBottom: 120 }}>
-            <div style={{ ...frame, transform: "rotate(1.5deg)", marginLeft: "18%", boxShadow: "8px 8px 0 var(--pink)" }}>
+            <div style={{ ...frame, transform: "rotate(1.5deg)", marginLeft: "12%", boxShadow: "8px 8px 0 var(--pink)" }}>
               <Image src={TABLE.src} alt={TABLE.alt} width={TABLE.w} height={TABLE.h} priority sizes="(max-width: 1024px) 100vw, 480px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
-            <div className="absolute" style={{ ...frame, width: "36%", left: 0, bottom: 0, transform: "rotate(-5deg)", boxShadow: "6px 6px 0 var(--lav)" }}>
+            <div className="absolute" style={{ ...frame, width: "28%", left: 0, bottom: 0, transform: "rotate(-5deg)", boxShadow: "6px 6px 0 var(--lav)" }}>
               <Image src={CLINK.src} alt={CLINK.alt} width={CLINK.w} height={CLINK.h} sizes="240px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
             <span className="holo-sticker absolute" style={{ right: 6, bottom: 10, transform: "rotate(3deg)" }}>🥂 come solo, leave with a crew</span>
