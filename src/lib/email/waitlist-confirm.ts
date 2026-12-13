@@ -114,6 +114,15 @@ const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]
     cta: { href: "https://us06web.zoom.us/j/84464266131?pwd=uU7h4qxtXb2dZFpv1g5bnRpnghfMrN.1", label: "join on zoom" },
     zoom: { meetingId: "844 6426 6131", passcode: "850832" },
   },
+  "leo-list": {
+    subject: "You're on the Leo list, babe ♌",
+    heading: "2027 is a VERY big year to be a leo",
+    body: [
+      "You just joined the Leo list, so every big Leo date of 2027 lands in this inbox before it happens, and I am SOOOO excited to have you, because this is one of the biggest Leo years you'll ever get.",
+      "Jupiter is in Leo until the 26th of July, Mars comes back into Leo on the 21st of February, and on the 2nd of August there's a total solar eclipse at 9°55' Leo, right in the middle of Leo season.",
+      "I'll tell you what each one means for Leo Suns, Moons, risings and Venuses, plus you get first look at anything I make just for Leos, so keep an eye on this inbox, babe.",
+    ],
+  },
 };
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

@@ -6,7 +6,7 @@
 // Prices are Betty's confirmed numbers only. Nothing here invents dates, locations or availability:
 // every upcoming offer is waitlist-only until she says it's launching.
 
-export type OfferSlug = "mastermind" | "rich-btch-rising" | "rich-btch-rising-programme" | "bad-btch-report" | "baddie-coven" | "baddie-coven-la" | "baddie-coven-nyc" | "retreat" | "book" | "money-workshop" | "sag-workshop";
+export type OfferSlug = "mastermind" | "rich-btch-rising" | "rich-btch-rising-programme" | "bad-btch-report" | "baddie-coven" | "baddie-coven-la" | "baddie-coven-nyc" | "retreat" | "book" | "money-workshop" | "sag-workshop" | "leo-list";
 
 export interface Offer {
   slug: OfferSlug;
@@ -154,6 +154,19 @@ export const OFFERS: Record<OfferSlug, Offer> = {
     brevoEnv: "BREVO_LIST_SAG_WORKSHOP",
     brevoList: 0,
     cta: "save my free spot",
+  },
+  // The Leo list (13 Dec 2026): the email list on /leo, fed by the Leo Instagram. Every Leo placement
+  // (Sun, Moon, rising, Venus) gets the big Leo dates of 2027 first. Solstral only, no Brevo list.
+  "leo-list": {
+    slug: "leo-list",
+    emoji: "♌",
+    name: "The Leo List",
+    href: "/leo",
+    line: "every big Leo date of 2027, straight to your inbox before it happens",
+    price: null,
+    brevoEnv: "BREVO_LIST_LEO",
+    brevoList: 0,
+    cta: "join the leo list",
   },
 };
 

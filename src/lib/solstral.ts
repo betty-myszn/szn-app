@@ -35,6 +35,7 @@ export const SOLSTRAL_WAITLIST_LISTS: Record<string, string> = {
   book: "MY SZN Book waitlist",
   "money-workshop": "💸 Free Money Workshop 15 Nov",
   "sag-workshop": "♐ Free Sag SZN Workshop 6 Dec",
+  "leo-list": "♌ Leo list",
 };
 
 export type SolstralResult = { ok: true; recordId: string } | { ok: false; error: string };
