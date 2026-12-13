@@ -7,17 +7,25 @@ import { SITE_URL } from "@/lib/site";
 import { BADDIE_SEASON_2027 } from "@/lib/baddie-season-2027";
 import { postBySlug, isLive } from "@/lib/blog";
 import { SIGN_READING, SIGN_READING_ALL } from "@/lib/sign-pages/shared";
+import { placementFor } from "@/lib/sign-pages/placements";
+import { PLACEMENT_KEYS } from "@/lib/sign-pages/placement-types";
+
+/** "Aries rising" -> /aries/rising, once that placement page is written. */
+function placementHref(slug: string, cardName: string) {
+  const key = PLACEMENT_KEYS.find((k) => cardName.toLowerCase().endsWith(k));
+  return key && placementFor(slug, key) ? `/${slug}/${key}` : null;
+}
 
 // The shared layout for every sign page (/leo first). All the words live in lib/sign-pages.ts.
 // Long copy sits inside <details> cards so the page never turns into a wall of text.
 
-const pp = "var(--font-poppins), Poppins, sans-serif";
-const tag: React.CSSProperties = { fontSize: 11, fontWeight: 800, letterSpacing: "0.16em", textTransform: "uppercase", marginBottom: 14 };
-const h2: React.CSSProperties = { fontFamily: pp, fontSize: "clamp(30px, 5vw, 48px)", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.02, marginBottom: 18 };
-const card: React.CSSProperties = { background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "20px 20px 18px" };
-const pill: React.CSSProperties = { fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.06em", textTransform: "uppercase", borderRadius: 999, padding: "14px 22px", display: "inline-block" };
+export const pp = "var(--font-poppins), Poppins, sans-serif";
+export const tag: React.CSSProperties = { fontSize: 11, fontWeight: 800, letterSpacing: "0.16em", textTransform: "uppercase", marginBottom: 14 };
+export const h2: React.CSSProperties = { fontFamily: pp, fontSize: "clamp(30px, 5vw, 48px)", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.02, marginBottom: 18 };
+export const card: React.CSSProperties = { background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "20px 20px 18px" };
+export const pill: React.CSSProperties = { fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.06em", textTransform: "uppercase", borderRadius: 999, padding: "14px 22px", display: "inline-block" };
 
-function Btn({ href, external, children, style }: { href: string; external?: boolean; children: React.ReactNode; style?: React.CSSProperties }) {
+export function Btn({ href, external, children, style }: { href: string; external?: boolean; children: React.ReactNode; style?: React.CSSProperties }) {
   if (external) {
     return <a href={href} target="_blank" rel="noopener noreferrer" className="no-underline" style={{ ...pill, ...style }}>{children}</a>;
   }
@@ -95,7 +103,7 @@ export default function SignPage({ data }: { data: SignPageData }) {
           <p style={{ fontSize: "clamp(17px, 2.4vw, 21px)", lineHeight: 1.6, fontWeight: 600, marginTop: 22, maxWidth: 720 }}>{data.hero.body}</p>
           <div className="flex flex-wrap gap-3" style={{ marginTop: 26 }}>
             <a href="#list" className="btn-pink no-underline" style={{ ...pill, color: "var(--dark)" }}>join the {lower} list</a>
-            <Btn href={`/baddie-sessions/${data.slug}`} style={{ border: "2px solid #fff", color: "#fff" }}>book a {lower} session</Btn>
+            <Btn href={`/baddie-sessions/${data.slug}`} style={{ border: "2px solid #fff", color: "#fff" }}>book {/^[aeiou]/.test(lower) ? "an" : "a"} {lower} session</Btn>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3" style={{ marginTop: 30 }}>
             {data.heroDates.map((d) => (
@@ -122,6 +130,11 @@ export default function SignPage({ data }: { data: SignPageData }) {
                 <p style={{ fontSize: 16, lineHeight: 1.6, margin: "12px 0 0" }}>{p.body}</p>
                 <p style={{ fontSize: 15, lineHeight: 1.55, margin: "10px 0 0" }}><strong>☀️ at its best:</strong> {p.best}</p>
                 <p style={{ fontSize: 15, lineHeight: 1.55, margin: "6px 0 0" }}><strong>🌑 watch for:</strong> {p.watch}</p>
+                {placementHref(data.slug, p.name) && (
+                  <Link href={placementHref(data.slug, p.name) as string} className="no-underline" style={{ ...pill, background: "var(--dark)", color: "#fff", fontSize: 12, padding: "12px 16px", marginTop: 14 }}>
+                    read the full {p.name.toLowerCase()} page →
+                  </Link>
+                )}
               </details>
             ))}
           </div>

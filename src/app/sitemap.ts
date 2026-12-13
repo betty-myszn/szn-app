@@ -3,6 +3,7 @@ import { SITE_URL } from "@/lib/site";
 import { SEASON_SLUGS } from "@/lib/season-pages";
 import { GIFT_SIGNS } from "@/lib/gift-guide";
 import { SIGN_LIST_SIGNS } from "@/lib/sign-lists";
+import { writtenPlacements } from "@/lib/sign-pages/placements";
 import { SIGN_SESSIONS } from "@/lib/sign-sessions";
 import { livePosts, populatedCategories } from "@/lib/blog";
 
@@ -62,6 +63,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  // The placement pages (/aries/sun ... /pisces/venus), only the ones that are written.
+  const placementPages: MetadataRoute.Sitemap = SIGN_LIST_SIGNS.flatMap((sign) =>
+    writtenPlacements(sign).map((key) => ({
+      url: `${SITE_URL}/${sign}/${key}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  );
+
   // Category pages sit above individual posts in priority: they target the broader term and they
   // are the parent every post links back up to.
   const blogCategories: MetadataRoute.Sitemap = populatedCategories().map((c) => ({
@@ -80,5 +91,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...core, ...signPages, ...seasons, ...giftGuides, ...blogCategories, ...blogPosts];
+  return [...core, ...signPages, ...placementPages, ...seasons, ...giftGuides, ...blogCategories, ...blogPosts];
 }
