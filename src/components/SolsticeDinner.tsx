@@ -7,8 +7,8 @@ import { SITE_URL } from "@/lib/site";
 
 // The Winter Solstice Witchy Dinner (Betty, 8 Dec 2026), the LA coven's next gathering after the
 // 5 Dec Baddie Brunch. Opens the LA coven page the way the brunch did (hero = h1). LA, hosted by
-// Sublime, Monday 21 Dec, 6:30pm to 9pm, $33 for everyone. Venue TBC: once `venue` is set in
-// events.ts, swap the "venue TBC" box for the address.
+// Sublime, Monday 21 Dec, 6:30pm to 9pm, $33 for everyone (seat only, food and drinks paid on the night).
+// Venue: The Wolves DTLA, read from `venue` in events.ts.
 
 const SLUG = "winter-solstice-dinner";
 const pp = "var(--font-poppins), Poppins, sans-serif";
@@ -28,12 +28,14 @@ const GETS = [
 export const DINNER_FAQS: [string, string][] = [
   ["Do I have to join anything to come to the dinner?", "Not at all, babe. Anyone can grab a $33 seat at the Winter Solstice Witchy Dinner, no membership and nothing to cancel."],
   ["When is the Winter Solstice Witchy Dinner?", "Monday 21st of December, 6:30pm to 9pm, the longest night of the year, hosted by Sublime Luv, our LA Head Baddie."],
-  ["Where in LA is it?", "We're locking in the venue right now, and everyone who books gets the spot by email the moment it's confirmed."],
+  ["Where in LA is it?", "The Wolves, 519 S Spring St in Downtown LA, a gorgeous old-world cocktail bar and restaurant."],
+  ["What does the $33 cover?", "Your $33 saves your seat for the night; food and drinks are ordered and paid for on the night."],
 ];
 
 export default function SolsticeDinner({ afterHero, middle }: { afterHero?: ReactNode; middle?: ReactNode }) {
   const event = getEvent(SLUG);
   if (!event || event.status !== "published") return null;
+  const venue = event.venue;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -44,7 +46,7 @@ export default function SolsticeDinner({ afterHero, middle }: { afterHero?: Reac
     endDate: "2026-12-21T21:00:00-08:00",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: "https://schema.org/EventScheduled",
-    location: { "@type": "Place", name: "Los Angeles (venue TBC)", address: { "@type": "PostalAddress", addressLocality: "Los Angeles", addressRegion: "CA", addressCountry: "US" } },
+    location: { "@type": "Place", name: venue?.name ?? "Los Angeles", address: { "@type": "PostalAddress", streetAddress: "519 S Spring St", addressLocality: "Los Angeles", addressRegion: "CA", postalCode: "90013", addressCountry: "US" } },
     image: `${SITE_URL}${event.image}`,
     organizer: { "@type": "Organization", name: "MY SZN", url: SITE_URL },
     offers: { "@type": "Offer", price: event.price, priceCurrency: "USD", url: `${SITE_URL}/baddie-coven/la#dinner`, availability: "https://schema.org/InStock" },
@@ -62,7 +64,7 @@ export default function SolsticeDinner({ afterHero, middle }: { afterHero?: Reac
               the winter solstice <span className="pk">witchy dinner.</span>
             </h1>
             <div className="display" style={{ fontSize: "clamp(26px, 3.4vw, 44px)", color: "var(--lav)", lineHeight: 1, marginTop: 10 }}>the longest night, then your brightest year.</div>
-            <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", color: "#fff", marginTop: 22 }}>LA · Monday 21st of December · 6:30pm</div>
+            <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", color: "#fff", marginTop: 22 }}>The Wolves, DTLA · Monday 21st of December · 6:30pm</div>
             <p style={{ fontFamily: pp, fontSize: "clamp(17px, 2vw, 20px)", lineHeight: 1.35, fontWeight: 800, color: "#fff", margin: "10px 0 0", maxWidth: 560 }}>
               Close out 2026 and call in a BIGGGG F*CKING 2027 with your LA coven.
             </p>
@@ -73,12 +75,12 @@ export default function SolsticeDinner({ afterHero, middle }: { afterHero?: Reac
               <div style={{ ...frame, padding: "14px 18px", color: "var(--dark)" }}>
                 <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>your seat</div>
                 <div className="display" style={{ fontSize: 44, lineHeight: 1, marginTop: 6 }}>$33</div>
-                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>no membership needed</div>
+                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>your seat; food + drinks on the night</div>
               </div>
               <div style={{ ...frame, padding: "14px 18px", background: "var(--pink)", color: "var(--dark)", flex: "1 1 220px" }}>
-                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>📍 venue TBC</div>
-                <div className="display" style={{ fontSize: 26, lineHeight: 1.1, marginTop: 8 }}>somewhere gorgeous in LA</div>
-                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>we&apos;ll email you the spot the moment it&apos;s locked in</div>
+                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>📍 the venue</div>
+                <div className="display" style={{ fontSize: 26, lineHeight: 1.1, marginTop: 8 }}>The Wolves, DTLA</div>
+                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>519 S Spring St · <a href={venue?.mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: "var(--dark)", textDecoration: "underline" }}>open the map</a></div>
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-3" style={{ marginTop: 22 }}>
@@ -123,8 +125,8 @@ export default function SolsticeDinner({ afterHero, middle }: { afterHero?: Reac
               <span className="pk">$33, no membership.</span>
             </h2>
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
-              <p style={{ margin: "0 0 14px", fontWeight: 800 }}>Monday 21st of December, 6:30pm to 9pm in LA, hosted by Sublime.</p>
-              <p style={{ margin: 0 }}>Pop your details in and pay securely with Stripe. We&apos;re locking in the venue right now, and you&apos;ll get the spot by email the moment it&apos;s confirmed. 💜</p>
+              <p style={{ margin: "0 0 14px", fontWeight: 800 }}>Monday 21st of December, 6:30pm to 9pm at The Wolves, 519 S Spring St, Downtown LA, hosted by Sublime.</p>
+              <p style={{ margin: 0 }}>Pop your details in and pay securely with Stripe. Your $33 saves your seat for the night; food and drinks are ordered and paid for on the night. 💜</p>
             </div>
           </div>
           <EventBookingForm

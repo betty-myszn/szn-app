@@ -131,8 +131,8 @@ export const EVENTS: CosmicEvent[] = [
     ],
   },
   // The Winter Solstice Witchy Dinner (Betty, 8 Dec 2026): LA, hosted by Sublime, Monday 21 Dec 2026,
-  // 6:30pm to 9pm LA, $33 for everyone. VENUE TBC: add `venue` here once Betty confirms it, and the
-  // page, the confirmation email and the calendar link pick it up. The solstice is exact at 12:50pm LA
+  // 6:30pm to 9pm LA, $33 for everyone. Venue: The Wolves DTLA (Betty, 13 Dec). The $33 is the seat only;
+  // food and drinks are ordered and paid for on the night. The page, confirmation email and calendar link pick `venue` up. The solstice is exact at 12:50pm LA
   // that day (20:50 UTC), so the dinner is on the longest night itself.
   {
     slug: "winter-solstice-dinner",
@@ -148,7 +148,8 @@ export const EVENTS: CosmicEvent[] = [
     timezoneLabel: "Los Angeles",
     price: 33,
     priceText: "$33 · anyone can come",
-    format: "In-person witchy dinner in Los Angeles, venue TBC",
+    format: "In-person witchy dinner at The Wolves, Downtown LA",
+    venue: { name: "The Wolves", address: "519 S Spring St, Los Angeles, CA 90013", mapUrl: "https://maps.google.com/?q=The+Wolves+519+S+Spring+St+Los+Angeles+CA+90013" },
     image: "/events/bacari/candlelit-table.jpg",
     imageAlt: "A long dinner table set with candles, lilac flowers and velvet cushions",
     shortDescription:
@@ -158,7 +159,7 @@ export const EVENTS: CosmicEvent[] = [
     collectsBirth: false,
     bookingNotes: [
       "Sublime, our Head Baddie of LA, is hosting, and we're closing out 2026 and calling in a BIGGGG 2027 together on the longest night of the year.",
-      "The venue is being locked in right now, so I'll email you the spot the moment it's confirmed. Come dressed like the witch who already has the big life. 🖤",
+      "We're at The Wolves, 519 S Spring St in Downtown LA. Your $33 saves your seat; food and drinks are ordered and paid for on the night. Come dressed like the witch who already has the big life. 🖤",
     ],
   },
   // The first LA Baddie Brunch (set by Betty 17 Nov 2026), hosted by Sublime Luv, LA Head Baddie. Lives on
