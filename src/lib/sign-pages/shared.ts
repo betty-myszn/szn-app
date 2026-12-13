@@ -1,0 +1,98 @@
+import { SIGN_SESSIONS } from "@/lib/sign-sessions";
+import type { SignOffer, SignTheme } from "./types";
+
+const BBR_BUY_URL = "https://buy.stripe.com/cNibJ2dYPbI3bq28WV7kc0P";
+
+/** The six offer cards every sign page sells, with the sign's own session copy and Chiron line. */
+export function signOffers(slug: string, name: string, chiron: string): SignOffer[] {
+  const session = SIGN_SESSIONS.find((s) => s.slug === slug);
+  return [
+    {
+      emoji: session?.emoji ?? "👑",
+      name: `Your ${name} Baddie Session`,
+      price: "$333 · 90 minutes, 1:1 with Betty",
+      body: session?.body[1] ?? "",
+      href: `/baddie-sessions/${slug}`,
+      cta: `book your ${name.toLowerCase()} session`,
+      bg: "var(--dark)",
+    },
+    {
+      emoji: "💜",
+      name: "The Bad B*tch Report",
+      price: "$111 · in your inbox within 48 hours",
+      body: `Nine chapters on who you are when nobody's shrinking you, written for the sign AND house of all fifteen of your placements, so your ${name} reads like YOU and nobody else.`,
+      href: BBR_BUY_URL,
+      external: true,
+      cta: "get my report",
+      bg: "var(--pink)",
+    },
+    {
+      emoji: "💸",
+      name: "Rich B*tch Rising",
+      price: "$111 · in your inbox within 48 hours",
+      body: "Your second, tenth and eighth houses, your Venus and your Jupiter read together, so you can see exactly how you're built to get PAID.",
+      href: "/reports/rich-btch-rising",
+      cta: "see the money report",
+      bg: "var(--lav)",
+    },
+    {
+      emoji: "👗",
+      name: "The Baddie Style Report",
+      price: "$111",
+      body: `Your colours, shapes and key outfits from your Venus, rising and Moon, then I go shopping for her, so you dress like the ${name} you really are.`,
+      href: "/reports#style-report",
+      cta: "see the style report",
+      bg: "#fff",
+    },
+    {
+      emoji: "🩹",
+      name: "The Chiron Clinic",
+      price: "$333 · 2 hours, 1:1 on Zoom",
+      body: chiron,
+      href: "/chiron-clinic",
+      cta: "see the chiron clinic",
+      bg: "var(--pink-light)",
+    },
+    {
+      emoji: "🦄",
+      name: "The Bad B*tch Coven",
+      price: "$66 a month, cancel anytime",
+      body: `Every transit read through your own houses, a live coven circle with me every month and a coven of baddies cheering you on. Your ${name} year, every single week.`,
+      href: "/baddie-coven",
+      cta: "join the coven",
+      bg: "var(--lav)",
+    },
+  ];
+}
+
+/** The three theme buttons, the same reports on every sign page. */
+export const THEME_OFFERS: Record<"money" | "love" | "style", SignTheme["offer"]> = {
+  money: { label: "read your money in your chart · $111", href: "/reports/rich-btch-rising" },
+  love: { label: "your desire + magnetism chapter · $111", href: "/reports/bad-btch-report" },
+  style: { label: "get your style report · $111", href: "/reports#style-report" },
+};
+
+export function signList(name: string) {
+  return {
+    title: `join the ${name.toLowerCase()} list.`,
+    body: `Every big ${name} date of 2027 in your inbox before it happens, what it means for YOUR ${name} placement, and first look at anything I make just for you. Pop in your birth details so I know which ${name} you are, babe.`,
+  };
+}
+
+/** Blog posts worth reading from each sign page, shown only once live (season guides auto-publish). */
+export const SIGN_READING: Record<string, string[]> = {
+  aries: ["saturn-neptune-direct-aries-2026"],
+  taurus: ["full-moon-in-taurus-2026"],
+  gemini: [],
+  cancer: [],
+  leo: ["leo-season-2026"],
+  virgo: [],
+  libra: ["libra-season-2026"],
+  scorpio: ["scorpio-season-2026", "mercury-retrograde-scorpio-2026"],
+  sagittarius: ["sagittarius-season-2026"],
+  capricorn: ["capricorn-season-2026"],
+  aquarius: ["aquarius-season-2027", "full-moon-in-aquarius-2026"],
+  pisces: [],
+};
+/** Read by every sign: the placements the page talks about. */
+export const SIGN_READING_ALL = ["big-three-sun-moon-rising", "venus-sign-and-how-you-love"];

@@ -1,0 +1,126 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const GEMINI: SignPageData = {
+  slug: "gemini",
+  name: "Gemini",
+  plural: "Geminis",
+  glyph: "♊",
+  seo: "Uranus in Gemini all year and the New Moon in Gemini on the 4th of June",
+  search: "Uranus in Gemini all year, the New Moon in Gemini on 4 June and Mercury retrograde from 10 June",
+  hero: {
+    kicker: "♊ 💬 for every gemini placement",
+    title: "hiii gemini",
+    pink: "baddie.",
+    body: "Gemini Sun, Gemini Moon, Gemini rising or Gemini Venus, this is YOUR page, babeeee. You were built to talk, write, connect and know everyone, and with Uranus in your sign for the first time since the 1940s, 2027 is the year your ideas get louder, stranger and a lot more profitable.",
+  },
+  heroDates: [
+    { emoji: "⚡", name: "Uranus in Gemini", when: "all of 2027, into 2032" },
+    { emoji: "🌑", name: "New Moon in Gemini", when: "4th of June 2027" },
+    { emoji: "💖", name: "Venus in Gemini", when: "8th of June to 2nd of July" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Gemini Sun",
+      line: "two ideas a minute, all of them good.",
+      body: "Your Sun is the whole point of you, and in Gemini it wants to learn, talk, write and connect people who should know each other. You're happiest with a full calendar, a full group chat and at least three projects on the go.",
+      best: "Witty, curious, fast, the funniest person at the table.",
+      watch: "Talking about the plan so much that you never actually start it.",
+    },
+    {
+      emoji: "🌙",
+      name: "Gemini Moon",
+      line: "you feel things by talking them through.",
+      body: "Your Moon is what you need to feel okay, and a Gemini Moon needs conversation, variety and someone to process it all with. You work out how you feel by saying it out loud, so voice notes and long chats are self-care for you.",
+      best: "Light, funny, adaptable, the friend who can cheer anyone up.",
+      watch: "Making a joke of it so you don't have to feel it.",
+    },
+    {
+      emoji: "🌅",
+      name: "Gemini rising",
+      line: "people meet your mind first.",
+      body: "Your rising sign is how the world meets you, and with Gemini rising people meet quick eyes, a quicker mouth and a lot of charm. You come across as young, clever and easy to talk to, which makes you a natural at content, sales and anything with a microphone.",
+      best: "Charming, chatty, instantly likeable, impossible to bore.",
+      watch: "Being so easy to talk to that nobody realises how much you're carrying.",
+    },
+    {
+      emoji: "💖",
+      name: "Gemini Venus",
+      line: "flirt with my brain first.",
+      body: "Venus is your taste, your love style and how you attract money, and in Gemini she falls for banter, curiosity and the person who texts back properly. You make money through words, ideas and connections, so your network is literally your net worth.",
+      best: "Playful, flirty, endlessly interesting to be with.",
+      watch: "Keeping your options open so long that nothing gets to go deep.",
+    },
+  ],
+  dates: [
+    { date: "8th of February", emoji: "⚡", title: "Uranus turns direct in Gemini", body: "At 1°40' Gemini. The changes that stalled over winter start moving again, fast." },
+    { date: "21st of May", emoji: "💬", title: "Gemini season begins", body: "The Sun moves into Gemini, your birthday month and your solar return, so book the party and invite everyone." },
+    { date: "4th of June", emoji: "🌑", title: "New Moon in Gemini", body: "At 13°58' Gemini, your fresh start of the year. Start the podcast, the newsletter or the course you keep talking about." },
+    { date: "8th of June", emoji: "💖", title: "Venus moves into Gemini", body: "Until the 2nd of July. Flirting, networking and selling all feel easier, so put yourself in rooms with new people." },
+    { date: "10th of June", emoji: "🔁", title: "Mercury retrograde", body: "Mercury, your ruling planet, turns retrograde at 6°21' Cancer and backs into Gemini, turning direct at 27°28' Gemini on the 4th of July. Edit, rewrite and reconnect rather than launch." },
+    { date: "15th of September", emoji: "⚡", title: "Uranus turns retrograde in Gemini", body: "At 9°57' Gemini, until February 2028. Time to integrate everything that changed this year." },
+    { date: "13th of December", emoji: "🌕", title: "Full Moon in Gemini", body: "At 21°24' Gemini, the big reveal. What you started in June is ready to be seen, finished or shouted about." },
+  ],
+  feature: {
+    kicker: "⚡ all of 2027",
+    title: "uranus in",
+    pink: "gemini.",
+    body: [
+      "Uranus is the planet of freedom, surprise and the future, and it's in Gemini from 2026 into 2032, the first time since the 1940s. It moves from about 1° to 10° Gemini this year.",
+      "For Geminis, Uranus wakes up your voice, your ideas and how you show up. Expect sudden opportunities, new tech, a new way of earning and a version of you that's done editing herself to make other people comfortable.",
+      "You feel it most if you have a planet or your rising sign between 0° and 10° Gemini, or the same degrees of Virgo, Sagittarius or Pisces. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "all of 2027, into 2032" },
+      { k: "where", v: "about 1° to 10° Gemini" },
+      { k: "last time", v: "the 1940s" },
+      { k: "feel it most", v: "placements from 0° to 10° Gemini" },
+    ],
+    cta: "get my uranus dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "gemini money",
+      line: "your ideas are the product.",
+      body: [
+        "Gemini money comes from words and connections: writing, talking, teaching, selling, social media and introducing the right people at the right time. Several income streams suit you far better than one.",
+        "Your money block is usually scattering, giving away your best ideas for free and moving on before they pay. Pick the idea people keep asking you about and charge for it.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "gemini love",
+      line: "be my best friend, then my everything.",
+      body: [
+        "Gemini loves through talking: the late-night chats, the inside jokes, the person who's genuinely interesting to you every day.",
+        "The lesson is letting someone see the side of you that isn't performing or entertaining. Being known is even better than being fun.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "gemini style",
+      line: "never the same look twice.",
+      body: [
+        "Gemini style is playful and mixed up: a print with a print, a vintage find with something brand new, a look that changes with your mood.",
+        "Your Venus, rising and Moon decide what KIND of Gemini energy you wear, so two Geminis can look completely different and both look like the most interesting person in the room.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("gemini", "Gemini", "A deep healing session built around your Chiron, for the Gemini who can talk about anything except the thing that really hurts."),
+  famous: [
+    { name: "Marilyn Monroe", born: "1st of June 1926" },
+    { name: "Paula Abdul", born: "19th of June 1962" },
+    { name: "Nicole Kidman", born: "20th of June 1967" },
+    { name: "Kylie Minogue", born: "28th of May 1968" },
+    { name: "Naomi Campbell", born: "22nd of May 1970" },
+    { name: "Angelina Jolie", born: "4th of June 1975" },
+    { name: "Natalie Portman", born: "9th of June 1981" },
+  ],
+  affirmation: "My voice is my magic, and my ideas are worth paying for.",
+  list: signList("Gemini"),
+};

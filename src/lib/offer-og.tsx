@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 import { OFFERS, type OfferSlug } from "@/lib/offers";
+import { signListEntries } from "@/lib/sign-lists";
 
 // The share card for each offer page, so a link to the Retreat or Rich B*tch Rising doesn't look
 // identical to every other MY SZN link on Instagram and WhatsApp. Each route's opengraph-image.tsx
@@ -20,7 +21,7 @@ const PALETTE: Record<OfferSlug | "reports", { bg: string; ink: string; accent: 
   book: { bg: "#E8DFFE", ink: "#1a1a1a", accent: "#FF2D87", kicker: "out now on amazon", tagline: "becoming her, in print" },
   "money-workshop": { bg: "#1a1a1a", ink: "#ffffff", accent: "#FF2D87", kicker: "free live workshop, sun 15 nov, 6pm uk", tagline: "your money era starts sunday" },
   "sag-workshop": { bg: "#FF2D87", ink: "#1a1a1a", accent: "#ffffff", kicker: "free live workshop, sun 6 dec", tagline: "calling all sagi baddies" },
-  "leo-list": { bg: "#1a1a1a", ink: "#ffffff", accent: "#FF2D87", kicker: "for every leo placement", tagline: "the leo page, babe" },
+  ...signListEntries((sign, info) => ({ bg: "#1a1a1a", ink: "#ffffff", accent: "#FF2D87", kicker: `for every ${sign} placement`, tagline: `the ${info.name.toLowerCase()} page, babe` })),
   reports: { bg: "#C8B4F8", ink: "#1a1a1a", accent: "#FF2D87", kicker: "personalised astrology reports", tagline: "your chart, in writing" },
 };
 

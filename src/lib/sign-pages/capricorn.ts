@@ -1,0 +1,126 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const CAPRICORN: SignPageData = {
+  slug: "capricorn",
+  name: "Capricorn",
+  plural: "Caps",
+  glyph: "♑",
+  seo: "the New Moon in Capricorn on the 7th of January, the lunar eclipse in Capricorn on the 18th of July and Mars and Venus moving into Capricorn on the 25th of November",
+  search: "the New Moon in Capricorn on 7 January, the Capricorn eclipse on 18 July and Mars and Venus in Capricorn from 25 November",
+  hero: {
+    kicker: "♑ 🏔️ for every capricorn placement",
+    title: "hiii cap",
+    pink: "baddie.",
+    body: "Capricorn Sun, Moon, rising or Venus, this is YOUR page, babeeee. You were built for success, status and building something that outlives you, and 2027 opens with a New Moon in your sign, peaks with a Capricorn eclipse in July and ends with Mars and Venus in your sign, so it's a big year for the CEO in you.",
+  },
+  heroDates: [
+    { emoji: "🌑", name: "New Moon in Capricorn", when: "7th of January 2027" },
+    { emoji: "🌘", name: "Lunar eclipse in Capricorn", when: "18th of July 2027" },
+    { emoji: "🔥", name: "Mars + Venus in Capricorn", when: "from the 25th of November" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Capricorn Sun",
+      line: "the boss, obviously.",
+      body: "Your Sun is the whole point of you, and in Capricorn it wants success, respect and a life you built yourself. You're ambitious, disciplined and funnier than anyone expects, and you get better, richer and hotter with age.",
+      best: "Driven, dependable, dry-witted, the woman who actually gets it done.",
+      watch: "Working so hard on the future that you forget to enjoy the life you've already built.",
+    },
+    {
+      emoji: "🌙",
+      name: "Capricorn Moon",
+      line: "you feel safe when you're in control.",
+      body: "Your Moon is what you need to feel okay, and a Capricorn Moon needs structure, achievement and people who are reliable. You learned to be the responsible one early, and you feel safest when you've got a plan and money in the bank.",
+      best: "Steady, loyal, the rock everyone leans on.",
+      watch: "Handling everything on your own because asking for help feels like failing.",
+    },
+    {
+      emoji: "🌅",
+      name: "Capricorn rising",
+      line: "you look like you run the place.",
+      body: "Your rising sign is how the world meets you, and with Capricorn rising people meet authority, composure and great bone structure. You come across as competent and a little serious, so people trust you with big responsibility and big money.",
+      best: "Classic elegance, natural authority and instant respect.",
+      watch: "Looking so together that nobody realises you could use a hug.",
+    },
+    {
+      emoji: "💖",
+      name: "Capricorn Venus",
+      line: "love that's built to last.",
+      body: "Venus is your taste, your love style and how you attract money, and in Capricorn she wants commitment, loyalty and a partner with ambition. You attract money through status, expertise and long-term thinking, and you have very expensive taste.",
+      best: "Loyal, classy, the partner who shows love by building a life together.",
+      watch: "Treating love like a project to manage instead of something to feel.",
+    },
+  ],
+  dates: [
+    { date: "21st of December 2026", emoji: "🏔️", title: "Capricorn season begins", body: "The Sun moves into Capricorn on the solstice, your birthday month and your solar return." },
+    { date: "7th of January", emoji: "🌑", title: "New Moon in Capricorn", body: "At 17°18' Capricorn, your fresh start of the year. Set the 2027 goal with a number and a deadline on it." },
+    { date: "3rd of February", emoji: "💖", title: "Venus moves into Capricorn", body: "Until the 1st of March. A great window to ask for the raise, negotiate the deal and treat yourself to something classic." },
+    { date: "18th of July", emoji: "🌘", title: "Lunar eclipse in Capricorn", body: "At 25°48' Capricorn, a soft penumbral eclipse. A turning point in your career and the balance between work and home, more below.", big: true },
+    { date: "26th of July", emoji: "🍀", title: "Jupiter moves into Virgo", body: "Into your fellow earth sign until the 24th of August 2028. For Cap Suns and risings that's your 9th house of travel, study and big opportunities." },
+    { date: "25th of November", emoji: "🔥", title: "Mars and Venus move into Capricorn", body: "On the same day. Mars brings the drive and Venus brings the magnetism and the money, right before your birthday." },
+    { date: "27th of December", emoji: "🌑", title: "New Moon in Capricorn", body: "At 5°50' Capricorn, with Mars and Venus in your sign. Set the goal for 2028, and make it a big one." },
+  ],
+  feature: {
+    kicker: "🌘 18th of july 2027",
+    title: "the capricorn",
+    pink: "eclipse.",
+    body: [
+      "On the 18th of July 2027 the Full Moon in Capricorn is a penumbral lunar eclipse. A penumbral eclipse is a soft one, you won't see much of a shadow, but you'll feel it in your career and your relationships.",
+      "An eclipse is a Full Moon sitting on the Moon's nodes, which is why it hits harder than a normal one: endings and turning points that stick. For Caps it brings a career chapter to a close, so you can choose the next one on purpose, with more room for love, rest and the people at home.",
+      "You feel it most if you have a planet or your rising sign between about 20° and 30° Capricorn, or the same degrees of Cancer, Aries or Libra. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "Sunday 18th of July 2027, 11:44am Eastern" },
+      { k: "where", v: "25°48' Capricorn" },
+      { k: "type", v: "penumbral lunar eclipse" },
+      { k: "feel it most", v: "placements around 20° to 30° Capricorn" },
+    ],
+    cta: "get the eclipse first",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "cap money",
+      line: "you were built to be wealthy.",
+      body: [
+        "Capricorn money comes from building: businesses, careers, property, expertise and reputation. You're a natural CEO, and your money grows best slowly and steadily, then very suddenly.",
+        "Your money block is usually overworking, believing you have to suffer for every dollar. The richest version of you delegates, rests and lets money work as hard as you do.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "cap love",
+      line: "loyal, serious, for life.",
+      body: [
+        "Capricorn loves with commitment and actions: building a home, planning the future and showing up every single day. You need someone ambitious who respects your goals.",
+        "The lesson is softness. Let someone see the tender side of you that you usually keep locked up.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "cap style",
+      line: "timeless, expensive, powerful.",
+      body: [
+        "Capricorn style is classic and sharp: a perfect coat, beautiful tailoring, quality leather and pieces that look better every year.",
+        "Your Venus, rising and Moon decide what KIND of Capricorn power you wear, so two Caps can dress completely differently and both look like the boss.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("capricorn", "Capricorn", "A deep healing session built around your Chiron, for the Cap who carries everything and is ready to finally put the oldest weight down."),
+  famous: [
+    { name: "Marlene Dietrich", born: "27th of December 1901" },
+    { name: "Diane Keaton", born: "5th of January 1946" },
+    { name: "Dolly Parton", born: "19th of January 1946" },
+    { name: "Michelle Obama", born: "17th of January 1964" },
+    { name: "Kate Moss", born: "16th of January 1974" },
+    { name: "Zooey Deschanel", born: "17th of January 1980" },
+    { name: "Catherine, Princess of Wales", born: "9th of January 1982" },
+  ],
+  affirmation: "I let my success feel good, and I let myself rest inside it.",
+  list: signList("Capricorn"),
+};

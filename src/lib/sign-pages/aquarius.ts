@@ -1,0 +1,125 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const AQUARIUS: SignPageData = {
+  slug: "aquarius",
+  name: "Aquarius",
+  plural: "Aquarians",
+  glyph: "♒",
+  seo: "the annular solar eclipse in Aquarius on the 6th of February, Pluto in Aquarius and the lunar eclipse in Aquarius on the 17th of August",
+  search: "the ring of fire eclipse in Aquarius on 6 February, Pluto in Aquarius all year and the 17 August lunar eclipse",
+  hero: {
+    kicker: "♒ 🛸 for every aquarius placement",
+    title: "hiii aquarius",
+    pink: "baddie.",
+    body: "Aquarius Sun, Moon, rising or Venus, this is YOUR page, babeeee. You were built to be original, free and a few years ahead of everybody else, and 2027 gives you a ring of fire eclipse in your own sign during Aquarius season, with Pluto in your sign all year, so it's a VERY big year for reinventing yourself.",
+  },
+  heroDates: [
+    { emoji: "💍", name: "Solar eclipse in Aquarius", when: "6th of February 2027" },
+    { emoji: "🌋", name: "Pluto in Aquarius", when: "all of 2027, into 2043" },
+    { emoji: "🌘", name: "Lunar eclipse in Aquarius", when: "17th of August 2027" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Aquarius Sun",
+      line: "the original. accept no copies.",
+      body: "Your Sun is the whole point of you, and in Aquarius it wants freedom, ideas and a better world. You think differently, you see the future early and you'd rather be weird and free than normal and bored.",
+      best: "Visionary, loyal to your friends, brilliant, a true one-off.",
+      watch: "Keeping everyone at arm's length because closeness feels like losing your freedom.",
+    },
+    {
+      emoji: "🌙",
+      name: "Aquarius Moon",
+      line: "you feel safe with space and friends.",
+      body: "Your Moon is what you need to feel okay, and an Aquarius Moon needs independence, friendship and room to think. You process feelings in your head first, and you feel safest with people who don't need you to be anyone else.",
+      best: "Accepting, open-minded, the friend who never judges.",
+      watch: "Explaining your feelings so logically that you never actually feel them.",
+    },
+    {
+      emoji: "🌅",
+      name: "Aquarius rising",
+      line: "people clock you as different, instantly.",
+      body: "Your rising sign is how the world meets you, and with Aquarius rising people meet someone cool, interesting and slightly unexpected. You come across as original and friendly, which makes you brilliant at tech, community, social media and anything new.",
+      best: "Unique style, approachable cool and a mind people want to pick.",
+      watch: "Seeming so independent that nobody thinks to check in on you.",
+    },
+    {
+      emoji: "💖",
+      name: "Aquarius Venus",
+      line: "be my best friend first.",
+      body: "Venus is your taste, your love style and how you attract money, and in Aquarius she wants friendship, freedom and a partner who's genuinely interesting. You attract money through innovation, community, tech and ideas ahead of their time.",
+      best: "Loyal, fun, refreshingly honest, a total original in love.",
+      watch: "Going cold the moment things start to feel too close.",
+    },
+  ],
+  dates: [
+    { date: "20th of January", emoji: "🛸", title: "Aquarius season begins", body: "The Sun moves into Aquarius, your birthday month and your solar return, with an eclipse in your sign two weeks later." },
+    { date: "6th of February", emoji: "💍", title: "Annular solar eclipse in Aquarius", body: "At 17°37' Aquarius, a ring of fire eclipse in your own sign. The biggest Aquarius moment of the year, more below.", big: true },
+    { date: "1st of March", emoji: "💖", title: "Venus moves into Aquarius", body: "Until the 26th of March. Your magnetism, your friendships and your love life all get a lift." },
+    { date: "3rd of March", emoji: "🔁", title: "Mercury turns direct in Aquarius", body: "At 20°55' Aquarius, after a retrograde that started on the 9th of February. Plans that stalled after the eclipse start moving again." },
+    { date: "8th of May", emoji: "🌋", title: "Pluto turns retrograde in Aquarius", body: "At 7°10' Aquarius, until the 17th of October. A five-month inside job on power, identity and who you're becoming." },
+    { date: "17th of August", emoji: "🌘", title: "Lunar eclipse in Aquarius", body: "At 24°11' Aquarius, a soft penumbral eclipse during Leo season. Something you started in February comes full circle." },
+  ],
+  feature: {
+    kicker: "💍 6th of february 2027",
+    title: "the aquarius",
+    pink: "eclipse.",
+    body: [
+      "On the 6th of February 2027 the New Moon in Aquarius is an annular solar eclipse, a ring of fire, right in the middle of Aquarius season. The Moon covers the middle of the Sun and leaves a bright ring around the edge.",
+      "An eclipse is a New Moon sitting on the Moon's nodes, which is why it hits harder than a normal one: things start fast, and they tend to stick. For Aquarians it's a fresh start in how you show up, who you are and the life you want, with Pluto in your sign adding real power to the reinvention.",
+      "You feel it most if you have a planet or your rising sign between about 12° and 22° Aquarius, or the same degrees of Taurus, Leo or Scorpio. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "Saturday 6th of February 2027, 10:56am Eastern" },
+      { k: "where", v: "17°37' Aquarius" },
+      { k: "type", v: "annular solar eclipse" },
+      { k: "feel it most", v: "placements around 12° to 22° Aquarius" },
+    ],
+    cta: "get the eclipse first",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "aquarius money",
+      line: "you get paid for being ahead of your time.",
+      body: [
+        "Aquarius money comes from innovation, tech, community and ideas nobody else has had yet. You're brilliant at online business, building audiences and anything that brings people together around a cause.",
+        "Your money block is usually feeling weird about wanting money at all, like caring about it makes you less principled. Money in your hands goes to the things you believe in, so let yourself have lots of it.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "aquarius love",
+      line: "free together.",
+      body: [
+        "Aquarius loves through friendship, honesty and total acceptance. You need someone who gives you space, gets your mind and loves your weirdness.",
+        "The lesson is letting yourself need someone. Closeness won't take your freedom, the right person adds to it.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "aquarius style",
+      line: "nobody else could wear it.",
+      body: [
+        "Aquarius style is original and a little futuristic: unexpected colour, statement eyewear, vintage mixed with high-tech and a look nobody else would dare.",
+        "Your Venus, rising and Moon decide what KIND of Aquarius originality you wear, so two Aquarians can dress completely differently and both look like the future.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("aquarius", "Aquarius", "A deep healing session built around your Chiron, for the Aquarius who's been the outsider for years and is ready to heal the hurt of not fitting in."),
+  famous: [
+    { name: "Virginia Woolf", born: "25th of January 1882" },
+    { name: "Oprah Winfrey", born: "29th of January 1954" },
+    { name: "Jennifer Aniston", born: "11th of February 1969" },
+    { name: "Shakira", born: "2nd of February 1977" },
+    { name: "Alicia Keys", born: "25th of January 1981" },
+    { name: "Paris Hilton", born: "17th of February 1981" },
+    { name: "Megan Thee Stallion", born: "15th of February 1995" },
+  ],
+  affirmation: "I am the original, and the world is ready for exactly who I am.",
+  list: signList("Aquarius"),
+};

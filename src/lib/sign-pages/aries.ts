@@ -1,0 +1,126 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const ARIES: SignPageData = {
+  slug: "aries",
+  name: "Aries",
+  plural: "Aries babes",
+  glyph: "♈",
+  seo: "Saturn and Neptune in Aries all year and the New Moon in Aries on the 6th of April",
+  search: "Saturn and Neptune in Aries all year, the New Moon in Aries on 6 April and Venus in Aries from 19 April",
+  hero: {
+    kicker: "♈ 🔥 for every aries placement",
+    title: "hiii aries",
+    pink: "baddie.",
+    body: "Aries Sun, Aries Moon, Aries rising or Aries Venus, this is YOUR page, babeeee. You were built to go first, start the thing and win, and with Saturn and Neptune both in your sign for the whole of 2027, this is the year the dream you've been chasing gets real walls, a real roof and your name on the front.",
+  },
+  heroDates: [
+    { emoji: "🪐", name: "Saturn + Neptune in Aries", when: "all of 2027" },
+    { emoji: "🌑", name: "New Moon in Aries", when: "6th of April 2027" },
+    { emoji: "💖", name: "Venus in Aries", when: "19th of April to 14th of May" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Aries Sun",
+      line: "first in, loudest, winning.",
+      body: "Your Sun is the whole point of you, and in Aries it wants to start things, lead things and get there before anybody else has finished thinking about it. You feel most alive with a goal in front of you and somebody slightly in your way.",
+      best: "Brave, honest, fast and the reason anything actually gets started.",
+      watch: "Starting ten things, finishing two, then blaming the other eight for being boring.",
+    },
+    {
+      emoji: "🌙",
+      name: "Aries Moon",
+      line: "you feel it fast and say it faster.",
+      body: "Your Moon is what you need to feel okay, and an Aries Moon needs freedom, movement and the right to be angry without being punished for it. Your feelings come in hot, burn through and are gone by dinner, so you need people who can handle the heat without holding a grudge.",
+      best: "Brave in a crisis, protective, the first to defend the people you love.",
+      watch: "Picking a fight because it feels better than admitting you're hurt.",
+    },
+    {
+      emoji: "🌅",
+      name: "Aries rising",
+      line: "you walk in like you're already late for your next win.",
+      body: "Your rising sign is how the world meets you, and with Aries rising people meet energy: quick, direct, a little intimidating in the best way. You look like someone who gets things done, which means people hand you the hard jobs, so choose the ones that pay you.",
+      best: "Instant confidence, natural leadership, a face that says let's go.",
+      watch: "Coming across as tougher than you feel, so nobody thinks you need looking after.",
+    },
+    {
+      emoji: "💖",
+      name: "Aries Venus",
+      line: "you want the chase, the spark and the win.",
+      body: "Venus is your taste, your love style and how you attract money, and in Aries she falls for people fast, loves a challenge and gets bored the second it's too easy. You make money best when you're backing yourself, pitching first and moving before anyone else has noticed the opening.",
+      best: "Passionate, honest about what you want, irresistible when you go after it.",
+      watch: "Mistaking someone who's unavailable for someone who's exciting.",
+    },
+  ],
+  dates: [
+    { date: "all of 2027", emoji: "🪐", title: "Saturn and Neptune in Aries", body: "Saturn moves from about 8° to almost 28° Aries this year, with Neptune in the early degrees. The dream (Neptune) meets the structure (Saturn), so whatever you build now is built to last." },
+    { date: "20th of March", emoji: "🔥", title: "Aries season begins", body: "The Sun moves into Aries, your birthday month, your solar return and the start of the astrological new year all at once, babe." },
+    { date: "6th of April", emoji: "🌑", title: "New Moon in Aries", body: "At 16°57' Aries, your fresh start of the year. Write the goal, set the date and tell one person who'll hold you to it." },
+    { date: "19th of April", emoji: "💖", title: "Venus moves into Aries", body: "Until the 14th of May. Your magnetism goes up, your patience goes down, and asking for what you want gets a LOT easier." },
+    { date: "9th of July", emoji: "🌫️", title: "Neptune turns retrograde in Aries", body: "At 6°39' Aries, until the 15th of December. A few months to check the dream you're chasing is really yours." },
+    { date: "9th of August", emoji: "🪐", title: "Saturn turns retrograde in Aries", body: "At 27°52' Aries, turning direct at 21°01' Aries on the 23rd of December. Time to review, repair and reinforce what you built in the first half of the year." },
+    { date: "15th of October", emoji: "🌕", title: "Full Moon in Aries", body: "At 21°58' Aries, the big reveal. Whatever you started back in April is ready to be seen, finished or celebrated loudly." },
+  ],
+  feature: {
+    kicker: "🪐 all of 2027",
+    title: "saturn in",
+    pink: "aries.",
+    body: [
+      "Saturn is the planet of structure, commitment and real results, and it's in Aries all year, with Neptune, the planet of dreams, in your sign too. Saturn last came through Aries between 1996 and 1999, so this is a once-in-thirty-years build.",
+      "For Aries, Saturn asks you to pick ONE big thing and finish it. The reward is serious: respect, a reputation you earned and the kind of confidence that doesn't need anybody's applause.",
+      "You feel it most if you have a planet or your rising sign between about 8° and 28° Aries, or the same degrees of Cancer, Libra or Capricorn. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "all of 2027, into April 2028" },
+      { k: "where", v: "about 8° to 28° Aries" },
+      { k: "with", v: "Neptune in Aries too" },
+      { k: "feel it most", v: "placements from 8° to 28° Aries" },
+    ],
+    cta: "get my saturn dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "aries money",
+      line: "you get paid for going first.",
+      body: [
+        "Aries money comes from initiative: starting the business, pitching the idea, taking the job nobody else was brave enough to go for. You earn best when you're the boss, or at least nobody's micromanaging you.",
+        "Your money block is usually impatience, giving up on something just before it pays. With Saturn in your sign, the money comes from sticking with it one season longer than feels comfortable.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "aries love",
+      line: "keep up, or keep moving.",
+      body: [
+        "Aries loves loud, fast and honestly, and you need someone with their own fire who can match your energy without trying to put it out.",
+        "The lesson is staying when it gets real. The spark you love at the start can grow into something deeper if you let someone see you soft.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "aries style",
+      line: "dressed to win.",
+      body: [
+        "Aries style is bold and easy to move in: a red lip, a sharp jacket, trainers that can run for the train and still look expensive.",
+        "Your Venus, rising and Moon decide what KIND of Aries energy you wear, so two Aries can look completely different and both look like they're about to win something.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("aries", "Aries", "A deep healing session built around your Chiron, for the Aries who always looks fearless and is ready to stop fighting the old wound on her own."),
+  famous: [
+    { name: "Maya Angelou", born: "4th of April 1928" },
+    { name: "Aretha Franklin", born: "25th of March 1942" },
+    { name: "Diana Ross", born: "26th of March 1944" },
+    { name: "Victoria Beckham", born: "17th of April 1974" },
+    { name: "Reese Witherspoon", born: "22nd of March 1976" },
+    { name: "Lady Gaga", born: "28th of March 1986" },
+    { name: "Emma Watson", born: "15th of April 1990" },
+  ],
+  affirmation: "I go first, I finish what I start, and I let myself win.",
+  list: signList("Aries"),
+};

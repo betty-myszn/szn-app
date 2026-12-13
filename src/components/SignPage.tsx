@@ -1,7 +1,12 @@
 import Link from "next/link";
 import WaitlistForm from "@/components/WaitlistForm";
+import type { Metadata } from "next";
 import type { SignPageData } from "@/lib/sign-pages";
-import type { OfferSlug } from "@/lib/offers";
+import { SIGN_LIST_SIGNS, SIGN_LIST_INFO, type SignListSlug } from "@/lib/sign-lists";
+import { SITE_URL } from "@/lib/site";
+import { BADDIE_SEASON_2027 } from "@/lib/baddie-season-2027";
+import { postBySlug, isLive } from "@/lib/blog";
+import { SIGN_READING, SIGN_READING_ALL } from "@/lib/sign-pages/shared";
 
 // The shared layout for every sign page (/leo first). All the words live in lib/sign-pages.ts.
 // Long copy sits inside <details> cards so the page never turns into a wall of text.
@@ -19,15 +24,72 @@ function Btn({ href, external, children, style }: { href: string; external?: boo
   return <Link href={href} className="no-underline" style={{ ...pill, ...style }}>{children}</Link>;
 }
 
-export default function SignPage({ data, listSlug }: { data: SignPageData; listSlug: OfferSlug }) {
+/** Search-facing wording, shared by the metadata, the h1 and the structured data. */
+function seoTitle(data: SignPageData) {
+  return `${data.name} 2027 Horoscope: Your Big Dates + What They Mean`;
+}
+function seoDescription(data: SignPageData) {
+  return `Your ${data.name} 2027 horoscope: ${data.search}.`;
+}
+
+/** The page's metadata, built from its data so every sign page is titled the same way. */
+export function signPageMetadata(data: SignPageData): Metadata {
+  const title = seoTitle(data);
+  const description = seoDescription(data);
+  const url = `/${data.slug}`;
+  return {
+    title,
+    description,
+    keywords: [`${data.name} 2027 horoscope`, `${data.name} horoscope 2027`, `${data.name} 2027`, `${data.name} rising`, `${data.name} moon`, `${data.name} sun`, `${data.name} venus`],
+    alternates: { canonical: url },
+    openGraph: { title: `${data.name} 2027 horoscope ${data.glyph}`, description, url, type: "article", images: [{ url: `${url}/opengraph-image`, width: 1200, height: 630, alt: `${data.name} 2027 horoscope on MY SZN` }] },
+    twitter: { card: "summary_large_image", title: `${data.name} 2027 horoscope ${data.glyph}`, description },
+  };
+}
+
+export default function SignPage({ data }: { data: SignPageData }) {
   const lower = data.name.toLowerCase();
+  const listSlug = `${data.slug}-list` as SignListSlug;
+  const url = `${SITE_URL}/${data.slug}`;
+  // Live posts only: season guides are written ahead and publish at the Sun's ingress, and the
+  // route revalidates hourly so a guide appears here the day it goes live.
+  const reading = [...(SIGN_READING[data.slug] ?? []), ...SIGN_READING_ALL]
+    .map((slug) => postBySlug(slug))
+    .filter((p): p is NonNullable<typeof p> => !!p && isLive(p));
+  // Breadcrumbs give Google the trail; the Article block tells it this is writing about the sign's
+  // 2027, dated so "2027 horoscope" searches see it's current.
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+          { "@type": "ListItem", position: 2, name: `${data.name} 2027 Horoscope`, item: url },
+        ],
+      },
+      {
+        "@type": "Article",
+        headline: seoTitle(data),
+        description: seoDescription(data),
+        url,
+        image: `${url}/opengraph-image`,
+        datePublished: "2026-12-13",
+        dateModified: "2026-12-13",
+        about: { "@type": "Thing", name: `${data.name} (astrology)` },
+        author: { "@type": "Organization", name: "MY SZN", url: SITE_URL },
+        publisher: { "@type": "Organization", name: "MY SZN", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.png` } },
+      },
+    ],
+  };
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* Hero */}
       <section className="px-5 md:px-8 py-16 md:py-24" style={{ background: "var(--dark)", color: "#fff" }}>
         <div className="max-w-4xl mx-auto">
-          <div style={{ ...tag, color: "var(--pink)" }}>{data.hero.kicker}</div>
           <h1 style={{ fontFamily: pp, fontSize: "clamp(44px, 9vw, 96px)", fontWeight: 800, letterSpacing: "-2px", lineHeight: 0.95, margin: 0 }}>
+            <span style={{ ...tag, display: "block", fontFamily: "inherit", letterSpacing: "0.16em", lineHeight: 1.4, color: "var(--pink)" }}>{data.glyph} {lower} 2027 horoscope · {data.hero.kicker.replace(/^\S+\s+\S+\s+/, "")}</span>
             {data.hero.title} <span className="pk">{data.hero.pink}</span>
           </h1>
           <p style={{ fontSize: "clamp(17px, 2.4vw, 21px)", lineHeight: 1.6, fontWeight: 600, marginTop: 22, maxWidth: 720 }}>{data.hero.body}</p>
@@ -50,7 +112,7 @@ export default function SignPage({ data, listSlug }: { data: SignPageData; listS
       <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink)", borderBottom: "var(--border)" }}>
         <div className="max-w-5xl mx-auto">
           <div style={{ ...tag, color: "var(--dark)" }}>{data.glyph} which {lower} are you</div>
-          <h2 style={{ ...h2, color: "var(--dark)" }}>your {lower} placement.</h2>
+          <h2 style={{ ...h2, color: "var(--dark)" }}>{lower} sun, moon, rising + venus.</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {data.placements.map((p) => (
               <details key={p.name} style={{ ...card, padding: "18px 22px" }}>
@@ -74,11 +136,11 @@ export default function SignPage({ data, listSlug }: { data: SignPageData; listS
       <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "#fff", borderBottom: "var(--border)" }}>
         <div className="max-w-4xl mx-auto">
           <div style={{ ...tag, color: "var(--dark)" }}>🗓️ your {lower} year</div>
-          <h2 style={{ ...h2, color: "var(--dark)" }}>every big {lower} date of <span className="pk">2027.</span></h2>
+          <h2 style={{ ...h2, color: "var(--dark)" }}>your {lower} 2027 horoscope: <span className="pk">every big date.</span></h2>
           <p style={{ fontSize: 15, lineHeight: 1.55, fontWeight: 600, marginBottom: 22 }}>All dates in US Eastern time.</p>
           <div className="grid gap-3">
             {data.dates.map((d) => (
-              <div key={d.title} style={{ ...card, background: d.big ? "var(--dark)" : "#fff", color: d.big ? "#fff" : "var(--dark)" }} className="md:flex md:gap-5">
+              <div key={d.date + d.title} style={{ ...card, background: d.big ? "var(--dark)" : "#fff", color: d.big ? "#fff" : "var(--dark)" }} className="md:flex md:gap-5">
                 <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, minWidth: 150, color: d.big ? "var(--pink)" : "var(--dark)", marginBottom: 4 }}>{d.date}</div>
                 <div>
                   <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 17, marginBottom: 4 }}>{d.emoji} {d.title}</div>
@@ -86,6 +148,26 @@ export default function SignPage({ data, listSlug }: { data: SignPageData; listS
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* The 2027 report: the natural upsell from a 2027 horoscope */}
+      <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink)", borderBottom: "var(--border)" }}>
+        <div className="max-w-4xl mx-auto">
+          <div style={{ ...tag, color: "var(--dark)" }}>🪐 your baddie season: 2027</div>
+          <h2 style={{ ...h2, color: "var(--dark)" }}>these are every {lower}&apos;s dates. your report has YOURS.</h2>
+          <p style={{ fontSize: 17, lineHeight: 1.6, fontWeight: 600, color: "var(--dark)", maxWidth: 720, margin: "0 0 18px" }}>
+            This page reads 2027 for everyone with {data.name} in her chart. Your personalised 2027 report reads it from YOUR whole birth chart and your Human Design, so you know exactly which months are your money months, your love months and your rest months, plus the power dates that are only yours.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" style={{ marginBottom: 22, maxWidth: 720 }}>
+            {["your 12-month astrology forecast", "your personal 2027 power dates", "your manifestation blueprint", "in your inbox within 48 hours"].map((x) => (
+              <div key={x} style={{ background: "#fff", border: "var(--border)", borderRadius: 12, padding: "10px 14px", fontSize: 15, fontWeight: 700, color: "var(--dark)" }}>✨ {x}</div>
+            ))}
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Btn href={BADDIE_SEASON_2027.report.buyUrl} external style={{ background: "var(--dark)", color: "#fff" }}>get my 2027 report · ${BADDIE_SEASON_2027.report.priceUsd}</Btn>
+            <Btn href={BADDIE_SEASON_2027.href} style={{ background: "#fff", color: "var(--dark)", border: "var(--border)" }}>see what&apos;s inside</Btn>
           </div>
         </div>
       </section>
@@ -107,7 +189,7 @@ export default function SignPage({ data, listSlug }: { data: SignPageData; listS
             <p key={b.slice(0, 24)} style={{ fontSize: 17, lineHeight: 1.65, fontWeight: 500, margin: "0 0 14px", maxWidth: 760 }}>{b}</p>
           ))}
           <div className="flex flex-wrap gap-3" style={{ marginTop: 18 }}>
-            <a href="#list" className="btn-pink no-underline" style={{ ...pill, color: "var(--dark)" }}>get the eclipse first</a>
+            <a href="#list" className="btn-pink no-underline" style={{ ...pill, color: "var(--dark)" }}>{data.feature.cta}</a>
             <Btn href="/chart" style={{ border: "2px solid #fff", color: "#fff" }}>check my degrees</Btn>
           </div>
         </div>
@@ -139,7 +221,7 @@ export default function SignPage({ data, listSlug }: { data: SignPageData; listS
       {/* Made for Leos */}
       <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "#fff", borderBottom: "var(--border)" }}>
         <div className="max-w-5xl mx-auto">
-          <div style={{ ...tag, color: "var(--dark)" }}>👑 made for {lower}s</div>
+          <div style={{ ...tag, color: "var(--dark)" }}>{data.glyph} made for {data.plural.toLowerCase()}</div>
           <h2 style={{ ...h2, color: "var(--dark)" }}>your {lower} <span className="pk">era</span>, with me.</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {data.offers.map((o) => {
@@ -163,7 +245,7 @@ export default function SignPage({ data, listSlug }: { data: SignPageData; listS
       {/* Famous Leos + gift guide */}
       <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink-light)", borderBottom: "var(--border)" }}>
         <div className="max-w-4xl mx-auto">
-          <div style={{ ...tag, color: "var(--dark)" }}>🌟 famous {lower}s</div>
+          <div style={{ ...tag, color: "var(--dark)" }}>🌟 famous {data.plural.toLowerCase()} + more to read</div>
           <h2 style={{ ...h2, color: "var(--dark)" }}>you&apos;re in <span className="pk">good company.</span></h2>
           <div className="flex flex-wrap gap-2">
             {data.famous.map((f) => (
@@ -178,10 +260,32 @@ export default function SignPage({ data, listSlug }: { data: SignPageData; listS
               <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 18 }}>🎁 the {lower} gift guide</div>
               <p style={{ fontSize: 15, lineHeight: 1.55, margin: "6px 0 0" }}>What to buy the {data.name} in your life, or yourself, obviously. <span className="pk" style={{ fontWeight: 800 }}>shop it →</span></p>
             </Link>
+            {reading.map((p) => (
+              <Link key={p.slug} href={`/blog/${p.slug}`} className="no-underline" style={{ ...card, display: "block" }}>
+                <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 18 }}>📖 {p.title}</div>
+                <p style={{ fontSize: 15, lineHeight: 1.55, margin: "6px 0 0" }}>On the MY SZN blog. <span className="pk" style={{ fontWeight: 800 }}>read it →</span></p>
+              </Link>
+            ))}
             <Link href={`/seasons/${data.slug}`} className="no-underline" style={{ ...card, display: "block" }}>
               <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 18 }}>{data.glyph} {lower} season</div>
               <p style={{ fontSize: 15, lineHeight: 1.55, margin: "6px 0 0" }}>The themes of {data.name} season for every sign. <span className="pk" style={{ fontWeight: 800 }}>read it →</span></p>
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Every sign's 2027: crawl links between the twelve pages */}
+      <section className="px-5 md:px-8 py-12 md:py-16" style={{ background: "#fff", borderBottom: "var(--border)" }}>
+        <div className="max-w-5xl mx-auto">
+          <div style={{ ...tag, color: "var(--dark)" }}>🔮 every sign</div>
+          <h2 style={{ ...h2, color: "var(--dark)", fontSize: "clamp(26px, 4vw, 36px)" }}>2027 horoscopes for <span className="pk">every sign.</span></h2>
+          <p style={{ fontSize: 15, lineHeight: 1.55, fontWeight: 600, marginBottom: 18 }}>Check your Moon and rising sign too, babe, because they get their own 2027.</p>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
+            {SIGN_LIST_SIGNS.map((s) => (
+              <Link key={s} href={`/${s}`} className="no-underline" style={{ border: "var(--border)", borderRadius: 12, padding: "10px 12px", fontFamily: pp, fontWeight: 800, fontSize: 14, color: s === data.slug ? "#fff" : "var(--dark)", background: s === data.slug ? "var(--dark)" : "#fff" }}>
+                {SIGN_LIST_INFO[s].glyph} {SIGN_LIST_INFO[s].name} 2027
+              </Link>
+            ))}
           </div>
         </div>
       </section>

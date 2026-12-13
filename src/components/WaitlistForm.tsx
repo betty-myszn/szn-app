@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { OFFERS, type OfferSlug } from "@/lib/offers";
+import { signListEntries } from "@/lib/sign-lists";
 import { track, EVENTS } from "@/lib/analytics";
 import BirthDetailsFields, { type BirthDetails } from "@/components/BirthDetailsFields";
 
@@ -56,10 +57,10 @@ const CONFIRM: Record<OfferSlug, { title: string; body: string }> = {
     title: "YESSS, your spot is saved ♐",
     body: "See you on Sunday 6th of December at 3:30pm LA, 5:30pm Mexico City, 6:30pm New York or 11:30pm UK, babe. Your joining link is on its way to your inbox, so find somewhere comfy for the hypnosis, Sag baddie.",
   },
-  "leo-list": {
-    title: "YESSS, you're on the Leo list ♌",
-    body: "Every big Leo date of 2027 lands in your inbox before it happens, babe, starting with the Full Moon in Leo on the 22nd of January, so keep an eye out (and keep being THAT Leo).",
-  },
+  ...signListEntries((_s, info) => ({
+    title: `YESSS, you're on the ${info.name} list ${info.glyph}`,
+    body: `Every big ${info.name} date of 2027 lands in your inbox before it happens, babe, ${info.next}, so keep an eye out.`,
+  })),
 };
 
 /** An application question. Answers are saved together in the signup's one answer field. */

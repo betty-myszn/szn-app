@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { SEASON_SLUGS } from "@/lib/season-pages";
 import { GIFT_SIGNS } from "@/lib/gift-guide";
+import { SIGN_LIST_SIGNS } from "@/lib/sign-lists";
 import { SIGN_SESSIONS } from "@/lib/sign-sessions";
 import { livePosts, populatedCategories } from "@/lib/blog";
 
@@ -53,6 +54,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  // The sign pages (/aries ... /pisces), one per sign, fed by the sign Instagrams.
+  const signPages: MetadataRoute.Sitemap = SIGN_LIST_SIGNS.map((sign) => ({
+    url: `${SITE_URL}/${sign}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   // Category pages sit above individual posts in priority: they target the broader term and they
   // are the parent every post links back up to.
   const blogCategories: MetadataRoute.Sitemap = populatedCategories().map((c) => ({
@@ -71,5 +80,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...core, ...seasons, ...giftGuides, ...blogCategories, ...blogPosts];
+  return [...core, ...signPages, ...seasons, ...giftGuides, ...blogCategories, ...blogPosts];
 }

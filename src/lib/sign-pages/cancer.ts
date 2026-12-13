@@ -1,0 +1,125 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const CANCER: SignPageData = {
+  slug: "cancer",
+  name: "Cancer",
+  plural: "Cancers",
+  glyph: "♋",
+  seo: "the Full Moon in Cancer on the 23rd of December 2026 and the lunar eclipse in Cancer season on the 18th of July",
+  search: "the Full Moon in Cancer on 23 December, the New Moon in Cancer on 3 July and the 18 July eclipse",
+  hero: {
+    kicker: "♋ 🌊 for every cancer placement",
+    title: "hiii cancer",
+    pink: "baddie.",
+    body: "Cancer Sun, Cancer Moon, Cancer rising or Cancer Venus, this is YOUR page, babeeee. You were built to feel everything, create home wherever you go and take care of the people you love like it's an art form, and 2027 is the year you get to be looked after too.",
+  },
+  heroDates: [
+    { emoji: "🌕", name: "Full Moon in Cancer", when: "23rd of December 2026" },
+    { emoji: "🌑", name: "New Moon in Cancer", when: "3rd of July 2027" },
+    { emoji: "🌘", name: "Cancer season eclipse", when: "18th of July 2027" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Cancer Sun",
+      line: "soft shell, iron heart.",
+      body: "Your Sun is the whole point of you, and in Cancer it wants a home, a family (blood or chosen) and work that actually means something. You lead with feeling, and your intuition is usually right before anybody else has noticed anything.",
+      best: "Caring, intuitive, protective, the one everyone calls when it all falls apart.",
+      watch: "Mothering everyone else and secretly resenting that nobody mothers you.",
+    },
+    {
+      emoji: "🌙",
+      name: "Cancer Moon",
+      line: "you feel it all, and that's your power.",
+      body: "Your Moon is what you need to feel okay, and the Moon rules Cancer, so yours is at full strength: deep, tidal and very tuned in. You need a safe nest, people who are gentle with you and time alone to recharge after big feelings.",
+      best: "Endless empathy, a memory for every detail and a gift for making people feel at home.",
+      watch: "Going into your shell and expecting people to know why.",
+    },
+    {
+      emoji: "🌅",
+      name: "Cancer rising",
+      line: "people feel safe the second they meet you.",
+      body: "Your rising sign is how the world meets you, and with Cancer rising people meet warmth, softness and a face they instantly trust. Strangers tell you their life story, which makes you brilliant at anything where people need to feel cared for.",
+      best: "Approachable, nurturing, beautifully emotionally intelligent.",
+      watch: "Absorbing everyone's moods and forgetting which feelings are yours.",
+    },
+    {
+      emoji: "💖",
+      name: "Cancer Venus",
+      line: "love me like family, forever.",
+      body: "Venus is your taste, your love style and how you attract money, and in Cancer she wants emotional safety, loyalty and someone who remembers how you take your tea. You make money best doing work you care about, especially anything with home, food, care or community.",
+      best: "Devoted, romantic, the most thoughtful partner in the zodiac.",
+      watch: "Loving someone's potential and parenting them towards it.",
+    },
+  ],
+  dates: [
+    { date: "23rd of December 2026", emoji: "🌕", title: "Full Moon in Cancer", body: "At 2°13' Cancer, right at Christmas. Big feelings about home and family come up, so let yourself feel them and then choose which traditions are really yours." },
+    { date: "10th of June", emoji: "🔁", title: "Mercury retrograde in Cancer", body: "Mercury turns retrograde at 6°21' Cancer, until the 4th of July. Old family conversations come back round, and this time you can finish them." },
+    { date: "21st of June", emoji: "🦀", title: "Cancer season begins", body: "The Sun moves into Cancer, your birthday month and your solar return, so make your home beautiful and fill it with your people." },
+    { date: "2nd of July", emoji: "💖", title: "Venus moves into Cancer", body: "Until the 27th of July. Romance, home and money all feel softer and easier, so let yourself be spoiled." },
+    { date: "3rd of July", emoji: "🌑", title: "New Moon in Cancer", body: "At 11°57' Cancer, your fresh start of the year. Set an intention for the home, family or body you want." },
+    { date: "18th of July", emoji: "🌘", title: "Lunar eclipse in Capricorn", body: "At 25°48' Capricorn, opposite the Sun in Cancer. A turning point in your relationships and your work-life balance, more below.", big: true },
+  ],
+  feature: {
+    kicker: "🌘 18th of july 2027",
+    title: "the cancer season",
+    pink: "eclipse.",
+    body: [
+      "On the 18th of July 2027 the Full Moon in Capricorn is a penumbral lunar eclipse, sitting right across from the Sun in Cancer. A penumbral eclipse is a soft one, you won't see much of a shadow, but you'll feel it.",
+      "An eclipse is a Full Moon sitting on the Moon's nodes, which is why it hits harder than a normal one. For Cancers it lights up the balance between your private life and your public one: home and career, caring for others and being cared for, what you give and what you get back.",
+      "You feel it most if you have a planet or your rising sign between about 20° and 30° Cancer, or the same degrees of Capricorn, Aries or Libra. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "Sunday 18th of July 2027, 11:44am Eastern" },
+      { k: "where", v: "25°48' Capricorn, opposite Cancer" },
+      { k: "type", v: "penumbral lunar eclipse" },
+      { k: "feel it most", v: "placements around 20° to 30° Cancer" },
+    ],
+    cta: "get the eclipse first",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "cancer money",
+      line: "security first, then serious wealth.",
+      body: [
+        "Cancer money is built on security: savings, property and work that takes care of people. You're a natural with anything to do with home, food, wellbeing, family or community, and you're a far sharper businesswoman than people expect.",
+        "Your money block is usually giving too much for free because charging feels unkind. Charging properly is how you keep caring for people without burning out.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "cancer love",
+      line: "safe, soft and for keeps.",
+      body: [
+        "Cancer loves completely: loyal, protective and deeply romantic. You need someone emotionally available who makes you feel safe enough to come out of your shell.",
+        "The lesson is receiving. Let someone take care of you for once, without keeping score or feeling guilty about it.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "cancer style",
+      line: "soft, romantic, a little bit vintage.",
+      body: [
+        "Cancer style is comfort that looks beautiful: soft knits, romantic details, pearls, pieces with a story and anything you'd feel safe wearing all day.",
+        "Your Venus, rising and Moon decide what KIND of Cancer softness you wear, so two Cancers can dress completely differently and both look like the most lovable person in the room.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("cancer", "Cancer", "A deep healing session built around your Chiron, for the Cancer who heals everybody else and is ready for some of that care to come back to her."),
+  famous: [
+    { name: "Frida Kahlo", born: "6th of July 1907" },
+    { name: "Meryl Streep", born: "22nd of June 1949" },
+    { name: "Princess Diana", born: "1st of July 1961" },
+    { name: "Khloé Kardashian", born: "27th of June 1984" },
+    { name: "Lindsay Lohan", born: "2nd of July 1986" },
+    { name: "Margot Robbie", born: "2nd of July 1990" },
+    { name: "Ariana Grande", born: "26th of June 1993" },
+  ],
+  affirmation: "I am allowed to be cared for as deeply as I care for everyone else.",
+  list: signList("Cancer"),
+};

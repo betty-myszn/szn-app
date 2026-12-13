@@ -1,0 +1,125 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const VIRGO: SignPageData = {
+  slug: "virgo",
+  name: "Virgo",
+  plural: "Virgos",
+  glyph: "♍",
+  seo: "Jupiter moving into Virgo on the 26th of July for the first time since 2016, and the lunar eclipse in Virgo on the 20th of February",
+  search: "the lunar eclipse in Virgo on 20 February and Jupiter moving into Virgo on 26 July for the first time since 2016",
+  hero: {
+    kicker: "♍ 🌿 for every virgo placement",
+    title: "hiii virgo",
+    pink: "baddie.",
+    body: "Virgo Sun, Virgo Moon, Virgo rising or Virgo Venus, this is YOUR page, babeeee. You were built to make everything better, smarter and more beautiful, and on the 26th of July Jupiter, the planet of luck, moves into your sign for the first time since 2016, so 2027 is the year all that hard work finally comes back to you.",
+  },
+  heroDates: [
+    { emoji: "🌘", name: "Lunar eclipse in Virgo", when: "20th of February 2027" },
+    { emoji: "🍀", name: "Jupiter in Virgo", when: "from the 26th of July 2027" },
+    { emoji: "🌑", name: "New Moon in Virgo", when: "31st of August 2027" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Virgo Sun",
+      line: "high standards, higher results.",
+      body: "Your Sun is the whole point of you, and in Virgo it wants to be useful, skilled and really, really good at something. You notice what everyone else misses, and your attention to detail is a gift people would pay a LOT for.",
+      best: "Clever, capable, thoughtful, the one who actually makes things work.",
+      watch: "Editing yourself so much that the world never gets to see the finished thing.",
+    },
+    {
+      emoji: "🌙",
+      name: "Virgo Moon",
+      line: "you feel calm when things are in order.",
+      body: "Your Moon is what you need to feel okay, and a Virgo Moon needs routine, a tidy space and a sense that you're handling it. You show love by doing things for people, and you feel safest when your days have a shape.",
+      best: "Practical care, a calm head in a crisis and real loyalty.",
+      watch: "Worrying about everything so you never have to sit with one big feeling.",
+    },
+    {
+      emoji: "🌅",
+      name: "Virgo rising",
+      line: "polished, precise, iconic.",
+      body: "Your rising sign is how the world meets you, and with Virgo rising people meet someone put-together, clever and very observant. You come across as capable and trustworthy, so people hand you responsibility, and you're brilliant at work that needs real skill.",
+      best: "Clean elegance, sharp wit and instant credibility.",
+      watch: "Looking so in control that nobody offers to help.",
+    },
+    {
+      emoji: "💖",
+      name: "Virgo Venus",
+      line: "love is in the details.",
+      body: "Venus is your taste, your love style and how you attract money, and in Virgo she loves through acts of service, remembering the little things and making life easier for the people she adores. You make money through skill, so the better you get, the more you should charge.",
+      best: "Devoted, thoughtful, brilliant taste in the details.",
+      watch: "Trying to fix a partner instead of choosing one who already fits.",
+    },
+  ],
+  dates: [
+    { date: "10th of January", emoji: "🔁", title: "Mars retrograde in Virgo", body: "Mars turns retrograde at 10°25' Virgo, backing into Leo on the 21st of February and returning to Virgo from the 14th of May to the 15th of July. Redo, rethink and repair before you push forward." },
+    { date: "20th of February", emoji: "🌘", title: "Lunar eclipse in Virgo", body: "At 2°05' Virgo, a soft penumbral eclipse. A turning point in your health, your routines and your work, so let go of a habit that stopped serving you." },
+    { date: "26th of July", emoji: "🍀", title: "Jupiter moves into Virgo", body: "Until the 24th of August 2028. Your luckiest year in twelve years starts here, more below.", big: true },
+    { date: "20th of August", emoji: "💖", title: "Venus moves into Virgo", body: "Until the 13th of September. Your magnetism and your pay rise ask both get a boost, just in time for your birthday." },
+    { date: "23rd of August", emoji: "🌿", title: "Virgo season begins", body: "The Sun moves into Virgo, your birthday month and your solar return, with Jupiter already in your sign. A VERY good birthday, babe." },
+    { date: "31st of August", emoji: "🌑", title: "New Moon in Virgo", body: "At 8°06' Virgo, with Jupiter in your sign. One of your best fresh starts in years, so write the big goal, not the sensible one." },
+  ],
+  feature: {
+    kicker: "🍀 from the 26th of july 2027",
+    title: "jupiter in",
+    pink: "virgo.",
+    body: [
+      "Jupiter is the planet of luck, growth and opportunity, and it spends about a year in each sign. On the 26th of July 2027 it moves into Virgo for the first time since 2016, and stays until the 24th of August 2028.",
+      "For Virgos this is your Jupiter return year: more confidence, more opportunities, more people noticing how good you are, and a real chance to grow your income, your body of work and your life in general. Say yes to the bigger version.",
+      "You feel it most if you have a Virgo Sun or rising, or planets in Virgo, Pisces, Gemini or Sagittarius. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "26th of July 2027 to 24th of August 2028" },
+      { k: "where", v: "Virgo" },
+      { k: "last time", v: "2015 to 2016" },
+      { k: "for virgo", v: "your Jupiter return year" },
+    ],
+    cta: "get my jupiter dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "virgo money",
+      line: "your skill is worth more than you charge.",
+      body: [
+        "Virgo money comes from mastery: being so good at something that people can't do without you. You're brilliant at health, wellness, editing, systems, analysis and any craft that needs a careful eye.",
+        "Your money block is usually perfectionism, waiting until you're more qualified before you raise your prices. With Jupiter in your sign, raise them now.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "virgo love",
+      line: "show me, don't tell me.",
+      body: [
+        "Virgo loves through devotion and small daily kindnesses. You need someone reliable who does what they say, notices the effort you make and lets you be imperfect.",
+        "The lesson is letting love be messy. The right person will love you on the days you didn't get everything done.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "virgo style",
+      line: "perfectly done, never overdone.",
+      body: [
+        "Virgo style is clean and considered: beautiful tailoring, natural fabrics, a capsule wardrobe that all works together and one detail people notice.",
+        "Your Venus, rising and Moon decide what KIND of Virgo polish is yours, so two Virgos can dress completely differently and both look like they have their life together.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("virgo", "Virgo", "A deep healing session built around your Chiron, for the Virgo who's been trying to fix herself for years and is ready to heal instead."),
+  famous: [
+    { name: "Salma Hayek", born: "2nd of September 1966" },
+    { name: "Cameron Diaz", born: "30th of August 1972" },
+    { name: "Pink", born: "8th of September 1979" },
+    { name: "Beyoncé", born: "4th of September 1981" },
+    { name: "Amy Winehouse", born: "14th of September 1983" },
+    { name: "Blake Lively", born: "25th of August 1987" },
+    { name: "Zendaya", born: "1st of September 1996" },
+  ],
+  affirmation: "I am already good enough, and I let myself be lucky.",
+  list: signList("Virgo"),
+};

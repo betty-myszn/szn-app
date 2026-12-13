@@ -1,69 +1,12 @@
-// Sign pages (13 Dec 2026): one page per sign for everyone with that sign anywhere in her chart, fed
-// by a sign Instagram. /leo is the first. To add another sign: write a SignPageData below, add it to
-// SIGN_PAGES and copy app/leo/page.tsx (plus its opengraph-image.tsx) to app/<sign>/.
-//
-// Every date here was worked out with Swiss Ephemeris in US Eastern time (13 Dec 2026). Prices are
-// the live ones on /reports, /baddie-sessions, /chiron-clinic and /baddie-coven on that day.
-// Voice rules: no em dashes, no rhetorical questions, no sentences starting with "And", b*tch always
-// censored, never "quietly", "cosmic", "door" or "sky" shorthand.
-
-export interface SignPlacement {
-  emoji: string;
-  name: string;
-  line: string;
-  body: string;
-  best: string;
-  watch: string;
-}
-
-export interface SignDate {
-  date: string;
-  emoji: string;
-  title: string;
-  body: string;
-  big?: boolean;
-}
-
-export interface SignTheme {
-  emoji: string;
-  title: string;
-  line: string;
-  body: string[];
-  offer: { label: string; href: string; external?: boolean };
-}
-
-export interface SignOffer {
-  emoji: string;
-  name: string;
-  price: string;
-  body: string;
-  href: string;
-  external?: boolean;
-  cta: string;
-  bg: string;
-}
-
-export interface SignPageData {
-  slug: string;
-  name: string;
-  glyph: string;
-  hero: { kicker: string; title: string; pink: string; body: string };
-  heroDates: { emoji: string; name: string; when: string }[];
-  placements: SignPlacement[];
-  dates: SignDate[];
-  feature: { kicker: string; title: string; pink: string; body: string[]; facts: { k: string; v: string }[] };
-  themes: SignTheme[];
-  offers: SignOffer[];
-  famous: { name: string; born: string }[];
-  affirmation: string;
-  list: { title: string; body: string };
-}
-
-const BBR_BUY_URL = "https://buy.stripe.com/cNibJ2dYPbI3bq28WV7kc0P";
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
 
 export const LEO: SignPageData = {
   slug: "leo",
   name: "Leo",
+  plural: "Leos",
+  seo: "the total solar eclipse at 9°55' Leo on the 2nd of August",
+  search: "Jupiter in Leo until 26 July, Mars back in Leo from 21 February and the total solar eclipse in Leo on 2 August",
   glyph: "♌",
   hero: {
     kicker: "♌ 👑 for every leo placement",
@@ -111,7 +54,7 @@ export const LEO: SignPageData = {
     },
   ],
   dates: [
-    { date: "22nd of January", emoji: "🌕", title: "Full Moon in Leo", body: "At 2°41' Leo, the big reveal of the year so far. Whatever you've been building in private wants to be seen, so post it, launch it or say it out loud." },
+    { date: "22nd of January", emoji: "🌕", title: "Full Moon in Leo", body: "At 2°14' Leo, the big reveal of the year so far. Whatever you've been building in private wants to be seen, so post it, launch it or say it out loud." },
     { date: "6th of February", emoji: "🌑", title: "Annular solar eclipse in Aquarius", body: "At 17°37' Aquarius, right across from Leo, so it lands on your relationships and the people you partner with. Expect a fresh start with someone, or a big rethink of who gets front-row seats in your life." },
     { date: "21st of February", emoji: "🔥", title: "Mars moves back into Leo", body: "Mars is retrograde and backs into Leo until the 14th of May, turning direct at 20°55' Leo on the 1st of April. Unfinished creative projects and old fires come back for round two, this time with better aim." },
     { date: "12th of April", emoji: "🍀", title: "Jupiter goes direct in Leo", body: "After four months retrograde, Jupiter turns forward at 17° Leo. Growth that's been happening on the inside starts to show on the outside, so this is a strong window to ask for more money, more visibility and the bigger stage." },
@@ -136,6 +79,7 @@ export const LEO: SignPageData = {
       { k: "type", v: "total solar eclipse" },
       { k: "feel it most", v: "placements around 5° to 15° Leo" },
     ],
+    cta: "get the eclipse first",
   },
   themes: [
     {
@@ -146,7 +90,7 @@ export const LEO: SignPageData = {
         "Leo money is personality money. You earn best when people can see your face, hear your voice and buy into YOU, which is why hiding behind a logo or someone else's brand tends to cap your income.",
         "Your money block is usually needing everyone to approve of the price before you'll charge it. Your chart says set the price for the woman you're becoming, then let the right people be impressed by it.",
       ],
-      offer: { label: "read your money in your chart · $111", href: "/reports/rich-btch-rising" },
+      offer: THEME_OFFERS.money,
     },
     {
       emoji: "💘",
@@ -156,7 +100,7 @@ export const LEO: SignPageData = {
         "Leos love big, loyal and generous, and you need someone who's proud of you in public, remembers the details and doesn't flinch when you take up space.",
         "The lesson is letting yourself be adored without performing for it. The right person loves the version of you that's tired, unglamorous and still the most fun in the room.",
       ],
-      offer: { label: "your desire + magnetism chapter · $111", href: "/reports/bad-btch-report" },
+      offer: THEME_OFFERS.love,
     },
     {
       emoji: "👗",
@@ -166,66 +110,10 @@ export const LEO: SignPageData = {
         "Leo style is drama with a point: big hair, one statement piece, colour that photographs well and anything that makes you stand up straighter.",
         "Your Venus, rising and Moon decide what KIND of Leo glamour is yours, so two Leos can look completely different and both be iconic.",
       ],
-      offer: { label: "get your style report · $111", href: "/reports#style-report" },
+      offer: THEME_OFFERS.style,
     },
   ],
-  offers: [
-    {
-      emoji: "👑",
-      name: "Your Leo Baddie Session",
-      price: "$333 · 90 minutes, 1:1 with Betty",
-      body: "I read your Sun, where Leo sits in your chart and your Human Design, then we go after whatever's stopping you taking up the room you were made for. You leave with a plan to be visible, adored and very well paid for it.",
-      href: "/baddie-sessions/leo",
-      cta: "book your leo session",
-      bg: "var(--dark)",
-    },
-    {
-      emoji: "💜",
-      name: "The Bad B*tch Report",
-      price: "$111 · in your inbox within 48 hours",
-      body: "Nine chapters on who you are when nobody's shrinking you, written for the sign AND house of all fifteen of your placements, so your Leo reads like YOU and nobody else.",
-      href: BBR_BUY_URL,
-      external: true,
-      cta: "get my report",
-      bg: "var(--pink)",
-    },
-    {
-      emoji: "💸",
-      name: "Rich B*tch Rising",
-      price: "$111 · in your inbox within 48 hours",
-      body: "Your second, tenth and eighth houses, your Venus and your Jupiter read together, so you can see exactly how you're built to get PAID.",
-      href: "/reports/rich-btch-rising",
-      cta: "see the money report",
-      bg: "var(--lav)",
-    },
-    {
-      emoji: "👗",
-      name: "The Baddie Style Report",
-      price: "$111",
-      body: "Your colours, shapes and key outfits from your Venus, rising and Moon, then I go shopping for her, so you dress like the Leo you really are.",
-      href: "/reports#style-report",
-      cta: "see the style report",
-      bg: "#fff",
-    },
-    {
-      emoji: "🩹",
-      name: "The Chiron Clinic",
-      price: "$333 · 2 hours, 1:1 on Zoom",
-      body: "A deep healing session built around your Chiron, for the Leo who's tired of shining for everyone else while the old wound runs the show behind the scenes.",
-      href: "/chiron-clinic",
-      cta: "see the chiron clinic",
-      bg: "var(--pink-light)",
-    },
-    {
-      emoji: "🦄",
-      name: "The Bad B*tch Coven",
-      price: "$66 a month, cancel anytime",
-      body: "Every transit read through your own houses, a live coven circle with me every month and a coven of baddies cheering you on. Your Leo year, every single week.",
-      href: "/baddie-coven",
-      cta: "join the coven",
-      bg: "var(--lav)",
-    },
-  ],
+  offers: signOffers("leo", "Leo", "A deep healing session built around your Chiron, for the Leo who's tired of shining for everyone else while the old wound runs the show behind the scenes."),
   famous: [
     { name: "Coco Chanel", born: "19th of August 1883" },
     { name: "Madonna", born: "16th of August 1958" },
@@ -236,10 +124,5 @@ export const LEO: SignPageData = {
     { name: "Kylie Jenner", born: "10th of August 1997" },
   ],
   affirmation: "I was made to be seen, and I let myself be adored, admired and paid for it.",
-  list: {
-    title: "join the leo list.",
-    body: "Every big Leo date of 2027 in your inbox before it happens, what it means for YOUR Leo placement, and first look at anything I make just for Leos. Pop in your birth details so I know which Leo you are, babe.",
-  },
+  list: signList("Leo"),
 };
-
-export const SIGN_PAGES: Record<string, SignPageData> = { leo: LEO };

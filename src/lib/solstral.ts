@@ -1,3 +1,4 @@
+import { signListEntries } from "@/lib/sign-lists";
 // Server-only. Mirrors MY SZN people into the Solstral CRM (app.solstral.com) alongside Brevo:
 // every free signup, trial signup and Stripe checkout becomes one Solstral contact (matched by
 // email, never duplicated), filed on a list per kind, and every purchase lands on her timeline as
@@ -35,7 +36,7 @@ export const SOLSTRAL_WAITLIST_LISTS: Record<string, string> = {
   book: "MY SZN Book waitlist",
   "money-workshop": "💸 Free Money Workshop 15 Nov",
   "sag-workshop": "♐ Free Sag SZN Workshop 6 Dec",
-  "leo-list": "♌ Leo list",
+  ...signListEntries((_s, info) => `${info.glyph} ${info.name} list`),
 };
 
 export type SolstralResult = { ok: true; recordId: string } | { ok: false; error: string };

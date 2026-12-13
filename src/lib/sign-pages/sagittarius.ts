@@ -1,0 +1,126 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const SAGITTARIUS: SignPageData = {
+  slug: "sagittarius",
+  name: "Sagittarius",
+  plural: "Sags",
+  glyph: "♐",
+  seo: "Jupiter, the Sagittarius ruling planet, moving into Virgo (the Sag career house) on the 26th of July, and Mars and Venus in Sagittarius in the autumn",
+  search: "Venus in Sagittarius from 7 January, Jupiter in your career house from 26 July and Mars in Sag from 15 October",
+  hero: {
+    kicker: "♐ 🏹 for every sag placement",
+    title: "hiii sag",
+    pink: "baddie.",
+    body: "Sagittarius Sun, Moon, rising or Venus, this is YOUR page, babeeee. You were built for freedom, adventure, big dreams and saying what everyone else is thinking, and in 2027 Jupiter, your ruling planet, moves into your career house, so this is the year your big dream starts paying you properly.",
+  },
+  heroDates: [
+    { emoji: "💖", name: "Venus in Sagittarius", when: "7th of January to 3rd of February" },
+    { emoji: "🍀", name: "Jupiter in your career house", when: "from the 26th of July 2027" },
+    { emoji: "🔥", name: "Mars in Sagittarius", when: "15th of October to 25th of November" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Sagittarius Sun",
+      line: "big life, bigger dreams.",
+      body: "Your Sun is the whole point of you, and in Sagittarius it wants freedom, adventure, truth and a life that's always growing. You're the optimist of the zodiac, and your faith that things will work out is the reason they usually do.",
+      best: "Funny, generous, honest, wildly adventurous and lucky.",
+      watch: "Running off to the next adventure when the current one gets hard.",
+    },
+    {
+      emoji: "🌙",
+      name: "Sagittarius Moon",
+      line: "you need room to breathe.",
+      body: "Your Moon is what you need to feel okay, and a Sag Moon needs space, movement and something to look forward to. You feel safest with a trip booked, a big idea to chase and people who don't try to fence you in.",
+      best: "Upbeat, resilient, the friend who makes every bad day funny.",
+      watch: "Using jokes and plans to skip right over the feeling underneath.",
+    },
+    {
+      emoji: "🌅",
+      name: "Sagittarius rising",
+      line: "you walk in like it's a party.",
+      body: "Your rising sign is how the world meets you, and with Sag rising people meet warmth, laughter and a free spirit they want to follow. You come across as lucky and fun, which makes you a natural at teaching, travel, content and anything that inspires people.",
+      best: "Big energy, contagious laugh and a real gift for making people believe.",
+      watch: "Saying yes to everything and then feeling trapped by your own calendar.",
+    },
+    {
+      emoji: "💖",
+      name: "Sagittarius Venus",
+      line: "love me, but let me be free.",
+      body: "Venus is your taste, your love style and how you attract money, and in Sagittarius she wants adventure, honesty and a partner who's also a best friend. You attract money through big ideas, teaching, travel and anything you're genuinely excited about.",
+      best: "Fun, generous, honest in love, the best travel partner going.",
+      watch: "Leaving before anyone gets the chance to leave you.",
+    },
+  ],
+  dates: [
+    { date: "7th of January", emoji: "💖", title: "Venus moves into Sagittarius", body: "Until the 3rd of February. A magnetic start to the year for love, fun and money." },
+    { date: "18th of June", emoji: "🌕", title: "Full Moon in Sagittarius", body: "At 27°33' Sagittarius, the big reveal. A dream, a trip or a truth comes to the surface and asks to be acted on." },
+    { date: "26th of July", emoji: "🍀", title: "Jupiter moves into Virgo", body: "Jupiter, your ruling planet, moves into Virgo until the 24th of August 2028. For Sag Suns and risings that's your career house, more below.", big: true },
+    { date: "15th of October", emoji: "🔥", title: "Mars moves into Sagittarius", body: "Until the 25th of November. Your energy, confidence and courage go right up, so start the brave thing." },
+    { date: "1st of November", emoji: "💖", title: "Venus moves into Sagittarius", body: "Until the 25th of November. Venus and Mars in your sign together, so you're very hard to resist." },
+    { date: "22nd of November", emoji: "🏹", title: "Sagittarius season begins", body: "The Sun moves into Sagittarius, your birthday month and your solar return, with Mars and Venus still in your sign." },
+    { date: "27th of November", emoji: "🌑", title: "New Moon in Sagittarius", body: "At 5°39' Sagittarius, your fresh start of the year. Book the trip, write the dream, aim higher than feels sensible." },
+  ],
+  feature: {
+    kicker: "🍀 from the 26th of july 2027",
+    title: "jupiter in your",
+    pink: "career house.",
+    body: [
+      "Jupiter is the planet of luck and growth, and it's your ruling planet, so wherever it goes matters more for you than for anyone. On the 26th of July 2027 it moves into Virgo, until the 24th of August 2028.",
+      "For Sag Suns and risings, Virgo is your 10th house of career, reputation and public success. Expect promotions, bigger clients, more visibility and a real chance to be known for your work. This is the year to go after the title, the platform or the business you've been dreaming about.",
+      "You feel it most if your Sun or rising is in Sagittarius, or you have planets in Virgo, Gemini or Pisces. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "26th of July 2027 to 24th of August 2028" },
+      { k: "where", v: "Virgo" },
+      { k: "for sag", v: "your 10th house of career + success" },
+      { k: "why it matters", v: "Jupiter is your ruling planet" },
+    ],
+    cta: "get my jupiter dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "sag money",
+      line: "you get paid to share what you know.",
+      body: [
+        "Sag money comes from teaching, travel, publishing, coaching, content and big visionary ideas. You earn best when you're free to be yourself and nobody's asking you to sit still behind a desk.",
+        "Your money block is usually optimism without a plan, trusting it'll all work out and skipping the boring bits. Pair your luck with a spreadsheet and you'll be very rich.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "sag love",
+      line: "my best friend, my adventure.",
+      body: [
+        "Sag loves honestly, playfully and with a lot of laughter. You need someone curious and independent who wants to explore the world with you.",
+        "The lesson is that commitment can be an adventure too. The right person makes you feel freer, never smaller.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "sag style",
+      line: "dressed for the next adventure.",
+      body: [
+        "Sag style is easy, global and a little bohemian: pieces you picked up on your travels, great boots, a bold print and nothing that stops you moving.",
+        "Your Venus, rising and Moon decide what KIND of Sag spirit you wear, so two Sags can dress completely differently and both look like they're about to board a plane somewhere fabulous.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("sagittarius", "Sagittarius", "A deep healing session built around your Chiron, for the Sag who keeps everyone laughing and is ready to stop running from the one thing that still hurts."),
+  famous: [
+    { name: "Tina Turner", born: "26th of November 1939" },
+    { name: "Christina Aguilera", born: "18th of December 1980" },
+    { name: "Britney Spears", born: "2nd of December 1981" },
+    { name: "Nicki Minaj", born: "8th of December 1982" },
+    { name: "Zoë Kravitz", born: "1st of December 1988" },
+    { name: "Taylor Swift", born: "13th of December 1989" },
+    { name: "Miley Cyrus", born: "23rd of November 1992" },
+  ],
+  affirmation: "My big dreams are meant for me, and I am lucky wherever I go.",
+  list: signList("Sagittarius"),
+};

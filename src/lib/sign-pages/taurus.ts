@@ -1,0 +1,125 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const TAURUS: SignPageData = {
+  slug: "taurus",
+  name: "Taurus",
+  plural: "Taurus babes",
+  glyph: "♉",
+  seo: "Venus in Taurus from the 14th of May and Jupiter moving into Virgo, your fellow earth sign, on the 26th of July",
+  search: "the New Moon in Taurus on 6 May, Venus in Taurus from 14 May and lucky Jupiter in Virgo from 26 July",
+  hero: {
+    kicker: "♉ 🌹 for every taurus placement",
+    title: "hiii taurus",
+    pink: "baddie.",
+    body: "Taurus Sun, Taurus Moon, Taurus rising or Taurus Venus, this is YOUR page, babeeee. You were built for pleasure, beauty and money that stays put, and after seven years of Uranus shaking everything up in your sign, 2027 is your first full year to enjoy what you rebuilt, with Jupiter coming in on your side from July.",
+  },
+  heroDates: [
+    { emoji: "🌑", name: "New Moon in Taurus", when: "6th of May 2027" },
+    { emoji: "💖", name: "Venus in Taurus", when: "14th of May to 8th of June" },
+    { emoji: "🍀", name: "Jupiter in Virgo", when: "from the 26th of July 2027" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Taurus Sun",
+      line: "slow, sensual and impossible to push.",
+      body: "Your Sun is the whole point of you, and in Taurus it wants a life that feels good in your body: good food, good sheets, money in the bank and nobody rushing you. You build things that last because you refuse to build them badly.",
+      best: "Steady, loyal, sensual, the calm in everybody else's storm.",
+      watch: "Staying somewhere too long because leaving feels like more effort than staying unhappy.",
+    },
+    {
+      emoji: "🌙",
+      name: "Taurus Moon",
+      line: "you need comfort, and you're allowed it.",
+      body: "Your Moon is what you need to feel okay, and a Taurus Moon needs routine, physical comfort and people who show up the same way every time. You feel safest with a full fridge, a soft blanket and a bank balance you don't have to think about.",
+      best: "Emotionally steady, deeply loyal, the person everyone wants nearby when things go wrong.",
+      watch: "Holding on to people, things and grudges long after they stopped being good for you.",
+    },
+    {
+      emoji: "🌅",
+      name: "Taurus rising",
+      line: "you look expensive without trying.",
+      body: "Your rising sign is how the world meets you, and with Taurus rising people meet calm, beauty and a voice they want to keep listening to. You come across as grounded and trustworthy, which makes you brilliant at selling anything you actually believe in.",
+      best: "Natural elegance, a calming presence and great taste.",
+      watch: "Looking so relaxed that people forget to ask what you need.",
+    },
+    {
+      emoji: "💖",
+      name: "Taurus Venus",
+      line: "love you can touch, money you can keep.",
+      body: "Venus is your taste, your love style and how you attract money, and she's at home in Taurus: loyal, sensual, with expensive taste and the patience to save for it. You fall slowly and stay for good, and you make money by being consistent until people simply can't ignore you.",
+      best: "Devoted, sensual, magnetic, with taste people copy.",
+      watch: "Confusing comfort with love and staying for the house, not the person.",
+    },
+  ],
+  dates: [
+    { date: "all of 2027", emoji: "🌿", title: "Your first full year after Uranus", body: "Uranus spent 2018 to 2026 in Taurus, turning your money, body and values upside down. It's gone now, so 2027 is the year to settle into the new version of you and enjoy her." },
+    { date: "20th of April", emoji: "🌹", title: "Taurus season begins", body: "The Sun moves into Taurus, your birthday month and your solar return, so plan something that feels as good as it looks." },
+    { date: "6th of May", emoji: "🌑", title: "New Moon in Taurus", body: "At 15°42' Taurus, your fresh start of the year. Set a money goal with a real number and a real date on it." },
+    { date: "14th of May", emoji: "💖", title: "Venus moves into Taurus", body: "Until the 8th of June. Venus is your ruling planet and this is her home sign, so your magnetism, your taste and your pay rise ask all get a serious boost." },
+    { date: "26th of July", emoji: "🍀", title: "Jupiter moves into Virgo", body: "Into your fellow earth sign until the 24th of August 2028. For Taurus Suns and risings that's your 5th house of romance, pleasure and creativity, so say yes to more fun.", big: true },
+    { date: "13th of November", emoji: "🌕", title: "Full Moon in Taurus", body: "At 21°31' Taurus, the big reveal. What you planted in May is ready to be harvested, celebrated or let go of." },
+  ],
+  feature: {
+    kicker: "🍀 from the 26th of july 2027",
+    title: "jupiter in",
+    pink: "virgo.",
+    body: [
+      "Jupiter is the planet of luck and growth, and on the 26th of July it moves into Virgo, your fellow earth sign, for the first time since 2016. Earth signs help each other, so this is one of the easiest, luckiest transits a Taurus can get.",
+      "For Taurus Suns and risings Virgo is your 5th house: romance, pleasure, creativity, fun and anything you make for the joy of it. Expect more dates, more ideas and more reasons to celebrate, plus a real chance to turn a hobby into money.",
+      "You feel it most if you have a planet or your rising sign in the earth signs, Taurus, Virgo or Capricorn. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "26th of July 2027 to 24th of August 2028" },
+      { k: "where", v: "Virgo, your fellow earth sign" },
+      { k: "for taurus", v: "your 5th house of love + pleasure" },
+      { k: "last time", v: "2015 to 2016" },
+    ],
+    cta: "get my jupiter dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "taurus money",
+      line: "you're built to be rich, slowly then all at once.",
+      body: [
+        "Taurus money is the most natural money in the zodiac. You earn by being reliable, beautiful at what you do and patient enough to let it compound, and you're brilliant with anything physical: food, beauty, fashion, property, the body.",
+        "Your money block is usually fear of change, staying in the safe job long after it stopped paying what you're worth. The rich version of you takes one calculated risk a year.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "taurus love",
+      line: "slow burn, forever kind.",
+      body: [
+        "Taurus loves with the whole body: touch, food, presence and showing up every single time. You need loyalty and consistency, and you can spot a flake from across the room.",
+        "The lesson is letting love change you. The right person will move you out of your comfort zone into something even better.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "taurus style",
+      line: "soft, rich and touchable.",
+      body: [
+        "Taurus style is all about texture and quality: cashmere, silk, a perfect pair of boots, a scent people remember you by.",
+        "Your Venus, rising and Moon decide what KIND of Taurus luxury is yours, so two Taurus babes can dress completely differently and both look like old money.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("taurus", "Taurus", "A deep healing session built around your Chiron, for the Taurus who holds everyone steady and is ready to put down the old hurt she's been carrying for years."),
+  famous: [
+    { name: "Audrey Hepburn", born: "4th of May 1929" },
+    { name: "Cher", born: "20th of May 1946" },
+    { name: "Janet Jackson", born: "16th of May 1966" },
+    { name: "Kelly Clarkson", born: "24th of April 1982" },
+    { name: "Megan Fox", born: "16th of May 1986" },
+    { name: "Adele", born: "5th of May 1988" },
+    { name: "Gigi Hadid", born: "23rd of April 1995" },
+  ],
+  affirmation: "I am allowed to enjoy my life, and money loves to stay with me.",
+  list: signList("Taurus"),
+};

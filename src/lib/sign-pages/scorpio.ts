@@ -1,0 +1,126 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const SCORPIO: SignPageData = {
+  slug: "scorpio",
+  name: "Scorpio",
+  plural: "Scorpios",
+  glyph: "♏",
+  seo: "two Full Moons in Scorpio in April and May, and a stacked Scorpio season with Mars, Venus and Mercury retrograde in Scorpio",
+  search: "two Full Moons in Scorpio in April and May, then Mars, Venus and Mercury retrograde in Scorpio this autumn",
+  hero: {
+    kicker: "♏ 🖤 for every scorpio placement",
+    title: "hiii scorpio",
+    pink: "baddie.",
+    body: "Scorpio Sun, Scorpio Moon, Scorpio rising or Scorpio Venus, this is YOUR page, babeeee. You were built for depth, power, magnetism and transformation, and 2027 hands you two Scorpio Full Moons in spring and an autumn where Mars, Venus and Mercury all pile into your sign, so it's a very powerful year to be you.",
+  },
+  heroDates: [
+    { emoji: "🌕", name: "Two Full Moons in Scorpio", when: "20th of April + 20th of May" },
+    { emoji: "🔥", name: "Mars in Scorpio", when: "1st of September to 15th of October" },
+    { emoji: "🌑", name: "New Moon in Scorpio", when: "29th of October 2027" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Scorpio Sun",
+      line: "all in, or not at all.",
+      body: "Your Sun is the whole point of you, and in Scorpio it wants depth, truth and power. You can read a room in seconds, you're loyal to the end, and you've reinvented yourself more times than you've changed your hair.",
+      best: "Magnetic, brave, loyal, the most powerful person in the room without saying a word.",
+      watch: "Testing people to see if they'll stay, then being hurt when they don't.",
+    },
+    {
+      emoji: "🌙",
+      name: "Scorpio Moon",
+      line: "you feel everything at full volume.",
+      body: "Your Moon is what you need to feel okay, and a Scorpio Moon needs trust, privacy and connections that go all the way down. You feel things intensely, you never forget, and you need people who can handle the real you.",
+      best: "Fiercely loyal, emotionally brave, a gift for helping people through dark times.",
+      watch: "Keeping your guard up so long that nobody gets close enough to love you properly.",
+    },
+    {
+      emoji: "🌅",
+      name: "Scorpio rising",
+      line: "the stare. you know the one.",
+      body: "Your rising sign is how the world meets you, and with Scorpio rising people meet intensity, mystery and a gaze that sees right through them. You come across as powerful and a little intimidating, which makes you brilliant at anything that needs trust, depth or a little bit of fear.",
+      best: "Magnetic presence, natural authority and sex appeal for days.",
+      watch: "Giving so little away that people make up their own story about you.",
+    },
+    {
+      emoji: "💖",
+      name: "Scorpio Venus",
+      line: "love me deep or leave me alone.",
+      body: "Venus is your taste, your love style and how you attract money, and in Scorpio she wants intensity, loyalty and total honesty. You attract money through depth: research, psychology, investing, healing and other people's resources.",
+      best: "Passionate, loyal, unforgettable once you've let someone in.",
+      watch: "Mistaking jealousy for proof that someone cares.",
+    },
+  ],
+  dates: [
+    { date: "20th of April", emoji: "🌕", title: "Full Moon in Scorpio", body: "At 0°36' Scorpio, the first of two. Secrets, feelings and truths come to the surface, so say the thing." },
+    { date: "8th of May", emoji: "🌋", title: "Pluto turns retrograde", body: "Pluto, your modern ruler, turns retrograde at 7°10' Aquarius until the 17th of October. A five-month inside job: look at where you hand your power away." },
+    { date: "20th of May", emoji: "🌕", title: "Full Moon in Scorpio, again", body: "At 29°13' Scorpio, the second Scorpio Full Moon in a row. Finish what April started and let go of what you've already outgrown." },
+    { date: "1st of September", emoji: "🔥", title: "Mars moves into Scorpio", body: "Until the 15th of October. Mars is your traditional ruler and this is his home, so your drive, focus and sex appeal are at full power." },
+    { date: "7th of October", emoji: "💖", title: "Venus into Scorpio + Mercury retrograde", body: "Venus is in Scorpio until the 1st of November, and Mercury turns retrograde at 4°55' Scorpio the same day, until the 28th of October. Old flames and old conversations come back, so choose carefully." },
+    { date: "23rd of October", emoji: "🖤", title: "Scorpio season begins", body: "The Sun moves into Scorpio, your birthday month and your solar return. Very dramatic, very you." },
+    { date: "29th of October", emoji: "🌑", title: "New Moon in Scorpio", body: "At 5°54' Scorpio, your fresh start of the year. Set the intention you'd never say out loud to anyone else.", big: true },
+  ],
+  feature: {
+    kicker: "🖤 september to november 2027",
+    title: "scorpio",
+    pink: "autumn.",
+    body: [
+      "Between the 1st of September and the 22nd of November 2027, Mars, Venus, Mercury, the Sun and a New Moon all move through Scorpio. That's your planets stacked up in your sign, one after another, for almost three months.",
+      "Mars brings the drive and the confidence, Venus brings the magnetism and the money, Mercury retrograde brings back the unfinished business, and the New Moon on the 29th of October sets the intention for your whole next year. This is a powerful time to launch, transform and take back anything that's yours.",
+      "You feel it most if you have a planet or your rising sign in Scorpio, especially in the early degrees from 0° to 10°. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "1st of September to 22nd of November 2027" },
+      { k: "mars", v: "1st of September to 15th of October" },
+      { k: "venus", v: "7th of October to 1st of November" },
+      { k: "new moon", v: "29th of October at 5°54' Scorpio" },
+    ],
+    cta: "get my scorpio dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "scorpio money",
+      line: "you were made for serious money.",
+      body: [
+        "Scorpio money comes from depth and power: investing, property, research, psychology, healing, sex and anything other people are scared to look at. You're also brilliant with shared money, so partnerships and investments suit you.",
+        "Your money block is usually control, refusing to rely on anyone so you never risk being let down. Real wealth comes when you trust the right people with a share of the plan.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "scorpio love",
+      line: "total trust, total devotion.",
+      body: [
+        "Scorpio loves with everything: intensely, loyally and for keeps. You need someone who can go deep, keep your secrets and never play games with your heart.",
+        "The lesson is letting someone in before they've proved themselves a hundred times. Vulnerability is your real power.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "scorpio style",
+      line: "dark, sexy, a little dangerous.",
+      body: [
+        "Scorpio style is all about mystery and power: black on black, leather, a strong lip, a scent people can't stop thinking about.",
+        "Your Venus, rising and Moon decide what KIND of Scorpio magnetism you wear, so two Scorpios can dress completely differently and both stop the room.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("scorpio", "Scorpio", "A deep healing session built around your Chiron, for the Scorpio who can face anybody else's darkness and is ready to finally heal her own."),
+  famous: [
+    { name: "Grace Kelly", born: "12th of November 1929" },
+    { name: "Hillary Clinton", born: "26th of October 1947" },
+    { name: "Kris Jenner", born: "5th of November 1955" },
+    { name: "Julia Roberts", born: "28th of October 1967" },
+    { name: "Katy Perry", born: "25th of October 1984" },
+    { name: "Kendall Jenner", born: "3rd of November 1995" },
+    { name: "Willow Smith", born: "31st of October 2000" },
+  ],
+  affirmation: "My power is safe to use, and I let the right people all the way in.",
+  list: signList("Scorpio"),
+};

@@ -1,0 +1,126 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const LIBRA: SignPageData = {
+  slug: "libra",
+  name: "Libra",
+  plural: "Libras",
+  glyph: "♎",
+  seo: "Saturn and Neptune in Aries across from Libra all year, Venus in Libra from the 13th of September and the New Moon in Libra on the 29th of September",
+  search: "Saturn across from Libra all year, the Full Moon in Libra on 22 March and Venus in Libra from 13 September",
+  hero: {
+    kicker: "♎ 🦢 for every libra placement",
+    title: "hiii libra",
+    pink: "baddie.",
+    body: "Libra Sun, Libra Moon, Libra rising or Libra Venus, this is YOUR page, babeeee. You were built for beauty, love, style and bringing people together, and with Saturn and Neptune across from your sign all year, 2027 is the year your relationships, partnerships and deals get serious in the best way.",
+  },
+  heroDates: [
+    { emoji: "🌕", name: "Full Moon in Libra", when: "22nd of March 2027" },
+    { emoji: "💖", name: "Venus in Libra", when: "13th of September to 7th of October" },
+    { emoji: "🌑", name: "New Moon in Libra", when: "29th of September 2027" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Libra Sun",
+      line: "beautiful, fair and very hard to say no to.",
+      body: "Your Sun is the whole point of you, and in Libra it wants harmony, beauty and a partner in crime. You see every side of everything, you can charm anybody, and you have a real gift for making life (and people) more beautiful.",
+      best: "Gracious, diplomatic, stylish, the host everyone wants an invite from.",
+      watch: "Keeping the peace so well that nobody ever finds out what you want.",
+    },
+    {
+      emoji: "🌙",
+      name: "Libra Moon",
+      line: "you feel safe when things are lovely.",
+      body: "Your Moon is what you need to feel okay, and a Libra Moon needs beauty, calm and close one-to-one connection. You feel most yourself with a partner or best friend to share it all with, and conflict can knock you sideways for days.",
+      best: "Kind, considerate, a gift for making people feel heard.",
+      watch: "Swallowing your feelings to avoid an argument, then feeling them all at once later.",
+    },
+    {
+      emoji: "🌅",
+      name: "Libra rising",
+      line: "people find you beautiful before you say a word.",
+      body: "Your rising sign is how the world meets you, and with Libra rising people meet charm, good manners and a very pretty face. You're a natural at anything where first impressions matter, from sales and styling to hosting and PR.",
+      best: "Effortless charm, symmetry, grace and great style.",
+      watch: "Being so agreeable that people underestimate how sharp you are.",
+    },
+    {
+      emoji: "💖",
+      name: "Libra Venus",
+      line: "romance, done properly.",
+      body: "Venus is your taste, your love style and how you attract money, and she's at home in Libra: romantic, refined and very partnership-minded. You attract money through beauty, people and collaboration, so your best deals usually come with a partner.",
+      best: "Romantic, gorgeous taste, a natural at love and at deals.",
+      watch: "Choosing the person who looks right on paper over the one who feels right.",
+    },
+  ],
+  dates: [
+    { date: "all of 2027", emoji: "🪐", title: "Saturn and Neptune in Aries, across from you", body: "Saturn and Neptune sit in Aries, your opposite sign, all year. For Libras that's your relationships, partnerships and contracts: the ones that are real get stronger, and the ones that aren't become very obvious." },
+    { date: "22nd of March", emoji: "🌕", title: "Full Moon in Libra", body: "At 1°35' Libra, the big reveal. A relationship, a deal or a creative project reaches a turning point, so say what you want clearly." },
+    { date: "15th of July", emoji: "🔥", title: "Mars moves into Libra", body: "Until the 1st of September. More drive, more confidence and more willingness to stand up for yourself, which looks good on you." },
+    { date: "13th of September", emoji: "💖", title: "Venus moves into Libra", body: "Until the 7th of October. Venus is your ruling planet and this is her home sign, so your magnetism, your taste and your love life all get turned up." },
+    { date: "23rd of September", emoji: "🦢", title: "Libra season begins", body: "The Sun moves into Libra, your birthday month and your solar return, with Venus in your sign too. Plan the party." },
+    { date: "29th of September", emoji: "🌑", title: "New Moon in Libra", body: "At 6°43' Libra, your fresh start of the year, with Venus in your sign. Set intentions for love, beauty and partnerships." },
+    { date: "28th of October", emoji: "🔁", title: "Mercury turns direct in Libra", body: "At 19°18' Libra, after three weeks of retrograde from the 7th of October. Conversations you've been avoiding are ready to be finished." },
+  ],
+  feature: {
+    kicker: "🪐 all of 2027",
+    title: "the partnership",
+    pink: "year.",
+    body: [
+      "Saturn is the planet of commitment and real results, and Neptune is the planet of dreams, and both spend 2027 in Aries, the sign across from yours. Saturn moves from about 8° to 28° Aries this year.",
+      "For Libras the opposite sign is your house of partnerships: love, marriage, business partners, collaborators and contracts. This is the year to commit to the relationships that are worth it, sign the deals that are properly built and stop carrying the ones that only work because you're doing all the work.",
+      "You feel it most if you have a planet or your rising sign between about 8° and 28° Libra, or the same degrees of Aries, Cancer or Capricorn. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "all of 2027, into April 2028" },
+      { k: "where", v: "Aries, your opposite sign" },
+      { k: "for libra", v: "your house of partners + contracts" },
+      { k: "feel it most", v: "placements from 8° to 28° Libra" },
+    ],
+    cta: "get my saturn dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "libra money",
+      line: "beauty pays, and so do partnerships.",
+      body: [
+        "Libra money comes from beauty, taste and people: styling, design, events, beauty, law, PR and anything where you're bringing two sides together. You often earn most in partnership with someone whose skills balance yours.",
+        "Your money block is usually not wanting to seem pushy, so you undercharge to keep everyone happy. A fair price is part of a good relationship, and you of all people know how much fairness matters.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "libra love",
+      line: "a real partner, or nobody.",
+      body: [
+        "Libra loves romance, beauty and a true equal: someone who plans the date, brings the flowers and talks things through calmly.",
+        "The lesson is being as loyal to yourself as you are to them. The right person loves the version of you that disagrees.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "libra style",
+      line: "effortlessly gorgeous.",
+      body: [
+        "Libra style is balanced and beautiful: soft colours, great tailoring, a perfect silhouette and one piece of jewellery people always ask about.",
+        "Your Venus, rising and Moon decide what KIND of Libra beauty is yours, so two Libras can dress completely differently and both look like they stepped out of a magazine.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("libra", "Libra", "A deep healing session built around your Chiron, for the Libra who keeps the peace for everyone and is ready to make peace with her own old wound."),
+  famous: [
+    { name: "Gwen Stefani", born: "3rd of October 1969" },
+    { name: "Gwyneth Paltrow", born: "27th of September 1972" },
+    { name: "Kim Kardashian", born: "21st of October 1980" },
+    { name: "Serena Williams", born: "26th of September 1981" },
+    { name: "Cardi B", born: "11th of October 1992" },
+    { name: "Doja Cat", born: "21st of October 1995" },
+    { name: "Bella Hadid", born: "9th of October 1996" },
+  ],
+  affirmation: "I choose myself first, and I attract partners who choose me too.",
+  list: signList("Libra"),
+};

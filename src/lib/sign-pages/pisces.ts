@@ -1,0 +1,125 @@
+import type { SignPageData } from "./types";
+import { signOffers, signList, THEME_OFFERS } from "./shared";
+
+export const PISCES: SignPageData = {
+  slug: "pisces",
+  name: "Pisces",
+  plural: "Pisces babes",
+  glyph: "♓",
+  seo: "Mercury retrograde in Pisces from the 9th of February, the New Moon in Pisces on the 8th of March and Jupiter moving into Virgo, the Pisces partnership house, on the 26th of July",
+  search: "Mercury retrograde in Pisces from 9 February, the New Moon in Pisces on 8 March and Jupiter in your love house from 26 July",
+  hero: {
+    kicker: "♓ 🫧 for every pisces placement",
+    title: "hiii pisces",
+    pink: "baddie.",
+    body: "Pisces Sun, Moon, rising or Venus, this is YOUR page, babeeee. You were built for magic, intuition, art and loving people with your whole heart, and from the 26th of July Jupiter moves into your house of partnerships, so 2027 is one of your luckiest years in a long time for love and the people you build with.",
+  },
+  heroDates: [
+    { emoji: "🌑", name: "New Moon in Pisces", when: "8th of March 2027" },
+    { emoji: "💖", name: "Venus in Pisces", when: "26th of March to 19th of April" },
+    { emoji: "🍀", name: "Jupiter in your love house", when: "from the 26th of July 2027" },
+  ],
+  placements: [
+    {
+      emoji: "☀️",
+      name: "Pisces Sun",
+      line: "a little bit magic, a lot of feeling.",
+      body: "Your Sun is the whole point of you, and in Pisces it wants beauty, meaning and connection to something bigger. You're deeply intuitive, endlessly creative and you feel what everyone around you is feeling, which is both your gift and your homework.",
+      best: "Compassionate, artistic, psychic, the kindest person in any room.",
+      watch: "Drifting off into the dream so you don't have to deal with the real-life admin.",
+    },
+    {
+      emoji: "🌙",
+      name: "Pisces Moon",
+      line: "you feel everything, everywhere.",
+      body: "Your Moon is what you need to feel okay, and a Pisces Moon needs gentleness, creativity and time alone to come back to yourself. You soak up other people's moods like a sponge, so protecting your energy is non-negotiable.",
+      best: "Endless empathy, deep intuition and a gift for comforting people.",
+      watch: "Rescuing people who are draining you, because saying no feels cruel.",
+    },
+    {
+      emoji: "🌅",
+      name: "Pisces rising",
+      line: "dreamy eyes, soft magic.",
+      body: "Your rising sign is how the world meets you, and with Pisces rising people meet softness, mystery and a face that looks like a painting. People project their dreams onto you, which makes you brilliant at art, music, healing and anything a little bit magic.",
+      best: "Ethereal beauty, gentle charm and a real sense of mystery.",
+      watch: "Becoming whoever people want you to be and losing track of who you are.",
+    },
+    {
+      emoji: "💖",
+      name: "Pisces Venus",
+      line: "fairytale love, for real.",
+      body: "Venus is your taste, your love style and how you attract money, and she's at her very best in Pisces: romantic, devoted and unconditionally loving. You attract money through art, music, healing, spirituality and anything that moves people emotionally.",
+      best: "The most romantic placement there is, with a heart that heals people.",
+      watch: "Falling in love with who someone could be and ignoring who they are.",
+    },
+  ],
+  dates: [
+    { date: "9th of February", emoji: "🔁", title: "Mercury retrograde in Pisces", body: "Mercury turns retrograde at 5°58' Pisces, until the 3rd of March. Old dreams, old loves and old ideas come back for a second look." },
+    { date: "18th of February", emoji: "🫧", title: "Pisces season begins", body: "The Sun moves into Pisces, your birthday month and your solar return. Rest, create and let yourself be celebrated." },
+    { date: "8th of March", emoji: "🌑", title: "New Moon in Pisces", body: "At 17°34' Pisces, your fresh start of the year. Set the dream intention, then give it one real practical step." },
+    { date: "26th of March", emoji: "💖", title: "Venus moves into Pisces", body: "Until the 19th of April. Venus is at her very best in your sign, so romance, art and money flow easily." },
+    { date: "26th of July", emoji: "🍀", title: "Jupiter moves into Virgo", body: "Into your opposite sign until the 24th of August 2028. For Pisces Suns and risings that's your house of love and partnerships, more below.", big: true },
+    { date: "15th of September", emoji: "🌕", title: "Full Moon in Pisces", body: "At 22°52' Pisces, the big reveal, with Jupiter right across from it. A dream, a relationship or a creative project reaches its moment." },
+  ],
+  feature: {
+    kicker: "🍀 from the 26th of july 2027",
+    title: "jupiter in your",
+    pink: "love house.",
+    body: [
+      "Jupiter is the planet of luck and growth, and it's your traditional ruling planet. On the 26th of July 2027 it moves into Virgo, the sign across from yours, until the 24th of August 2028.",
+      "For Pisces Suns and risings Virgo is your 7th house: love, marriage, business partners and the people you build your life with. Expect new relationships, deeper commitment, lucky collaborations and people who actually show up for you. Partnership luck like this comes round once every twelve years.",
+      "You feel it most if your Sun or rising is in Pisces, or you have planets in Virgo, Gemini or Sagittarius. Your free chart shows you in about a minute.",
+    ],
+    facts: [
+      { k: "when", v: "26th of July 2027 to 24th of August 2028" },
+      { k: "where", v: "Virgo, your opposite sign" },
+      { k: "for pisces", v: "your 7th house of love + partners" },
+      { k: "why it matters", v: "Jupiter is your traditional ruler" },
+    ],
+    cta: "get my jupiter dates",
+  },
+  themes: [
+    {
+      emoji: "💸",
+      title: "pisces money",
+      line: "your magic is worth paying for.",
+      body: [
+        "Pisces money comes from creativity, healing, intuition and anything that moves people: art, music, film, spirituality, wellness and care. You earn best doing work that feels meaningful.",
+        "Your money block is usually feeling that charging for your gifts is wrong, so you give your magic away. Money lets you keep doing the work that helps people, so let it in.",
+      ],
+      offer: THEME_OFFERS.money,
+    },
+    {
+      emoji: "💘",
+      title: "pisces love",
+      line: "soulmate energy only.",
+      body: [
+        "Pisces loves completely, romantically and unconditionally. You need someone gentle, emotionally available and grounded enough to hold all that feeling.",
+        "The lesson is boundaries. The right person loves you more when you say no, because it shows them who you really are.",
+      ],
+      offer: THEME_OFFERS.love,
+    },
+    {
+      emoji: "👗",
+      title: "pisces style",
+      line: "mermaid, but make it real life.",
+      body: [
+        "Pisces style is dreamy and fluid: sheer fabrics, shimmer, soft colours, pieces that move and a little bit of sparkle in the daytime.",
+        "Your Venus, rising and Moon decide what KIND of Pisces magic you wear, so two Pisces can dress completely differently and both look like they came out of a dream.",
+      ],
+      offer: THEME_OFFERS.style,
+    },
+  ],
+  offers: signOffers("pisces", "Pisces", "A deep healing session built around your Chiron, for the Pisces who feels everybody's pain and is ready to heal the one that's hers."),
+  famous: [
+    { name: "Elizabeth Taylor", born: "27th of February 1932" },
+    { name: "Queen Latifah", born: "18th of March 1970" },
+    { name: "Erykah Badu", born: "26th of February 1971" },
+    { name: "Eva Mendes", born: "5th of March 1974" },
+    { name: "Drew Barrymore", born: "22nd of February 1975" },
+    { name: "Rihanna", born: "20th of February 1988" },
+    { name: "Camila Cabello", born: "3rd of March 1997" },
+  ],
+  affirmation: "My magic is real, and I am safe to be loved the way I love.",
+  list: signList("Pisces"),
+};
