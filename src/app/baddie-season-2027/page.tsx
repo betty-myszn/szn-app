@@ -4,18 +4,18 @@ import QuoteStrip from "@/components/QuoteStrip";
 import { BADDIE_SEASON_2027 as S } from "@/lib/baddie-season-2027";
 
 // Your Baddie Season: 2027. Two ways in: the 2027 report on its own at $111, or the report plus a 90-minute
-// 1:1 Zoom activation with hypnosis, Baddie Friday $333 (normally $555), 20 activations at that price.
+// 1:1 Zoom activation with hypnosis, $333 until 31 Dec 2026 (normally $555), 20 activations at that price.
 // Rebuilt 25 Nov 2026 on Betty's desire-led copy: knowing WHEN to make your biggest moves, the six
 // manifesting energies, then the two experiences. (Astro Maps section cut 25 Nov: the map is Coven-only.)
 
 export const metadata: Metadata = {
   title: { absolute: "Your Baddie Season: 2027 | Your Personalised 2027 Astrology Report | MY SZN" },
   description:
-    "Your personalised 12-month astrology forecast, Human Design manifestation blueprint and the dates to make your biggest moves in 2027. Report $111, or add a private hypnosis activation with Betty: Baddie Friday $333, normally $555, only 20 private activations.",
+    "Your personalised 12-month astrology forecast, Human Design manifestation blueprint and the dates to make your biggest moves in 2027. Report $111, or add a private hypnosis activation with Betty: $333 until the 31st of December, normally $555, only 20 private activations.",
   alternates: { canonical: S.href },
   openGraph: {
     title: "Your Baddie Season: 2027 🔮",
-    description: "Big money. Big dreams. Big f*cking life. Your personalised 2027, $111, or with a private activation, $333 this Baddie Friday (normally $555).",
+    description: "Big money. Big dreams. Big f*cking life. Your personalised 2027, $111, or with a private activation, $333 until the 31st of December (normally $555).",
     url: S.href,
     type: "website",
     images: [S.image],
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 };
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
-const DEADLINE = "the Baddie Friday price ends at 11:59pm UK time on Monday the 30th of November";
+const DEADLINE = "the 2027 price ends at 11:59pm New York time on Thursday the 31st of December";
 
 const cta = (bg: string, ink = "#fff") => ({ display: "inline-block", background: bg, color: ink, fontFamily: pp, fontSize: 15, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" as const, padding: "20px 34px", border: "2px solid #fff", textAlign: "center" as const });
 const outline = { ...cta("transparent"), border: "2px solid #fff" };
@@ -89,7 +89,7 @@ const EXPERIENCES = [
     key: "bundle",
     tag: "💸 the full baddie experience",
     price: <>${S.priceUsd} <span style={{ fontSize: "0.42em", letterSpacing: "0.08em" }}>USD</span></>,
-    sub: `Usually $${S.wasUsd} · Save $222. Only ${S.spots} private activations available at this Baddie Friday price.`,
+    sub: `Usually $${S.wasUsd} · Save $222. Only ${S.spots} private activations available at this price, until the 31st of December.`,
     points: ["Everything in your personalised 2027 report", "90 minutes privately with me on Zoom", "A walkthrough of your astrology and manifestation blueprint", "Your personalised hypnosis activation", "Energy and mindset work tailored to you", "Your session recording to keep", "Your daily becoming-her practice"],
     fit: "For the woman who's ready to go ALLLLLL IN on herself.",
     href: S.buyUrl,
@@ -149,7 +149,7 @@ export default function BaddieSeason2027Page() {
       <section className="px-5 md:px-8 overflow-hidden" style={{ background: "var(--dark)", borderBottom: "var(--border)", paddingTop: 72, paddingBottom: 80 }}>
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-12 items-start">
           <div>
-            <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>💸 baddie friday · $222 off · only {S.spots} private activations</span>
+            <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>💸 $222 off until 31st dec · only {S.spots} private activations</span>
             <h1 className="display" style={{ fontSize: "clamp(48px, 7.5vw, 100px)", color: "#fff", lineHeight: 0.95, marginTop: 24 }}>
               your baddie season:
               <br />
@@ -165,7 +165,7 @@ export default function BaddieSeason2027Page() {
               <a href={S.report.buyUrl} target="_blank" rel="noopener noreferrer" className="no-underline" style={outline}>just the report · ${S.report.priceUsd}</a>
             </div>
             <p style={{ fontFamily: pp, fontSize: 15, fontWeight: 800, color: "#fff", marginTop: 16, letterSpacing: "0.03em", lineHeight: 1.5 }}>
-              Normally ${S.wasUsd}. Save $222 this Baddie Friday. Only {S.spots} private activations at this price, and {DEADLINE}.
+              Normally ${S.wasUsd}. Save $222 before 2027 starts. Only {S.spots} private activations at this price, and {DEADLINE}.
             </p>
           </div>
           <div className="flex justify-center" style={{ position: "relative" }}>
@@ -282,7 +282,7 @@ export default function BaddieSeason2027Page() {
         <div className="max-w-5xl mx-auto">
           <Tag>two ways in</Tag>
           <H2>choose your <span className="pk">2027 experience.</span></H2>
-          <p style={{ ...copy(), marginTop: 18, fontWeight: 700 }}>Save $222 on the full experience this Baddie Friday: {DEADLINE}, or sooner if the {S.spots} private activations go first.</p>
+          <p style={{ ...copy(), marginTop: 18, fontWeight: 700 }}>Save $222 on the full experience before 2027 starts: {DEADLINE}, or sooner if the {S.spots} private activations go first.</p>
           <Experiences />
         </div>
       </section>
@@ -354,7 +354,7 @@ export default function BaddieSeason2027Page() {
             <a href={S.report.buyUrl} target="_blank" rel="noopener noreferrer" className="no-underline" style={outline}>just the report · ${S.report.priceUsd}</a>
           </div>
           <p style={{ fontFamily: pp, fontSize: 15, fontWeight: 800, color: "#fff", marginTop: 18, lineHeight: 1.55 }}>
-            Normally ${S.wasUsd}. Save $222 this Baddie Friday. Only {S.spots} private activations available at this price, and {DEADLINE}.
+            Normally ${S.wasUsd}. Save $222 before 2027 starts. Only {S.spots} private activations available at this price, and {DEADLINE}.
           </p>
         </div>
       </section>
