@@ -3,6 +3,24 @@ import { withSentryConfig } from "@sentry/nextjs/config";
 
 const nextConfig: NextConfig = {
   serverExternalPackages: ["swisseph"],
+  // Security hardening (13 Dec 2026): don't advertise the framework, and send the standard
+  // browser protections on every page. No Content-Security-Policy yet on purpose: Stripe, Google
+  // Maps, Sentry and the embeds need a carefully tested allow-list first.
+  poweredByHeader: false,
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(self), payment=(self \"https://js.stripe.com\")" },
+        ],
+      },
+    ];
+  },
   // The MY SZN ecosystem restructure (13 Oct 2026). Temporary (307) on purpose so they're easy to
   // reverse: the membership is becoming The Baddie Coven, and the Money Blueprint is now Rich B*tch
   // Rising. Both old pages are kept in the codebase untouched.
