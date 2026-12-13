@@ -177,7 +177,7 @@ export const TAURUS_PLACEMENTS: SignPlacements = {
       { title: "Loves on purpose", body: "No whims, no 2am regrets. You choose with your whole chest, and your choices last." },
     ],
     shadow: [
-      { title: "The possessive streak", body: "You can hold on too tightly to the people you love, getting jealous or territorial over the barista who smiles at them.", fix: "Give the trust and watch who rises to meet it. The love worth keeping stays without a guard on the door." },
+      { title: "The possessive streak", body: "You can hold on too tightly to the people you love, getting jealous or territorial over the barista who smiles at them.", fix: "Give the trust and watch who rises to meet it. The love worth keeping stays without a bodyguard." },
       { title: "Staying past the expiry date", body: "You can stay in a comfortable relationship long after the love has faded, because leaving feels like moving house in the rain with no van.", fix: "Every season, ask whether this love still feeds you. You deserve a love that still feels alive." },
       { title: "Choosing cosy over growth", body: "The easy option wins over the one that would actually stretch you, in love and in money, every single time it's offered.", fix: "Once a month, say yes to something slightly uncomfortable. Your best love and your best money live just past that edge." },
     ],
