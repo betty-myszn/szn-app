@@ -139,6 +139,8 @@ export async function hydrateGoalsFromSupabase(): Promise<void> {
   }));
 
   saveGoals(goals);
+  // Tell any page already on screen (the coven home goal card) that her goals just arrived.
+  window.dispatchEvent(new Event("myszn:goals-hydrated"));
 }
 
 // Records a progress check-in: updates the goal's current % and appends a dated log entry so the

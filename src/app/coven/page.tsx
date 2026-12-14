@@ -17,6 +17,7 @@ import QuantumLeapBand from "@/components/quantum-leap/QuantumLeapBand";
 import AstroMapNudge from "@/components/AstroMapNudge";
 import { qlPromoShowing, QL_PATH } from "@/lib/quantum-leap";
 import { PROPHECY_ACTIVATION } from "@/lib/meditations";
+import { getPrimaryGoal, type Goal } from "@/lib/goals-store";
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
 
@@ -109,6 +110,17 @@ export default function CovenHomePage() {
   const season = useSeason();
   const [now, setNow] = useState<number | null>(null);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+  // Her goal lives in localStorage (synced down from Supabase at login). undefined = not read yet.
+  const [goal, setGoal] = useState<Goal | null | undefined>(undefined);
+
+  // A fresh browser pulls her goals from Supabase after first paint, so re-read when that lands
+  // (goals-hydrated event) and when the member re-sets, or she'd wrongly see "set my goal".
+  useEffect(() => {
+    const read = () => setGoal(getPrimaryGoal());
+    read();
+    window.addEventListener("myszn:goals-hydrated", read);
+    return () => window.removeEventListener("myszn:goals-hydrated", read);
+  }, [member]);
 
   useEffect(() => {
     const tick = () => setNow(Date.now());
@@ -233,7 +245,7 @@ export default function CovenHomePage() {
               </div>
             </div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/sagittarius-unicorn.webp" alt="A pink-maned unicorn with the Sagittarius glyph on her hip" className="block order-first md:order-none w-[68%] md:w-full" style={{ maxWidth: 440, height: "auto", alignSelf: "end", justifySelf: "center", padding: "18px 18px 0" }} />
+            <img src="/sagittarius-unicorn.webp" alt="A pink-maned unicorn with the Sagittarius glyph on her hip" className="block order-first md:order-none w-[68%] md:w-full max-w-[440px] md:max-w-[620px] self-end md:self-center pt-[18px] px-[18px] md:p-[24px]" style={{ height: "auto", justifySelf: "center", filter: "drop-shadow(0 18px 30px rgba(255, 45, 135, 0.18))" }} />
           </section>
         )}
 
@@ -349,6 +361,39 @@ export default function CovenHomePage() {
           )}
           <Link href={`/community/room/${COVEN_ROOM_ID}`} className="no-underline" style={{ ...blackBtn, marginTop: 22 }}>go to the baddie chat →</Link>
         </section>
+
+        {/* Her goal (14 Dec 2026). Nine of ten members typed a goal at sign-up and none had ever gone
+            back to it, because /goals was buried under "more". This keeps it in front of her. */}
+        {goal !== undefined && (
+          <section className="holo-edge" style={{ borderRadius: 26, padding: "clamp(24px, 3.6vw, 38px)", background: "var(--dark)", color: "#fff" }}>
+            <div style={{ ...label, color: "var(--pink)" }}>🎯 {goal ? "the goal you're calling in" : "your goal"}</div>
+            {goal ? (
+              <>
+                <h2 className="display" style={{ fontSize: "clamp(30px, 4.4vw, 52px)", lineHeight: 1.02, marginTop: 12, color: "#fff" }}>&ldquo;{goal.title}&rdquo;</h2>
+                <div style={{ marginTop: 18, maxWidth: 520 }}>
+                  <div style={{ height: 14, borderRadius: 999, background: "#fff", border: "2px solid #fff", overflow: "hidden" }}>
+                    <div style={{ height: "100%", width: `${Math.max(goal.progress, 3)}%`, background: "var(--pink)" }} />
+                  </div>
+                  <div style={{ fontFamily: pp, fontSize: 13, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", marginTop: 8, color: "#fff" }}>{goal.progress}% there</div>
+                </div>
+                <p style={{ fontSize: "clamp(17px, 1.7vw, 19px)", lineHeight: 1.5, fontWeight: 700, margin: "16px 0 0", maxWidth: 680, color: "#fff" }}>
+                  {goal.progress === 0
+                    ? `Your goal page shows how ${season ? `${season.sign} szn` : "this szn"} is backing it, what to work on next and the prompts that move it forward. Log your first win and watch that bar move, babe.`
+                    : `Every win you log moves the bar and tunes your dashboard, journal and season pages to this goal. Pop in and log this week's.`}
+                </p>
+                <Link href="/goals" className="no-underline btn-pink" style={{ ...pinkBtn, marginTop: 22 }}>open my goal →</Link>
+              </>
+            ) : (
+              <>
+                <h2 className="display" style={{ fontSize: "clamp(34px, 5vw, 58px)", lineHeight: 1, marginTop: 12, color: "#fff" }}>decide what you want. <span className="pk">then become her.</span></h2>
+                <p style={{ fontSize: "clamp(17px, 1.7vw, 19px)", lineHeight: 1.5, fontWeight: 700, margin: "14px 0 0", maxWidth: 680, color: "#fff" }}>
+                  Set one goal and your portal ties your chart to it, shows how this szn is backing it and gives you the prompts and practices that move it forward.
+                </p>
+                <Link href="/goals" className="no-underline btn-pink" style={{ ...pinkBtn, marginTop: 22 }}>set my goal →</Link>
+              </>
+            )}
+          </section>
+        )}
 
         {/* Referral link + gift, straight under the chat (24 Nov 2026). */}
         {member?.id && <BringABaddie memberId={member.id} />}
