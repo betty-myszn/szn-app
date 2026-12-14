@@ -122,6 +122,10 @@ export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { 
         </div>
       </section>
 
+      <Band wide tag="the timing" title="why capricorn season" accent="is the time.">
+        <p>Capricorn is the sign of goals, money, status and building things that LAST, so its season is when the whole year gets planned. The Sun is in Capricorn until the 20th of January, and the New Moon in Capricorn on the 7th of January is the first new moon of 2027, one of the most powerful moments of the year to set goals you&apos;ll actually keep. Both brunches land in the days right after it, which makes them the perfect time to write your 2027 and start building it.</p>
+      </Band>
+
       <Band wide tag="every baddie at the table gets" title="what's waiting" accent="for you.">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4" style={{ marginTop: 22 }}>
           {GETS.map(([e, t, b]) => (
