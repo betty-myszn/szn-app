@@ -32,6 +32,8 @@ const button = (bg: string, ink = "#fff") => ({ display: "inline-block", backgro
 const frame = { border: "2px solid var(--dark)", borderRadius: 18, overflow: "hidden", background: "#fff" } as const;
 const birthNote = "Your 2027 guide is written from YOUR chart, so I need your birth details. They stay private and are only used for your guide. 🔒";
 
+// Betty, 14 Dec 2026: her pink-suit photo as a third picture in the hero.
+const BETTY = { src: "/betty-founder.png", w: 1102, h: 1362, alt: "Betty Andrews, your host, in a pink suit" };
 const TOAST = { src: "/events/brunch-mood/women-toasting.jpg", w: 1600, h: 1066, alt: "A table of women clinking pink cocktails together at brunch" };
 
 const GETS = [
@@ -106,12 +108,15 @@ export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { 
               <a href="#book-2027" className="no-underline" style={button("var(--dark)")}>grab my seat · $88 🪩</a>
             </div>
           </div>
-          <div className="relative" style={{ paddingBottom: 90 }}>
+          <div className="relative" style={{ paddingBottom: 150 }}>
             <div style={{ ...frame, transform: "rotate(1.5deg)", marginLeft: "6%", boxShadow: "8px 8px 0 var(--dark)" }}>
               <Image src={TOAST.src} alt={TOAST.alt} width={TOAST.w} height={TOAST.h} sizes="(max-width: 1024px) 100vw, 580px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
             <div className="absolute" style={{ ...frame, width: "44%", left: 0, bottom: 0, transform: "rotate(-5deg)", boxShadow: "6px 6px 0 var(--dark)" }}>
               <Image src={c.side.src} alt={c.side.alt} width={c.side.w} height={c.side.h} sizes="260px" style={{ display: "block", width: "100%", height: "auto" }} />
+            </div>
+            <div className="absolute" style={{ ...frame, width: "34%", right: 0, bottom: -20, transform: "rotate(4deg)", boxShadow: "6px 6px 0 var(--dark)" }}>
+              <Image src={BETTY.src} alt={BETTY.alt} width={BETTY.w} height={BETTY.h} sizes="220px" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
           </div>
         </div>
