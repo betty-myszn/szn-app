@@ -145,9 +145,8 @@ export const MEDITATIONS: Meditation[] = [
   },
 ];
 
-// The Lilith activation meditation lives on the member's own Lilith page (/my-chart/lilith), not in
-// the library, so it sits outside MEDITATIONS on purpose. The section stays hidden from members
-// until Betty's recording is in: set `src` (an mp3 in /public/meditations) or `youtubeId`.
+// The Lilith activation meditation also plays on the member's own Lilith page (/my-chart/lilith), so it
+// is its own export, and LIBRARY below puts it in the /meditations library too.
 export const LILITH_MEDITATION: Meditation = {
   slug: "lilith-activation",
   title: "Lilith: Money & Power Activation",
@@ -176,21 +175,22 @@ export const LILITH_MEDITATION: Meditation = {
   publishedAt: "2026-11-15",
 };
 
-// The Sagittarius New Moon activation (8 Dec 2026). Lives on the Sag New Moon reading page and the
-// coven home during the moon window, not in the library. Played from YouTube: the Canva embed played
+// The Sagittarius New Moon activation (8 Dec 2026). Plays on the Sag New Moon reading page and the
+// coven home, and LIBRARY below puts it in the /meditations library too. Played from YouTube: the Canva embed played
 // only the music on some phones (Megan, 8 Dec 2026), so Betty re-uploaded the MP4 to YouTube.
 export const PROPHECY_ACTIVATION: Meditation = {
   slug: "death-of-the-old-prophecy",
   title: "The Death of the Old Prophecy",
   purpose: "Your Sagittarius New Moon activation, a guided audio activation and immersive manifestation experience for dismantling inherited beliefs, releasing old narratives and authoring an entirely new prophecy for your life. 🌑🏹",
   theme: "sag new moon",
+  image: "/meditations/death-of-the-old-prophecy.jpg",
   youtubeId: "q4HmiFnKILs",
   intro: [
     "Before you were even old enough to dream for yourself, other people were already writing prophecies about your life, deciding how much money you'd make, what kind of woman you'd become, what love would look like for you and how BIGGGG your life was allowed to get.",
     "Sagittarius governs our belief systems, our personal philosophies and our relationship with possibility, so this New Moon asks us to look at the very foundations we've built our reality on, and then we're burning that old prophecy to the f*cking ground. 🪄",
   ],
   howTo: [
-    "Press play before the New Moon is exact on Tuesday the 8th of December at 7:51pm New York time, or any time in the three days after.",
+    "Recorded for the Sagittarius New Moon on the 8th of December 2026, and yours to come back to on any New Moon or any time an old story about your life needs burning.",
     "Find somewhere comfortable where you won't be disturbed, turn on Do Not Disturb, keep silent mode off and turn your volume up.",
     "Listen while seated or lying somewhere safe, never while driving.",
   ],
@@ -240,8 +240,12 @@ export function canvaEmbedSrc(url: string): string {
   return `${/\/(watch|view)$/.test(base) ? base : `${base}/view`}?embed`;
 }
 
+// EVERY meditation goes in the library. A new one either goes straight into MEDITATIONS or, if it
+// also needs its own export for a page elsewhere, gets added to this list.
+const LIBRARY: Meditation[] = [...MEDITATIONS, LILITH_MEDITATION, PROPHECY_ACTIVATION];
+
 export function meditationBySlug(slug: string): Meditation | undefined {
-  return MEDITATIONS.find((m) => m.slug === slug);
+  return LIBRARY.find((m) => m.slug === slug);
 }
 
 /** The meditation for a given zodiac season, if one exists yet. */
@@ -250,5 +254,5 @@ export function meditationForSign(sign: string): Meditation | undefined {
 }
 
 export function allMeditations(): Meditation[] {
-  return [...MEDITATIONS].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  return LIBRARY.filter((m) => m.src || m.youtubeId || m.canvaUrl).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 }

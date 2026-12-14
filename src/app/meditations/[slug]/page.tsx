@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import SeasonMeditation from "@/components/SeasonMeditation";
-import { MEDITATIONS, meditationBySlug } from "@/lib/meditations";
+import { allMeditations, meditationBySlug } from "@/lib/meditations";
 
 export function generateStaticParams() {
-  return MEDITATIONS.map((m) => ({ slug: m.slug }));
+  return allMeditations().map((m) => ({ slug: m.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
