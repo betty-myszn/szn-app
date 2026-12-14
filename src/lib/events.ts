@@ -68,7 +68,7 @@ export const LA_COVEN_CHECKOUT_URL = "https://buy.stripe.com/5kQbJ26wnh2n51E2yx7
 
 export const EVENTS: CosmicEvent[] = [
   // The NYC 2027 Manifestation Brunch (Betty, 8 Dec 2026): same as LA's, the following Saturday,
-  // Sat 16 Jan 2027, $111, Betty in person, at Fandi Mata, Williamsburg (Betty booked it, 8 Dec 2026).
+  // Sat 16 Jan 2027, $88 (was $111, Betty 14 Dec), Betty in person, at Fandi Mata, Williamsburg (Betty booked it, 8 Dec 2026).
   // TIME TBC: set startsAt + dateLabel here and update its CITY entry in ManifestBrunch2027.tsx.
   {
     slug: "manifest-2027-brunch-nyc",
@@ -82,15 +82,15 @@ export const EVENTS: CosmicEvent[] = [
     dateLabel: "Saturday 16th of January 2027 · time TBC · New York",
     startsAt: null,
     timezoneLabel: "New York",
-    price: 111,
-    priceText: "$111 · with Betty, in person",
+    price: 88,
+    priceText: "$88 · with Betty, in person",
     format: "In-person manifestation workshop brunch at Fandi Mata, Williamsburg, Brooklyn",
     image: "/events/brunch-mood/pink-round-table.jpg",
     imageAlt: "A round pink brunch table laid with plates, toast and coffee",
     shortDescription:
-      "Part workshop, part brunch, with Betty in person in New York: your own 2027 astrology guide written from YOUR birth chart and printed for you, everything you need to know about the astrology of 2027 and manifestation exercises to make it your BIGGEST year yet.",
+      "Part workshop, part brunch, with Betty in person in New York: your own 2027 astrology guide written from YOUR birth chart and printed for you (worth $111), manifestation, how to work with the astrology of 2027, shadow work and new baddie besties, all for $88.",
     cta: "GRAB MY SEAT 🗽",
-    checkoutUrl: "https://buy.stripe.com/cNibJ2f2TaDZ8dQ4GF7kc1h",
+    checkoutUrl: "https://buy.stripe.com/8x2dRadYPeUf79M5KJ7kc1l",
     collectsBirth: true,
     venue: { name: "Fandi Mata", address: "74 Bayard St, Brooklyn, NY", mapUrl: "https://maps.google.com/?q=Fandi+Mata+74+Bayard+St+Brooklyn+NY" },
     bookingNotes: [
@@ -99,7 +99,7 @@ export const EVENTS: CosmicEvent[] = [
     ],
   },
   // The 2027 Manifestation Brunch (Betty, 8 Dec 2026): part workshop, part brunch, printed 2027 guide.: LA, Sunday 10 Jan 2027, Betty there in person,
-  // $111 for everyone, at Bacari Silver Lake again. Includes her own 2027 guide written from her chart (so
+  // $88 for everyone (was $111, Betty 14 Dec; the guide alone is "worth $111"), at Bacari Silver Lake again. Includes her own 2027 guide written from her chart (so
   // birth details are collected), the astrology to know for 2027 and manifestation exercises. TIME TBC: set
   // startsAt + dateLabel once Betty confirms, and update the time box in ManifestBrunch2027.tsx.
   {
@@ -114,15 +114,15 @@ export const EVENTS: CosmicEvent[] = [
     dateLabel: "Sunday 10th of January 2027 · time TBC · LA",
     startsAt: null,
     timezoneLabel: "Los Angeles",
-    price: 111,
-    priceText: "$111 · with Betty, in person",
+    price: 88,
+    priceText: "$88 · with Betty, in person",
     format: "In-person manifestation workshop brunch at Bacari Silver Lake, Los Angeles",
     image: "/events/brunch-mood/women-toasting.jpg",
     imageAlt: "A table of women clinking pink cocktails together at brunch",
     shortDescription:
-      "Part workshop, part brunch, with Betty in person in LA: your own 2027 astrology guide written from YOUR birth chart and printed for you, everything you need to know about the astrology of 2027 and manifestation exercises to make it your BIGGEST year yet.",
+      "Part workshop, part brunch, with Betty in person in LA: your own 2027 astrology guide written from YOUR birth chart and printed for you (worth $111), manifestation, how to work with the astrology of 2027, shadow work and new baddie besties, all for $88.",
     cta: "GRAB MY SEAT 🪩",
-    checkoutUrl: "https://buy.stripe.com/4gM5kE8EvaDZgKma0Z7kc1g",
+    checkoutUrl: "https://buy.stripe.com/dRmbJ29Iz27tfGi1ut7kc1k",
     collectsBirth: true,
     venue: { name: "Bacari Silver Lake", address: "3626 Sunset Blvd, Los Angeles, CA 90026", mapUrl: "https://maps.google.com/?q=Bacari+Silverlake+3626+Sunset+Blvd+Los+Angeles" },
     bookingNotes: [

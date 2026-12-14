@@ -5,7 +5,7 @@ import { getEvent } from "@/lib/events";
 import { SITE_URL } from "@/lib/site";
 
 // The 2027 Manifestation Brunch (Betty, 8 Dec 2026): part workshop, part brunch, printed 2027 guide. LA, Sunday 10 Jan 2027, Bacari Silver Lake,
-// Betty there in person, $111. Sits on the LA coven page under the Solstice dinner (#brunch-2027).
+// Betty there in person, $88 (was $111; the guide is shown as worth $111, Betty 14 Dec). Sits on the LA coven page under the Solstice dinner (#brunch-2027).
 // Time TBC: once startsAt is set in events.ts, swap the "time TBC" box for the real time.
 
 // One component, two cities (Betty, 8 Dec 2026: "nyc manifestation brunch same one for the following
@@ -35,9 +35,11 @@ const birthNote = "Your 2027 guide is written from YOUR chart, so I need your bi
 const TOAST = { src: "/events/brunch-mood/women-toasting.jpg", w: 1600, h: 1066, alt: "A table of women clinking pink cocktails together at brunch" };
 
 const GETS = [
-  ["📖", "Your own printed 2027 astrology guide", "Betty writes it from YOUR birth chart: where 2027 is lighting up your life, your money, your love life and the months to go BIG, printed and waiting for you at the table."],
-  ["🪐", "The astrology of 2027", "Everything you need to know about the big planet moves of the year and what they mean for YOU, explained in plain English by Betty herself."],
-  ["✨", "Manifestation exercises", "Journaling, scripting and saying your 2027 out loud, so you walk out with the year already written and a table of baddies holding you to it."],
+  ["📖", "Your own printed 2027 guide, worth $111", "Betty writes it from YOUR birth chart: where 2027 is lighting up your life, your money, your love life and the months to go BIG, printed and waiting for you at the table."],
+  ["🪐", "How to work with astrology in 2027", "The big planet moves of the year and what they mean for YOU, explained in plain English by Betty, so you know exactly when to push, when to rest and when to go all in."],
+  ["✨", "Manifesting your 2027", "Journaling, scripting and saying your 2027 out loud, so you walk out with the year already written and a table of baddies holding you to it."],
+  ["🖤", "Shadow work", "Clearing the fears, the old stories and the \"who do I think I am\" that keep you playing small, so none of it follows you into 2027."],
+  ["💞", "Your new baddie besties", "Women who get your ambitions, cheer every win and want to see you become ridiculously successful, around one table with you."],
   ["💖", "Betty, in person", "A whole morning with Betty at the table, answering your questions about your chart and your BIGGGG F*CKING LIFE."],
 ];
 
@@ -83,7 +85,7 @@ export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { 
             </h2>
             <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--dark)", marginTop: 22 }}>{c.dateLine}</div>
             <p style={{ fontFamily: pp, fontSize: "clamp(17px, 2vw, 20px)", lineHeight: 1.35, fontWeight: 800, color: "var(--dark)", margin: "10px 0 0", maxWidth: 560 }}>
-              Part workshop, part brunch, with Betty in person and your 2027 astrology guide printed and waiting for you.
+              Part workshop, part brunch, with Betty in person: manifesting, astrology, shadow work, new besties and your own 2027 guide printed and waiting for you.
             </p>
             <p style={{ fontSize: "clamp(16px, 1.9vw, 18px)", lineHeight: 1.6, fontWeight: 600, color: "var(--dark)", margin: "12px 0 0", maxWidth: 560 }}>
               A morning of manifesting, astrology and brunch to make 2027 the BIGGEST year of your life so far, with your own 2027 astrology guide written from YOUR birth chart, printed and waiting for you at the table.
@@ -91,8 +93,8 @@ export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { 
             <div className="flex flex-wrap items-stretch gap-3" style={{ marginTop: 24, maxWidth: 560 }}>
               <div style={{ ...frame, padding: "14px 18px", color: "var(--dark)" }}>
                 <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>your seat</div>
-                <div className="display" style={{ fontSize: 44, lineHeight: 1, marginTop: 6 }}>$111</div>
-                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>printed 2027 guide included</div>
+                <div className="display" style={{ fontSize: 44, lineHeight: 1, marginTop: 6 }}>$88</div>
+                <div style={{ fontSize: 13, fontWeight: 700, marginTop: 6 }}>includes your 2027 guide, worth $111</div>
               </div>
               <div style={{ ...frame, padding: "14px 18px", background: "var(--dark)", color: "#fff", flex: "1 1 220px" }}>
                 <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)" }}>{c.boxLabel}</div>
@@ -101,7 +103,7 @@ export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { 
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-3" style={{ marginTop: 22 }}>
-              <a href="#book-2027" className="no-underline" style={button("var(--dark)")}>grab my seat · $111 🪩</a>
+              <a href="#book-2027" className="no-underline" style={button("var(--dark)")}>grab my seat · $88 🪩</a>
             </div>
           </div>
           <div className="relative" style={{ paddingBottom: 90 }}>
@@ -139,19 +141,19 @@ export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { 
             <h2 className="display" style={{ fontSize: "clamp(36px, 6vw, 68px)", color: "#fff", lineHeight: 0.98 }}>
               grab your seat.
               <br />
-              <span className="pk">$111, with betty.</span>
+              <span className="pk">$88, with betty.</span>
             </h2>
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
-              <p style={{ margin: "0 0 14px", fontWeight: 800 }}>{c.day}: part workshop, part brunch, your printed 2027 astrology guide and Betty, in person.</p>
+              <p style={{ margin: "0 0 14px", fontWeight: 800 }}>{c.day}: part workshop, part brunch, your printed 2027 guide (worth $111) and Betty, in person.</p>
               <p style={{ margin: 0 }}>Pop your details in, pay securely with Stripe and Betty starts writing your 2027 guide from your chart. 💜</p>
             </div>
           </div>
           <EventBookingForm
             slug={event.slug}
-            cta="GRAB MY SEAT · $111 🪩"
+            cta="GRAB MY SEAT · $88 🪩"
             collectsBirth={event.collectsBirth}
             birthNote={birthNote}
-            priceNote="Secure checkout with Stripe · $111 USD one-off ticket"
+            priceNote="Secure checkout with Stripe · $88 USD one-off ticket"
           />
         </div>
       </section>
