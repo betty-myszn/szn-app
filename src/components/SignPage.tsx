@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import WaitlistForm from "@/components/WaitlistForm";
 import type { Metadata } from "next";
 import type { SignPageData } from "@/lib/sign-pages";
@@ -32,6 +33,14 @@ export function Btn({ href, external, children, style }: { href: string; externa
   return <Link href={href} className="no-underline" style={{ ...pill, ...style }}>{children}</Link>;
 }
 
+/** The sign pictures from the old Cosmic Co site (women for every sign, a lion for Leo), in /public/signs.
+ *  Aquarius has none yet, so its hero shows text only. */
+const SIGN_IMAGE: Record<string, { w: number; h: number }> = {
+  aries: { w: 1200, h: 683 }, taurus: { w: 1200, h: 549 }, gemini: { w: 1200, h: 571 }, cancer: { w: 1200, h: 604 },
+  leo: { w: 1200, h: 594 }, virgo: { w: 1200, h: 632 }, libra: { w: 1200, h: 594 }, scorpio: { w: 654, h: 648 },
+  sagittarius: { w: 1200, h: 600 }, capricorn: { w: 1200, h: 1200 }, pisces: { w: 1200, h: 1195 },
+};
+
 /** Search-facing wording, shared by the metadata, the h1 and the structured data. */
 function seoTitle(data: SignPageData) {
   return `${data.name} 2027 Horoscope: Your Big Dates + What They Mean`;
@@ -57,6 +66,7 @@ export function signPageMetadata(data: SignPageData): Metadata {
 
 export default function SignPage({ data }: { data: SignPageData }) {
   const lower = data.name.toLowerCase();
+  const img = SIGN_IMAGE[data.slug];
   const listSlug = `${data.slug}-list` as SignListSlug;
   const url = `${SITE_URL}/${data.slug}`;
   // Live posts only: season guides are written ahead and publish at the Sun's ingress, and the
@@ -95,8 +105,15 @@ export default function SignPage({ data }: { data: SignPageData }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* Hero */}
       <section className="px-5 md:px-8 py-16 md:py-24" style={{ background: "var(--dark)", color: "#fff" }}>
-        <div className="max-w-4xl mx-auto">
-          <h1 style={{ fontFamily: pp, fontSize: "clamp(44px, 9vw, 96px)", fontWeight: 800, letterSpacing: "-2px", lineHeight: 0.95, margin: 0 }}>
+        <div className={img ? "max-w-6xl mx-auto" : "max-w-4xl mx-auto"}>
+          <div className={img ? "grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 items-center" : undefined}>
+          {img && (
+            <div className="md:order-last">
+              <Image src={`/signs/${data.slug}.jpg`} alt={`${data.name} illustration`} width={img.w} height={img.h} priority sizes="(min-width: 768px) 560px, 100vw" style={{ width: "100%", height: "auto", borderRadius: 18, border: "2px solid #fff", display: "block" }} />
+            </div>
+          )}
+          <div>
+          <h1 style={{ fontFamily: pp, fontSize: img ? "clamp(44px, 7vw, 80px)" : "clamp(44px, 9vw, 96px)", fontWeight: 800, letterSpacing: "-2px", lineHeight: 0.95, margin: 0 }}>
             <span style={{ ...tag, display: "block", fontFamily: "inherit", letterSpacing: "0.16em", lineHeight: 1.4, color: "var(--pink)" }}>{data.glyph} {lower} 2027 horoscope · {data.hero.kicker.replace(/^\S+\s+\S+\s+/, "")}</span>
             {data.hero.title} <span className="pk">{data.hero.pink}</span>
           </h1>
@@ -104,6 +121,8 @@ export default function SignPage({ data }: { data: SignPageData }) {
           <div className="flex flex-wrap gap-3" style={{ marginTop: 26 }}>
             <a href="#list" className="btn-pink no-underline" style={{ ...pill, color: "var(--dark)" }}>join the {lower} list</a>
             <Btn href={`/baddie-sessions/${data.slug}`} style={{ border: "2px solid #fff", color: "#fff" }}>book {/^[aeiou]/.test(lower) ? "an" : "a"} {lower} session</Btn>
+          </div>
+          </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3" style={{ marginTop: 30 }}>
             {data.heroDates.map((d) => (
