@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { OfferHero, WaitlistBand } from "@/components/Offer";
 import CovenExplorer from "@/components/CovenExplorer";
 import CovenCountdown from "@/components/CovenCountdown";
@@ -8,6 +7,7 @@ import CovenJoinCta from "@/components/CovenJoinCta";
 import CovenOpenSwitch from "@/components/CovenOpenSwitch";
 import CovenStickyBar from "@/components/CovenStickyBar";
 import CovenNextClassBanner from "@/components/CovenNextClassBanner";
+import CovenIrlEvents from "@/components/CovenIrlEvents";
 import { MEMBER_QUOTES } from "@/lib/member-quotes";
 import { OFFERS, PODCAST, type OfferSlug } from "@/lib/offers";
 
@@ -537,21 +537,12 @@ export default function BaddieCovenPage() {
       {/* 07b · In LA? The in-person coven and the first Baddie Brunch (Betty, 17 Nov 2026). The $44 online
           coven does NOT include the brunch: $49 ticket, or upgrade to the $88 in-person coven. */}
       <Section bg="var(--lav-light)">
-        <div className="grid grid-cols-1 md:grid-cols-[1.1fr_0.9fr] gap-10 items-center">
-          <div>
-            <div className="tag mb-5">🌴 in LA?</div>
-            <h2 className="display" style={h2}>meet your coven <span className="pk">IRL in LA.</span></h2>
-            <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18 }}>LOS ANGELES BADDIESSSSS 🖤 Winter Solstice: A Coven Dinner is Monday 21st of December, 6:30pm to 9pm at The Wolves in Downtown LA, hosted by Sublime Luv, our LA Head Baddie.</p>
-            <p style={copy}>Solstice rituals to close out 2026, manifesting a BIGGGG 2027 and meeting your new baddie besties on the longest night of the year.</p>
-            <p style={{ ...copy, fontWeight: 700 }}>Anyone can grab a $33 seat, no membership needed. Want more of your LA girls? The in-person coven is $88 a month and gets you EVERYTHING online plus a free place at one Baddie Brunch every month.</p>
-            <Link href="/baddie-coven/la" className="no-underline" style={{ ...cta, marginTop: 10 }}>meet the LA coven 🌴</Link>
-          </div>
-          <Link href="/baddie-coven/la#dinner" className="no-underline" style={{ display: "block", position: "relative" }}>
-            <div style={{ border: "var(--border)", borderRadius: 18, overflow: "hidden", transform: "rotate(1.5deg)" }}>
-              <Image src="/events/bacari/candlelit-table.jpg" alt="A long dinner table set with candles, lilac flowers and velvet cushions" width={1200} height={1600} loading="eager" sizes="(max-width: 768px) 100vw, 480px" style={{ display: "block", width: "100%", height: "auto" }} />
-            </div>
-            <span className="holo-sticker" style={{ position: "absolute", left: 12, bottom: -14, transform: "rotate(-3deg)" }}>🖤 solstice coven dinner · mon 21st of december</span>
-          </Link>
+        <div className="tag mb-5">🪩 in real life</div>
+        <h2 className="display" style={h2}>meet your coven <span className="pk">IRL.</span></h2>
+        <p style={{ ...copy, marginTop: 22, fontWeight: 700, fontSize: 18, maxWidth: 760 }}>Brunches, dinners and rituals with me and your baddies, face to face, in LA and New York. Anyone can grab a seat, no membership needed, so pick your city and come meet your new besties. 💖</p>
+        <p style={{ ...copy, maxWidth: 760 }}>Want more of your LA girls? The in-person coven is $88 a month and gets you EVERYTHING online plus a free place at one Baddie Brunch every month. <Link href="/baddie-coven/la" style={{ color: "var(--dark)", textDecoration: "underline", fontWeight: 800 }}>Meet the LA coven 🌴</Link></p>
+        <div style={{ marginTop: 28 }}>
+          <CovenIrlEvents heading={false} />
         </div>
       </Section>
 

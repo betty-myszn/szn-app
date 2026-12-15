@@ -15,6 +15,7 @@ import { WORKSHOPS } from "@/lib/workshops";
 import { COVEN_CIRCLE, COVEN_MOONS, COVEN_NEXT, COVEN_ROOM_ID, COVEN_THEME, moonVisible } from "@/lib/coven-month";
 import QuantumLeapBand from "@/components/quantum-leap/QuantumLeapBand";
 import AstroMapNudge from "@/components/AstroMapNudge";
+import CovenIrlEvents from "@/components/CovenIrlEvents";
 import { qlPromoShowing, QL_PATH } from "@/lib/quantum-leap";
 import { PROPHECY_ACTIVATION } from "@/lib/meditations";
 import { getPrimaryGoal, type Goal } from "@/lib/goals-store";
@@ -339,6 +340,9 @@ export default function CovenHomePage() {
             {COVEN_NEXT && <p style={{ fontSize: "clamp(17px, 1.7vw, 19px)", lineHeight: 1.5, fontWeight: 700, margin: "14px 0 0", maxWidth: 640 }}>{COVEN_NEXT.line}</p>}
           </section>
         )}
+
+        {/* In-person events (15 Dec 2026): every published "irl" event in lib/events.ts, soonest first */}
+        <CovenIrlEvents />
 
         {/* Coven chat: moved up under the next circle (24 Nov 2026). The chat is the page members come
             back for most (10 of 17, and 6 of them on 2+ days), so it sits above the tiles and spells. */}

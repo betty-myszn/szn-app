@@ -20,7 +20,7 @@ export default function AstrologyClassesPage() {
     <>
       <Ticker
         variant="lav"
-        items={["the big astrology, explained", "watch in your own time", "rewatch as many times as you like", "the cosmic stuff that touches everyone"]}
+        items={["the big astrology, explained", "watch in your own time", "rewatch as many times as you like", "the planets moving all of us"]}
       />
 
       {/* Header */}
@@ -40,7 +40,7 @@ export default function AstrologyClassesPage() {
             The big astrology, <span className="pk">explained.</span>
           </h1>
           <p style={{ fontSize: 14, color: "var(--grey)", lineHeight: 1.8, maxWidth: 540, margin: "16px auto 0" }}>
-            The classes on the bigger cosmic stuff that touches all of us, from your Saturn return to the generational shift Pluto is driving right nowww, so you understand exactly what&apos;s moving in your life and whyyy.
+            The classes on the bigger astrology that touches all of us, from your Saturn return to the generational shift Pluto is driving right nowww, so you understand exactly what&apos;s moving in your life and whyyy.
           </p>
           <div className="mt-6">
             <Link

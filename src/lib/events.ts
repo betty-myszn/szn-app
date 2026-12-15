@@ -52,6 +52,9 @@ export interface CosmicEvent {
   priceText?: string;
   /** CSS object-position for the listing card crop, when the subject isn't centred. */
   imagePosition?: string;
+  /** In-person events: the day it happens (YYYY-MM-DD, local), for sorting and hiding it once it's
+   * over, even while the time is still TBC. */
+  day?: string;
   /** In-person events only: where we meet. */
   venue?: { name: string; address: string; mapUrl: string };
   /** Members on one of these Stripe prices come free: they claim a seat on the event page instead of
@@ -72,6 +75,7 @@ export const EVENTS: CosmicEvent[] = [
   // TIME TBC: set startsAt + dateLabel here and update its CITY entry in ManifestBrunch2027.tsx.
   {
     slug: "manifest-2027-brunch-nyc",
+    day: "2027-01-16",
     href: "/baddie-coven/nyc#brunch-2027",
     title: "The 2027 Manifestation Brunch, NYC",
     subtitle: "Part Workshop, Part Brunch, with Betty in New York",
@@ -104,8 +108,9 @@ export const EVENTS: CosmicEvent[] = [
   // startsAt + dateLabel once Betty confirms, and update the time box in ManifestBrunch2027.tsx.
   {
     slug: "manifest-2027-brunch",
+    day: "2027-01-10",
     href: "/baddie-coven/la#brunch-2027",
-    title: "The 2027 Manifestation Brunch",
+    title: "The 2027 Manifestation Brunch, LA",
     subtitle: "Part Workshop, Part Brunch, with Betty in LA",
     edition: "2027",
     badge: "LA Brunch with Betty · IRL",
@@ -136,6 +141,7 @@ export const EVENTS: CosmicEvent[] = [
   // that day (20:50 UTC), so the dinner is on the longest night itself.
   {
     slug: "winter-solstice-dinner",
+    day: "2026-12-21",
     href: "/baddie-coven/la#dinner",
     title: "Winter Solstice: A Coven Dinner",
     subtitle: "The Longest Night of the Year, in LA",
@@ -168,6 +174,7 @@ export const EVENTS: CosmicEvent[] = [
   // The $49 Payment Link closes itself after 9 sales (was 12, Betty 28 Nov). Food and drinks are paid at the restaurant.
   {
     slug: "baddie-brunch",
+    day: "2026-12-05",
     href: "/baddie-coven/la",
     title: "The Baddie Brunch",
     subtitle: "The First LA Coven Brunch",
@@ -352,7 +359,21 @@ export const EVENTS: CosmicEvent[] = [
 ];
 
 export const getEvent = (slug: string) => EVENTS.find((e) => e.slug === slug && e.status !== "draft");
-export const upcomingEvents = () => EVENTS.filter((e) => e.status === "published");
-export const pastEvents = () => EVENTS.filter((e) => e.status === "past");
+/** When the event happens, for sorting: the confirmed start, else its day (LA time), else never. */
+const eventTime = (e: CosmicEvent) => (e.startsAt ? Date.parse(e.startsAt) : e.day ? Date.parse(`${e.day}T12:00:00-08:00`) : Infinity);
+/** Over once a day has passed since it started, so a published event never sits under "upcoming". */
+const isOver = (e: CosmicEvent, now: number) => eventTime(e) + 86400000 < now;
+export const upcomingEvents = (now: number = Date.now()) =>
+  EVENTS.filter((e) => e.status === "published" && !isOver(e, now)).sort((a, b) => eventTime(a) - eventTime(b));
+export const pastEvents = (now: number = Date.now()) =>
+  EVENTS.filter((e) => e.status === "past" || (e.status === "published" && isOver(e, now))).sort((a, b) => eventTime(b) - eventTime(a));
 export const eventHref = (e: CosmicEvent) => e.href ?? `/events/${e.slug}`;
 export const priceLabel = (e: CosmicEvent) => e.priceText ?? (e.price === 0 ? "FREE" : `$${e.price} USD`);
+
+/** In-person events still to come, soonest first. */
+export const upcomingIrlEvents = (now: number = Date.now()) => upcomingEvents(now).filter((e) => e.kind === "irl");
+/** The city on an in-person event's sticker, from its badge ("LA Brunch with Betty" -> LOS ANGELES). */
+export const eventCity = (e: CosmicEvent) => {
+  const c = e.badge?.match(/^(LA|NYC)\b/)?.[1];
+  return c === "NYC" ? "NEW YORK" : c === "LA" ? "LOS ANGELES" : "IN PERSON";
+};

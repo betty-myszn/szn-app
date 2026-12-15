@@ -106,7 +106,7 @@ export default function MoonifestPage() {
       </section>
 
       <Band tag="money, magic & manifestation" title="bad b*tches have dreams to fund, money to manifest and" accent="magic to make.">
-        <p>Welcome to BAD B*TCHES MOONIFEST, our brand new cosmic workshop series combining astrology, money manifestation, shadow work, witchcraft and a little Full Moon magic.</p>
+        <p>Welcome to BAD B*TCHES MOONIFEST, our brand new magical workshop series combining astrology, money manifestation, shadow work, witchcraft and a little Full Moon magic.</p>
         <p>For our first edition, we&apos;re working with Taurus energy to explore money, self-worth, pleasure, abundance and everything we&apos;re ready to call into our lives.</p>
         <p><strong>This experience is PERSONAL.</strong></p>
         <p>Every attendee receives their own astrology report created specifically for their birth chart before the workshop.</p>
