@@ -24,6 +24,9 @@ export const pp = "var(--font-poppins), Poppins, sans-serif";
 export const tag: React.CSSProperties = { fontSize: 11, fontWeight: 800, letterSpacing: "0.16em", textTransform: "uppercase", marginBottom: 14 };
 export const h2: React.CSSProperties = { fontFamily: pp, fontSize: "clamp(30px, 5vw, 48px)", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.02, marginBottom: 18 };
 export const card: React.CSSProperties = { background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "20px 20px 18px" };
+// The tap-to-open bar that folds the long sections away on a phone.
+const fold: React.CSSProperties = { fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.06em", textTransform: "uppercase", cursor: "pointer", border: "var(--border)", borderRadius: 999, padding: "14px 22px", display: "inline-block", background: "#fff", color: "var(--dark)", listStyle: "none" };
+
 export const pill: React.CSSProperties = { fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.06em", textTransform: "uppercase", borderRadius: 999, padding: "14px 22px", display: "inline-block" };
 
 export function Btn({ href, external, children, style }: { href: string; external?: boolean; children: React.ReactNode; style?: React.CSSProperties }) {
@@ -68,6 +71,8 @@ export default function SignPage({ data }: { data: SignPageData }) {
   const lower = data.name.toLowerCase();
   const img = SIGN_IMAGE[data.slug];
   const listSlug = `${data.slug}-list` as SignListSlug;
+  const coven = data.offers.find((o) => /coven/i.test(o.name));
+  const moreOffers = data.offers.filter((o) => o !== coven);
   const url = `${SITE_URL}/${data.slug}`;
   // Live posts only: season guides are written ahead and publish at the Sun's ingress, and the
   // route revalidates hourly so a guide appears here the day it goes live.
@@ -135,6 +140,52 @@ export default function SignPage({ data }: { data: SignPageData }) {
         </div>
       </section>
 
+      {/* The list, straight after the hero: most visitors arrive cold from the sign's Instagram
+          account, and the free list is the one thing a stranger says yes to. */}
+      <section id="list" className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink)", borderBottom: "var(--border)", scrollMarginTop: 80 }}>
+        <div className="max-w-xl mx-auto">
+          <div style={{ ...tag, color: "var(--dark)" }}>💌 free</div>
+          <h2 style={{ ...h2, color: "var(--dark)" }}>{data.list.title}</h2>
+          <p style={{ fontSize: 16, lineHeight: 1.6, fontWeight: 600, color: "var(--dark)", marginBottom: 22 }}>{data.list.body}</p>
+          <div style={{ ...card, padding: 22 }}>
+            <WaitlistForm offer={listSlug} submitLabel={`join the ${lower} list`} />
+          </div>
+        </div>
+      </section>
+
+      {/* Two offers on show, the rest fold away further down */}
+      <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "#fff", borderBottom: "var(--border)" }}>
+        <div className="max-w-5xl mx-auto">
+          <div style={{ ...tag, color: "var(--dark)" }}>🪐 go deeper</div>
+          <h2 style={{ ...h2, color: "var(--dark)" }}>these are every {lower}&apos;s dates. <span className="pk">get YOURS.</span></h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div style={{ ...card, background: "var(--pink)", display: "flex", flexDirection: "column" }}>
+              <div style={{ fontSize: 28 }} aria-hidden="true">🪐</div>
+              <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 19, margin: "6px 0 2px" }}>Your Baddie Season: 2027</div>
+              <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: "0.04em", marginBottom: 10 }}>${BADDIE_SEASON_2027.report.priceUsd} · in your inbox within 48 hours</div>
+              <p style={{ fontSize: 15, lineHeight: 1.55, margin: "0 0 16px", flex: 1 }}>
+                Your 2027 read from YOUR whole birth chart and your Human Design, so you know exactly which months are your money months, your love months and your rest months, plus the power dates that are only yours.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Btn href={BADDIE_SEASON_2027.report.buyUrl} external style={{ background: "var(--dark)", color: "#fff" }}>get my 2027 report</Btn>
+                <Btn href={BADDIE_SEASON_2027.href} style={{ background: "#fff", color: "var(--dark)", border: "var(--border)" }}>see what&apos;s inside</Btn>
+              </div>
+            </div>
+            {coven && (
+              <div style={{ ...card, background: "var(--lav)", display: "flex", flexDirection: "column" }}>
+                <div style={{ fontSize: 28 }} aria-hidden="true">{coven.emoji}</div>
+                <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 19, margin: "6px 0 2px" }}>{coven.name}</div>
+                <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: "0.04em", marginBottom: 10 }}>{coven.price}</div>
+                <p style={{ fontSize: 15, lineHeight: 1.55, margin: "0 0 16px", flex: 1 }}>{coven.body}</p>
+                <div>
+                  <Btn href={coven.href} external={coven.external} style={{ background: "var(--dark)", color: "#fff" }}>{coven.cta}</Btn>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
       {/* Which Leo are you */}
       <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink)", borderBottom: "var(--border)" }}>
         <div className="max-w-5xl mx-auto">
@@ -169,7 +220,9 @@ export default function SignPage({ data }: { data: SignPageData }) {
         <div className="max-w-4xl mx-auto">
           <div style={{ ...tag, color: "var(--dark)" }}>🗓️ your {lower} year</div>
           <h2 style={{ ...h2, color: "var(--dark)" }}>your {lower} 2027 horoscope: <span className="pk">every big date.</span></h2>
-          <p style={{ fontSize: 15, lineHeight: 1.55, fontWeight: 600, marginBottom: 22 }}>All dates in US Eastern time.</p>
+          <details>
+          <summary style={fold}>see all {data.dates.length} big dates →</summary>
+          <p style={{ fontSize: 15, lineHeight: 1.55, fontWeight: 600, margin: "18px 0 22px" }}>All dates in US Eastern time.</p>
           <div className="grid gap-3">
             {data.dates.map((d) => (
               <div key={d.date + d.title} style={{ ...card, background: d.big ? "var(--dark)" : "#fff", color: d.big ? "#fff" : "var(--dark)" }} className="md:flex md:gap-5">
@@ -181,26 +234,7 @@ export default function SignPage({ data }: { data: SignPageData }) {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* The 2027 report: the natural upsell from a 2027 horoscope */}
-      <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink)", borderBottom: "var(--border)" }}>
-        <div className="max-w-4xl mx-auto">
-          <div style={{ ...tag, color: "var(--dark)" }}>🪐 your baddie season: 2027</div>
-          <h2 style={{ ...h2, color: "var(--dark)" }}>these are every {lower}&apos;s dates. your report has YOURS.</h2>
-          <p style={{ fontSize: 17, lineHeight: 1.6, fontWeight: 600, color: "var(--dark)", maxWidth: 720, margin: "0 0 18px" }}>
-            This page reads 2027 for everyone with {data.name} in her chart. Your personalised 2027 report reads it from YOUR whole birth chart and your Human Design, so you know exactly which months are your money months, your love months and your rest months, plus the power dates that are only yours.
-          </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" style={{ marginBottom: 22, maxWidth: 720 }}>
-            {["your 12-month astrology forecast", "your personal 2027 power dates", "your manifestation blueprint", "in your inbox within 48 hours"].map((x) => (
-              <div key={x} style={{ background: "#fff", border: "var(--border)", borderRadius: 12, padding: "10px 14px", fontSize: 15, fontWeight: 700, color: "var(--dark)" }}>✨ {x}</div>
-            ))}
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <Btn href={BADDIE_SEASON_2027.report.buyUrl} external style={{ background: "var(--dark)", color: "#fff" }}>get my 2027 report · ${BADDIE_SEASON_2027.report.priceUsd}</Btn>
-            <Btn href={BADDIE_SEASON_2027.href} style={{ background: "#fff", color: "var(--dark)", border: "var(--border)" }}>see what&apos;s inside</Btn>
-          </div>
+          </details>
         </div>
       </section>
 
@@ -217,9 +251,14 @@ export default function SignPage({ data }: { data: SignPageData }) {
               </div>
             ))}
           </div>
-          {data.feature.body.map((b) => (
-            <p key={b.slice(0, 24)} style={{ fontSize: 17, lineHeight: 1.65, fontWeight: 500, margin: "0 0 14px", maxWidth: 760 }}>{b}</p>
-          ))}
+          <details>
+            <summary style={{ ...fold, background: "transparent", color: "#fff", border: "2px solid #fff" }}>what it means for you →</summary>
+            <div style={{ marginTop: 18 }}>
+              {data.feature.body.map((b) => (
+                <p key={b.slice(0, 24)} style={{ fontSize: 17, lineHeight: 1.65, fontWeight: 500, margin: "0 0 14px", maxWidth: 760 }}>{b}</p>
+              ))}
+            </div>
+          </details>
           <div className="flex flex-wrap gap-3" style={{ marginTop: 18 }}>
             <a href="#list" className="btn-pink no-underline" style={{ ...pill, color: "var(--dark)" }}>{data.feature.cta}</a>
             <Btn href="/chart" style={{ border: "2px solid #fff", color: "#fff" }}>check my degrees</Btn>
@@ -255,7 +294,9 @@ export default function SignPage({ data }: { data: SignPageData }) {
         <div className="max-w-5xl mx-auto">
           <div style={{ ...tag, color: "var(--pink)" }}>🔥 do this, babe</div>
           <h2 style={{ ...h2, color: "#fff" }}>your 2027 <span className="pk">baddie moves.</span></h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <details>
+          <summary style={{ ...fold, background: "transparent", color: "#fff", border: "2px solid #fff" }}>see your {data.moves.length} moves →</summary>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginTop: 18 }}>
             {data.moves.map((m) => (
               <div key={m.title} style={card}>
                 <div style={{ fontSize: 28 }} aria-hidden="true">{m.emoji}</div>
@@ -264,6 +305,7 @@ export default function SignPage({ data }: { data: SignPageData }) {
               </div>
             ))}
           </div>
+          </details>
         </div>
       </section>
 
@@ -272,8 +314,10 @@ export default function SignPage({ data }: { data: SignPageData }) {
         <div className="max-w-5xl mx-auto">
           <div style={{ ...tag, color: "var(--dark)" }}>{data.glyph} made for {data.plural.toLowerCase()}</div>
           <h2 style={{ ...h2, color: "var(--dark)" }}>your {lower} <span className="pk">era</span>, with me.</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {data.offers.map((o) => {
+          <details>
+          <summary style={fold}>more ways to work with me →</summary>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginTop: 18 }}>
+            {moreOffers.map((o) => {
               const dark = o.bg === "var(--dark)";
               return (
                 <div key={o.name} style={{ ...card, background: o.bg, color: dark ? "#fff" : "var(--dark)", display: "flex", flexDirection: "column" }}>
@@ -288,6 +332,7 @@ export default function SignPage({ data }: { data: SignPageData }) {
               );
             })}
           </div>
+          </details>
         </div>
       </section>
 
@@ -346,17 +391,6 @@ export default function SignPage({ data }: { data: SignPageData }) {
         </p>
       </section>
 
-      {/* The list */}
-      <section id="list" className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink)", scrollMarginTop: 80 }}>
-        <div className="max-w-xl mx-auto">
-          <div style={{ ...tag, color: "var(--dark)" }}>💌 free</div>
-          <h2 style={{ ...h2, color: "var(--dark)" }}>{data.list.title}</h2>
-          <p style={{ fontSize: 16, lineHeight: 1.6, fontWeight: 600, color: "var(--dark)", marginBottom: 22 }}>{data.list.body}</p>
-          <div style={{ ...card, padding: 22 }}>
-            <WaitlistForm offer={listSlug} submitLabel={`join the ${lower} list`} />
-          </div>
-        </div>
-      </section>
     </main>
   );
 }
