@@ -72,7 +72,7 @@ export const LA_COVEN_CHECKOUT_URL = "https://buy.stripe.com/5kQbJ26wnh2n51E2yx7
 export const EVENTS: CosmicEvent[] = [
   // The NYC 2027 Manifestation Brunch (Betty, 8 Dec 2026): same as LA's, the following Saturday,
   // Sat 16 Jan 2027, $88 (was $111, Betty 14 Dec), Betty in person, at Fandi Mata, Williamsburg (Betty booked it, 8 Dec 2026).
-  // TIME TBC: set startsAt + dateLabel here and update its CITY entry in ManifestBrunch2027.tsx.
+  // Times from the bookings (15 Dec 2026): NYC 11:30am (OpenTable #16790, table for 7), LA 11am (Bacari garden, 6).
   {
     slug: "manifest-2027-brunch-nyc",
     day: "2027-01-16",
@@ -83,8 +83,8 @@ export const EVENTS: CosmicEvent[] = [
     badge: "NYC Brunch with Betty · IRL",
     kind: "irl",
     status: "published",
-    dateLabel: "Saturday 16th of January 2027 · time TBC · New York",
-    startsAt: null,
+    dateLabel: "Saturday 16th of January 2027 · 11:30am · New York",
+    startsAt: "2027-01-16T11:30:00-05:00",
     timezoneLabel: "New York",
     price: 88,
     priceText: "$88 · with Betty, in person",
@@ -99,7 +99,7 @@ export const EVENTS: CosmicEvent[] = [
     venue: { name: "Fandi Mata", address: "74 Bayard St, Brooklyn, NY", mapUrl: "https://maps.google.com/?q=Fandi+Mata+74+Bayard+St+Brooklyn+NY" },
     bookingNotes: [
       "I'm flying in to be there with you in person, and I'm writing your 2027 guide from your birth chart, printed and waiting for you at the table.",
-      "We're locking in the exact time right now, and I'll email it to you the moment it's confirmed.",
+      "We start at 11:30am, and your guide will be waiting at your seat.",
     ],
   },
   // The 2027 Manifestation Brunch (Betty, 8 Dec 2026): part workshop, part brunch, printed 2027 guide.: LA, Sunday 10 Jan 2027, Betty there in person,
@@ -116,8 +116,8 @@ export const EVENTS: CosmicEvent[] = [
     badge: "LA Brunch with Betty · IRL",
     kind: "irl",
     status: "published",
-    dateLabel: "Sunday 10th of January 2027 · time TBC · LA",
-    startsAt: null,
+    dateLabel: "Sunday 10th of January 2027 · 11am · LA",
+    startsAt: "2027-01-10T11:00:00-08:00",
     timezoneLabel: "Los Angeles",
     price: 88,
     priceText: "$88 · with Betty, in person",
@@ -132,7 +132,7 @@ export const EVENTS: CosmicEvent[] = [
     venue: { name: "Bacari Silver Lake", address: "3626 Sunset Blvd, Los Angeles, CA 90026", mapUrl: "https://maps.google.com/?q=Bacari+Silverlake+3626+Sunset+Blvd+Los+Angeles" },
     bookingNotes: [
       "I'm flying in to be there with you in person, and I'm writing your 2027 guide from your birth chart, printed and waiting for you at the table.",
-      "We're locking in the exact time right now, and I'll email it to you the moment it's confirmed.",
+      "We start at 11am, and your guide will be waiting at your seat.",
     ],
   },
   // Winter Solstice: A Coven Dinner (Betty, 8 Dec 2026; renamed from "Witchy Dinner" 13 Dec): LA, hosted by Sublime, Monday 21 Dec 2026,

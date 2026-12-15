@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 
 // The 2027 Manifestation Brunch (Betty, 8 Dec 2026): part workshop, part brunch, printed 2027 guide. LA, Sunday 10 Jan 2027, Bacari Silver Lake,
 // Betty there in person, $88 (was $111; the guide is shown as worth $111, Betty 14 Dec). Sits on the LA coven page under the Solstice dinner (#brunch-2027).
-// Time TBC: once startsAt is set in events.ts, swap the "time TBC" box for the real time.
+// LA 11am, NYC 11:30am local (from the bookings, 15 Dec 2026).
 
 // One component, two cities (Betty, 8 Dec 2026: "nyc manifestation brunch same one for the following
 // saturday too"). NYC venue + time are TBC: when they're set, fill in its CITY entry and events.ts.
@@ -14,15 +14,15 @@ type City = { side: { src: string; w: number; h: number; alt: string }; page: st
 const CITY: Record<string, City> = {
   "manifest-2027-brunch": {
     side: { src: "/events/bacari/patio-fire-pit.jpg", w: 1600, h: 1066, alt: "The Bacari Silver Lake patio, with a fire pit, string lights and bistro tables under the trees" },
-    page: "/baddie-coven/la", dateLine: "LA · Sunday 10th of January · Bacari Silver Lake", day: "Sunday 10th of January at Bacari Silver Lake",
-    boxLabel: "⏰ time TBC", boxTitle: "sunday brunch at bacari", boxNote: "we'll email you the exact time the moment it's locked in",
+    page: "/baddie-coven/la", dateLine: "LA · Sunday 10th of January · 11am · Bacari Silver Lake", day: "Sunday 10th of January at Bacari Silver Lake",
+    boxLabel: "⏰ 11am", boxTitle: "sunday brunch at bacari", boxNote: "Sunday 10th of January in Silver Lake",
     where: "Bacari Silver Lake", startDate: "2027-01-10",
     place: { "@type": "Place", name: "Bacari Silver Lake", address: { "@type": "PostalAddress", streetAddress: "3626 Sunset Blvd", addressLocality: "Los Angeles", addressRegion: "CA", postalCode: "90026", addressCountry: "US" } },
   },
   "manifest-2027-brunch-nyc": {
     side: { src: "/events/brunch-mood/pink-round-table.jpg", w: 1600, h: 1066, alt: "A round pink brunch table laid with plates, toast and coffee" },
-    page: "/baddie-coven/nyc", dateLine: "NYC · Saturday 16th of January · Fandi Mata, Williamsburg", day: "Saturday 16th of January at Fandi Mata in Williamsburg",
-    boxLabel: "⏰ time TBC", boxTitle: "saturday brunch at fandi mata", boxNote: "we'll email you the exact time the moment it's locked in",
+    page: "/baddie-coven/nyc", dateLine: "NYC · Saturday 16th of January · 11:30am · Fandi Mata, Williamsburg", day: "Saturday 16th of January at Fandi Mata in Williamsburg",
+    boxLabel: "⏰ 11:30am", boxTitle: "saturday brunch at fandi mata", boxNote: "Saturday 16th of January in Williamsburg",
     where: "Fandi Mata", startDate: "2027-01-16",
     place: { "@type": "Place", name: "Fandi Mata", address: { "@type": "PostalAddress", streetAddress: "74 Bayard St", addressLocality: "Brooklyn", addressRegion: "NY", addressCountry: "US" } },
   },
@@ -46,12 +46,12 @@ const GETS = [
 ];
 
 export const BRUNCH_2027_FAQS: [string, string][] = [
-  ["Is Betty really there for the 2027 Manifestation Brunch?", "YESSS, in person. She's flying in for it on Sunday 10th of January at Bacari Silver Lake."],
+  ["Is Betty really there for the 2027 Manifestation Brunch?", "YESSS, in person. She's flying in for it on Sunday 10th of January at 11am at Bacari Silver Lake."],
   ["Why do you need my birth details for the brunch?", "Betty writes your printed 2027 guide from YOUR chart, so she needs your birth date, time and place. They're stored privately and only used for your guide."],
 ];
 
 export const BRUNCH_2027_NYC_FAQS: [string, string][] = [
-  ["Is Betty really there for the NYC 2027 Manifestation Brunch?", "YESSS, in person. She's flying in for it on Saturday 16th of January at Fandi Mata in Williamsburg, and everyone who books gets the exact time by email the moment it's locked in."],
+  ["Is Betty really there for the NYC 2027 Manifestation Brunch?", "YESSS, in person. She's flying in for it on Saturday 16th of January at 11:30am at Fandi Mata in Williamsburg."],
   ["Why do you need my birth details for the brunch?", "Betty writes your printed 2027 guide from YOUR chart, so she needs your birth date, time and place. They're stored privately and only used for your guide."],
 ];
 
@@ -65,7 +65,7 @@ export default function ManifestBrunch2027({ slug = "manifest-2027-brunch" }: { 
     "@type": "Event",
     name: event.title,
     description: event.shortDescription,
-    startDate: c.startDate,
+    startDate: event.startsAt ?? c.startDate,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: "https://schema.org/EventScheduled",
     location: c.place,
