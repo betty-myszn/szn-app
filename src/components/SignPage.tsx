@@ -153,38 +153,43 @@ export default function SignPage({ data }: { data: SignPageData }) {
         </div>
       </section>
 
-      {/* Two offers on show, the rest fold away further down */}
-      <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "#fff", borderBottom: "var(--border)" }}>
-        <div className="max-w-5xl mx-auto">
-          <div style={{ ...tag, color: "var(--dark)" }}>🪐 go deeper</div>
-          <h2 style={{ ...h2, color: "var(--dark)" }}>these are every {lower}&apos;s dates. <span className="pk">get YOURS.</span></h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div style={{ ...card, background: "var(--pink)", display: "flex", flexDirection: "column" }}>
-              <div style={{ fontSize: 28 }} aria-hidden="true">🪐</div>
-              <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 19, margin: "6px 0 2px" }}>Your Baddie Season: 2027</div>
-              <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: "0.04em", marginBottom: 10 }}>${BADDIE_SEASON_2027.report.priceUsd} · in your inbox within 48 hours</div>
-              <p style={{ fontSize: 15, lineHeight: 1.55, margin: "0 0 16px", flex: 1 }}>
-                Your 2027 read from YOUR whole birth chart and your Human Design, so you know exactly which months are your money months, your love months and your rest months, plus the power dates that are only yours.
-              </p>
-              <div className="flex flex-wrap gap-3">
-                <Btn href={BADDIE_SEASON_2027.report.buyUrl} external style={{ background: "var(--dark)", color: "#fff" }}>get my 2027 report</Btn>
-                <Btn href={BADDIE_SEASON_2027.href} style={{ background: "#fff", color: "var(--dark)", border: "var(--border)" }}>see what&apos;s inside</Btn>
-              </div>
-            </div>
-            {coven && (
-              <div style={{ ...card, background: "var(--lav)", display: "flex", flexDirection: "column" }}>
-                <div style={{ fontSize: 28 }} aria-hidden="true">{coven.emoji}</div>
-                <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 19, margin: "6px 0 2px" }}>{coven.name}</div>
-                <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: "0.04em", marginBottom: 10 }}>{coven.price}</div>
-                <p style={{ fontSize: 15, lineHeight: 1.55, margin: "0 0 16px", flex: 1 }}>{coven.body}</p>
-                <div>
-                  <Btn href={coven.href} external={coven.external} style={{ background: "var(--dark)", color: "#fff" }}>{coven.cta}</Btn>
-                </div>
-              </div>
-            )}
+      {/* Banner three: the 2027 guide is the main thing every sign page points to. */}
+      <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--dark)", color: "#fff", borderBottom: "var(--border)" }}>
+        <div className="max-w-4xl mx-auto">
+          <Link href={BADDIE_SEASON_2027.href} style={{ display: "block", maxWidth: 560, marginBottom: 26 }}>
+            <Image src="/coven/baddie-2027-email-hero.jpg" alt="Your 2027 starts now: Betty in pink sequins beside May and August 2027 calendars with the big dates circled" width={1112} height={1000} sizes="(min-width: 768px) 560px, 100vw" style={{ width: "100%", height: "auto", borderRadius: 18, border: "2px solid #fff", display: "block" }} />
+          </Link>
+          <div style={{ ...tag, color: "var(--pink)" }}>🪐 your 2027 guide</div>
+          <h2 style={{ ...h2, color: "#fff" }}>
+            {lower}, find out how to <span className="pk">manifest more money</span>, live your best life and what you need to know for 2027.
+          </h2>
+          <p style={{ fontSize: 17, lineHeight: 1.6, fontWeight: 600, maxWidth: 720, margin: "0 0 18px" }}>
+            Your Baddie Season: 2027 reads YOUR whole birth chart and your Human Design, so you know exactly which months are your money months, your love months and your rest months, plus the power dates that are only yours.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" style={{ marginBottom: 22, maxWidth: 720 }}>
+            {["your 12-month astrology forecast", "your personal 2027 power dates", "your manifestation blueprint", "in your inbox within 48 hours"].map((x) => (
+              <div key={x} style={{ border: "2px solid #fff", borderRadius: 12, padding: "10px 14px", fontSize: 15, fontWeight: 700 }}>✨ {x}</div>
+            ))}
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Btn href={BADDIE_SEASON_2027.href} style={{ background: "var(--pink)", color: "var(--dark)" }}>get my 2027 guide →</Btn>
+            <Btn href={BADDIE_SEASON_2027.report.buyUrl} external style={{ border: "2px solid #fff", color: "#fff" }}>buy it now · ${BADDIE_SEASON_2027.report.priceUsd}</Btn>
           </div>
         </div>
       </section>
+
+      {/* The Coven, kept on show as a slim strip under the guide */}
+      {coven && (
+        <section className="px-5 md:px-8 py-10 md:py-12" style={{ background: "var(--lav)", borderBottom: "var(--border)" }}>
+          <div className="max-w-4xl mx-auto md:flex md:items-center md:gap-8">
+            <div style={{ flex: 1 }}>
+              <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 20 }}>{coven.emoji} {coven.name} <span style={{ fontSize: 14 }}>· {coven.price}</span></div>
+              <p style={{ fontSize: 15, lineHeight: 1.55, margin: "8px 0 16px" }}>{coven.body}</p>
+            </div>
+            <Btn href={coven.href} external={coven.external} style={{ background: "var(--dark)", color: "#fff" }}>{coven.cta}</Btn>
+          </div>
+        </section>
+      )}
 
       {/* Which Leo are you */}
       <section className="px-5 md:px-8 py-14 md:py-20" style={{ background: "var(--pink)", borderBottom: "var(--border)" }}>
