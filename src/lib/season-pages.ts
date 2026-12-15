@@ -261,3 +261,22 @@ export const SEASON_PAGES: Record<string, SeasonPage> = {
 };
 
 export const SEASON_SLUGS = Object.keys(SEASON_PAGES);
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+/** The year a season's current or next run STARTS in, so titles can say "Capricorn SZN 2026" while
+ *  it's on or coming up. Capricorn runs over New Year, so in early January it still says the year before. */
+export function seasonYear(dates: string, now: Date = new Date()): number {
+  const [start, end] = dates.split(" - ").map((d) => {
+    const [m, day] = d.trim().split(" ");
+    return { m: MONTHS.indexOf(m), d: Number(day) };
+  });
+  const y = now.getUTCFullYear();
+  const at = (yr: number, x: { m: number; d: number }) => Date.UTC(yr, x.m, x.d, 23, 59);
+  const wraps = end.m < start.m;
+  const t = now.getTime();
+  // Still inside last year's run (only possible for a season that wraps over New Year).
+  if (wraps && t <= at(y, end)) return y - 1;
+  const endThisRun = at(wraps ? y + 1 : y, end);
+  return t > endThisRun ? y + 1 : y;
+}

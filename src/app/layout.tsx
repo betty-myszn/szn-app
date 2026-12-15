@@ -31,11 +31,12 @@ export const metadata: Metadata = {
   // or resolves against the deploy preview host instead of the real domain.
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "MY SZN, Astrology, Manifestation + Sisterhood for Women Becoming HER",
+    // Brand name + founder first, so Google ties "MY SZN" to this site (Betty, 15 Dec 2026).
+    default: "MY SZN by Betty Andrews: Astrology + Manifestation for Women",
     template: "%s | MY SZN",
   },
   description:
-    "MY SZN is a universe of astrology, manifestation, creativity and sisterhood for women who want to be rich, confident and unapologetic: personalised money + confidence reports, The Bad B*tch Coven, 1:1 Baddie Sessions with Betty, The Bad B*tch Retreat, the podcast and the book.",
+    "MY SZN by Betty Andrews: astrology, Human Design and manifestation for women who want to be rich, confident and unapologetic. Personalised astrology reports, The Bad B*tch Coven, 1:1 Baddie Sessions with Betty, the podcast and the book.",
   // Default canonical for the home page. Every other route overrides it with its own, which is what
   // stops query-string and trailing-slash variants being indexed as separate pages.
   alternates: { canonical: "/" },
@@ -52,13 +53,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     siteName: SITE_NAME,
-    title: "MY SZN, a Universe for Women Becoming HER 💜",
-    description: "Astrology, manifestation, creativity and sisterhood for women who want to be rich, confident and completely obsessed with their lives. Reports, The Bad B*tch Coven, The Bad B*tch Retreat, the podcast and the book.",
+    title: "MY SZN by Betty Andrews 💜",
+    description: "Astrology, Human Design and manifestation for women who want to be rich, confident and completely obsessed with their lives. Reports, The Bad B*tch Coven, the podcast and the book.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "MY SZN, a Universe for Women Becoming HER 💜",
-    description: "Astrology, manifestation, creativity and sisterhood for women becoming HER. Reports, The Bad B*tch Coven, The Bad B*tch Retreat, the podcast and the book."
+    title: "MY SZN by Betty Andrews 💜",
+    description: "Astrology, Human Design and manifestation for women becoming HER. Reports, The Bad B*tch Coven, the podcast and the book."
   },
   robots: {
     index: true,

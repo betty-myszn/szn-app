@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { SEASON_PAGES, SEASON_SLUGS } from "@/lib/season-pages";
+import { SEASON_PAGES, SEASON_SLUGS, seasonYear } from "@/lib/season-pages";
 import { replayForSign } from "@/lib/workshops";
 import { OG_IMAGE } from "@/lib/site";
 import { JOIN_CTA } from "@/lib/cta";
@@ -19,6 +19,9 @@ export function generateStaticParams() {
 // stops junk URLs becoming thin indexable pages.
 export const dynamicParams = false;
 
+// Re-rendered daily so the year in the title rolls over on its own once a season ends.
+export const revalidate = 86400;
+
 export async function generateMetadata({
   params,
 }: {
@@ -28,8 +31,10 @@ export async function generateMetadata({
   const season = SEASON_PAGES[sign.toLowerCase()];
   if (!season) return {};
 
-  const title = `${season.name} Season ${season.dates}: Dates, Themes & Meaning`;
-  const description = `${season.name} season runs ${season.dates}. ${season.vibe} ${season.intro.slice(0, 110).trim()}...`;
+  // "[Sign] SZN" first: the "szn" searches are the ones this site already ranks on page 1 for.
+  const year = seasonYear(season.dates);
+  const title = `${season.name} SZN ${year}: Dates + What It Means For You`;
+  const description = `When is ${season.name} szn? ${season.name} season ${year} runs ${season.dates.replace(" - ", " to ")}. What ${season.name} szn means, the energy it brings and how to work with it in your own chart.`;
   const url = `/seasons/${sign.toLowerCase()}`;
 
   return {
@@ -73,6 +78,12 @@ export default async function SeasonPage({
   // this is a public page, so it would hand the members-only replay to anyone reading the HTML.
   const replayThumb = replay?.hasReplay ? replay.coverImage ?? null : null;
 
+  // The two questions people actually search ("when is X szn", "what does X szn mean"), answered in
+  // the first lines of the page and in FAQ structured data.
+  const year = seasonYear(season.dates);
+  const whenAnswer = `${season.name} szn, also called ${season.name} season, runs from ${season.dates.replace(" - ", " to ")} every year, while the Sun is in ${season.name}. The exact start can shift by a day from year to year.`;
+  const meanAnswer = `${season.name} szn is the stretch of the year when the Sun is in ${season.name}, ${/^[aeiou]/i.test(season.element) ? "an" : "a"} ${season.element.toLowerCase()} sign, so the energy for everyone turns toward ${season.theme.toLowerCase()}. ${season.vibe}`;
+
   // Breadcrumbs give Google the hierarchy for the SERP trail; the Article block tells it this page
   // is writing about a topic rather than another sales page.
   const jsonLd = {
@@ -84,6 +95,13 @@ export default async function SeasonPage({
           { "@type": "ListItem", position: 1, name: "Home", item: "https://itsmyszn.com" },
           { "@type": "ListItem", position: 2, name: "Zodiac Seasons", item: "https://itsmyszn.com/seasons" },
           { "@type": "ListItem", position: 3, name: `${season.name} Season`, item: `https://itsmyszn.com/seasons/${slug}` },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: [
+          { "@type": "Question", name: `When is ${season.name} szn?`, acceptedAnswer: { "@type": "Answer", text: whenAnswer } },
+          { "@type": "Question", name: `What does ${season.name} szn mean?`, acceptedAnswer: { "@type": "Answer", text: meanAnswer } },
         ],
       },
       {
@@ -126,6 +144,20 @@ export default async function SeasonPage({
           }}>
             {season.theme}
           </p>
+        </div>
+      </section>
+
+      {/* Quick answers to "when is X szn" and "what does X szn mean" */}
+      <section className="px-8 pt-14" aria-label={`${season.name} szn questions`}>
+        <div className="max-w-2xl mx-auto grid grid-cols-1 md:grid-cols-2" style={{ gap: 18 }}>
+          <div style={{ border: "var(--border)", borderRadius: 18, padding: "20px 22px", background: "var(--lav-light)" }}>
+            <h2 style={{ fontFamily: pp, fontSize: 20, fontWeight: 800, margin: "0 0 8px", color: "var(--dark)" }}>When is {season.name} szn?</h2>
+            <p style={{ fontSize: 15, lineHeight: 1.7, margin: 0, color: "var(--dark)" }}>{whenAnswer}</p>
+          </div>
+          <div style={{ border: "var(--border)", borderRadius: 18, padding: "20px 22px", background: "var(--pink-light)" }}>
+            <h2 style={{ fontFamily: pp, fontSize: 20, fontWeight: 800, margin: "0 0 8px", color: "var(--dark)" }}>What does {season.name} szn mean?</h2>
+            <p style={{ fontSize: 15, lineHeight: 1.7, margin: 0, color: "var(--dark)" }}>{meanAnswer}</p>
+          </div>
         </div>
       </section>
 
