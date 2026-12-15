@@ -125,7 +125,7 @@ export default function Home() {
           </div>
           <div style={{ position: "relative", alignSelf: "center" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="hero-cutout" src="/hero-cutout.png" alt="" aria-hidden="true" />
+            <img className="hero-cutout" src="/hero-cutout.webp" alt="" aria-hidden="true" />
           </div>
         </div>
       </section>
@@ -270,7 +270,7 @@ export default function Home() {
               <div style={{ fontFamily: poppins, fontSize: 13, fontWeight: 800, letterSpacing: "0.1em", textTransform: "uppercase", marginTop: 16, color: "var(--pink)" }}>listen →</div>
             </div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/myszn-podcast.png" alt="The MY SZN podcast cover" style={{ width: "clamp(110px, 16vw, 190px)", aspectRatio: "1", objectFit: "cover", borderRadius: 14, border: "1.5px solid #fff", transform: "rotate(3deg)" }} />
+            <img src="/myszn-podcast.webp" alt="The MY SZN podcast cover" style={{ width: "clamp(110px, 16vw, 190px)", aspectRatio: "1", objectFit: "cover", borderRadius: 14, border: "1.5px solid #fff", transform: "rotate(3deg)" }} />
           </Link>
           <Link href="/book" className="no-underline offer-card grid grid-cols-[1fr_auto] gap-5 items-center" style={{ background: "var(--pink-light)", color: "var(--dark)", border: "var(--border)", borderRadius: 22, padding: "26px 24px" }}>
             <div>
@@ -305,9 +305,9 @@ export default function Home() {
       {/* ─── 13. CLOSE ─── */}
       <section className="px-5 md:px-8 bg-glitter" style={{ paddingTop: 88, paddingBottom: 96, position: "relative", overflow: "hidden" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="close-money" src="/cosmic-money.png" alt="" aria-hidden="true" />
+        <img className="close-money" src="/cosmic-money.webp" alt="" aria-hidden="true" />
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="close-planet" src="/cosmic-planet.png" alt="" aria-hidden="true" />
+        <img className="close-planet" src="/cosmic-planet.webp" alt="" aria-hidden="true" />
         <div className="max-w-4xl mx-auto text-center" style={{ position: "relative", zIndex: 1 }}>
           <h2 className="display" style={{ fontSize: "clamp(38px, 7vw, 88px)", color: "#fff", lineHeight: 0.98 }}>
             it&apos;s your

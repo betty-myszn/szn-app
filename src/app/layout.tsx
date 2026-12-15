@@ -171,6 +171,7 @@ export default function RootLayout({
               { label: "coven", href: "/baddie-coven" },
               { label: "podcast", href: "/podcast" },
               { label: "book", href: "/book" },
+              { label: "human design chart", href: "/human-design-chart" },
               { label: "blog", href: "/blog" },
               { label: "privacy", href: "/privacy" },
               { label: "terms", href: "/terms" },

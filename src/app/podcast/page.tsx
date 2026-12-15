@@ -33,7 +33,7 @@ export default function PodcastPage() {
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center md:justify-end">
             <Image
-              src="/myszn-podcast.png"
+              src="/myszn-podcast.webp"
               alt="MY SZN Podcast cover art"
               width={752}
               height={754}

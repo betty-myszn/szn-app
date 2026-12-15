@@ -57,7 +57,7 @@ export default function MoneyWorkshopPage() {
     <>
       <OfferHero
         offer="money-workshop"
-        art={<HeroArt src="/cosmic-money.png" />}
+        art={<HeroArt src="/cosmic-money.webp" />}
         tone="pink"
         kicker="free live workshop · sunday 15 november"
         title="your money era"

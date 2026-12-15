@@ -265,7 +265,7 @@ export default function BaddieSessionsPage() {
       <section className="px-5 md:px-8" style={{ background: "var(--pink-light)", borderBottom: "var(--border)", paddingTop: 80, paddingBottom: 84 }}>
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] gap-10 items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/betty-founder.png" alt="Betty Andrews, founder of MY SZN" style={{ width: "100%", maxWidth: 380, borderRadius: 24, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5", transform: "rotate(-2deg)", boxShadow: "10px 12px 0 var(--dark)" }} />
+          <img src="/betty-founder.webp" alt="Betty Andrews, founder of MY SZN" style={{ width: "100%", maxWidth: 380, borderRadius: 24, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5", transform: "rotate(-2deg)", boxShadow: "10px 12px 0 var(--dark)" }} />
           <div>
             <div className="mb-4"><span className="holo-sticker">✦ meet your coach</span></div>
             <h2 className="display" style={{ fontSize: "clamp(32px, 5vw, 58px)", lineHeight: 1 }}>hi, i&apos;m betty. <span className="pk">your personal baddie coach.</span> <span style={{ fontSize: "0.55em" }}>💜</span></h2>

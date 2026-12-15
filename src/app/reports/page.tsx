@@ -312,7 +312,7 @@ export default function ReportsPage() {
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-[280px_1fr] gap-10 items-center">
           <div className="holo-edge" style={{ borderRadius: 18, maxWidth: 280, width: "100%", overflow: "hidden" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/betty-founder.png" alt="Betty Andrews" style={{ width: "100%", maxWidth: 280, aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "center 20%", display: "block", borderRadius: 18 }} /></div>
+            <img src="/betty-founder.webp" alt="Betty Andrews" style={{ width: "100%", maxWidth: 280, aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "center 20%", display: "block", borderRadius: 18 }} /></div>
           <div style={{ color: "var(--dark)" }}>
             <div className="mb-5"><span className="holo-sticker" style={{ transform: "rotate(-2deg)" }}>✦ who&apos;s writing it</span></div>
             <h2 className="display" style={{ fontSize: "clamp(30px, 5vw, 54px)", lineHeight: 1 }}>

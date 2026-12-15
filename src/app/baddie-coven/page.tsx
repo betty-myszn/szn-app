@@ -40,12 +40,12 @@ const pp = "var(--font-poppins), Poppins, sans-serif";
 const PICS = {
   becoming: "/coven/baddie-money-pink.jpg",
   creative: "/astrology-journaling.png",
-  astrology: "/cosmic-planet.png",
-  money: "/cosmic-money.png",
+  astrology: "/cosmic-planet.webp",
+  money: "/cosmic-money.webp",
   witchy: "/eclipse-moon.png",
   shadow: "/libra-moon.png",
   people: "/coven/baddie-moon-crown.jpg",
-  betty: "/betty-founder.png",
+  betty: "/betty-founder.webp",
 };
 
 // 03: her future self, one trait per card.

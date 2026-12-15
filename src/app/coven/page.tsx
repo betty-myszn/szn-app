@@ -86,9 +86,9 @@ const TILE_COLOURS: CSSProperties[] = [
 ];
 
 function spellArt(name: string): string {
-  if (/money/i.test(name)) return "/cosmic-money.png";
+  if (/money/i.test(name)) return "/cosmic-money.webp";
   if (/cord/i.test(name)) return "/eclipse-moon.png";
-  if (/power/i.test(name)) return "/cosmic-planet.png";
+  if (/power/i.test(name)) return "/cosmic-planet.webp";
   return "/disco-planet.png";
 }
 

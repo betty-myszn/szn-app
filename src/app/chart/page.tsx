@@ -172,9 +172,13 @@ export default function ChartPage() {
           </div>
 
           <p style={{ fontSize: 14, lineHeight: 1.8, color: "var(--dark)", marginTop: 28, textAlign: "center" }}>
-            Curious what the current sky is asking of you?{" "}
+            Curious what the planets are asking of you right now?{" "}
             <Link href="/seasons" className="pk" style={{ fontWeight: 700 }}>
               Read up on every zodiac season
+            </Link>
+            , or go deeper into your design with the{" "}
+            <Link href="/human-design-chart" className="pk" style={{ fontWeight: 700 }}>
+              free Human Design chart calculator
             </Link>
             .
           </p>

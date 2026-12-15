@@ -51,7 +51,7 @@ export default function AstrologyPage() {
             </div>
             <div className="bg-glitter" style={{ position: "relative", minHeight: 260, display: "grid", placeItems: "center", padding: "24px 18px 56px" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/cosmic-planet.png" alt="" style={{ display: "block", width: "min(340px, 86%)", height: "auto" }} />
+              <img src="/cosmic-planet.webp" alt="" style={{ display: "block", width: "min(340px, 86%)", height: "auto" }} />
               {pc.portalHouse && <span className="holo-sticker" style={{ position: "absolute", left: 16, bottom: 18, transform: "rotate(-4deg)" }}>✨ {ORD[pc.portalHouse]} house portal</span>}
             </div>
             <HoloStar size={52} style={{ top: 18, right: "40%" }} />

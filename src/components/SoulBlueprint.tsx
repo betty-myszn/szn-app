@@ -74,7 +74,7 @@ export default function SoulBlueprint({
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/cosmic-planet.png"
+              src="/cosmic-planet.webp"
               alt=""
               aria-hidden="true"
               loading="lazy"

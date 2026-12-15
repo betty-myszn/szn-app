@@ -247,6 +247,6 @@ export const SIGN_SESSION_OFFERINGS: BaddieSession[] = SIGN_SESSIONS.map((s) => 
   slug: s.slug, number: "06", emoji: s.emoji, name: signSessionName(s),
   tagline: s.tagline, body: s.body, after: s.after, reviews: [], focus: s.focus,
   cta: `Book your ${s.nick} session`, standalone: true,
-  image: "/betty-founder.png", imagePosition: "center 20%",
+  image: "/betty-founder.webp", imagePosition: "center 20%",
   accent: s.accent, accentInk: s.accentInk, bookingUrl: s.bookingUrl, stripePriceId: s.stripePriceId,
 }));

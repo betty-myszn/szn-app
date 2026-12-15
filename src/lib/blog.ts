@@ -801,8 +801,9 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   // Every date and degree below comes from the app's own Swiss Ephemeris (lib/sky-bank.ts for the
   // lunations and stations, ingresses computed the same way), in New York time to match the calendar.
-  // The next four season guides, written ahead and held back by goLiveAt until the exact moment
-  // the Sun enters each sign (New York time, from the same Swiss Ephemeris as lib/sky-bank.ts).
+  // The next four season guides, written ahead and held back by goLiveAt. From Capricorn 2026 on they
+  // go live 7 to 10 days BEFORE the Sun enters the sign (Betty, 15 Dec 2026), so they're indexed
+  // before people start searching. Future guides: set goLiveAt about 10 days before the ingress.
   {
     slug: "scorpio-season-2026",
     title: "It's Scorpio Season, Baby: Your Scorpio Season 2026 Guide",
@@ -1170,9 +1171,10 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Capricorn Season 2026 runs 21 December to 20 January 2027. The key dates, the Cancer full moon, the Capricorn new moon, Mars retrograde, journal prompts and affirmations.",
     category: "zodiac-signs",
-    publishedAt: "2026-12-21",
-    updatedAt: "2026-12-21",
-    goLiveAt: "2026-12-21T20:50:00Z",
+    // Live 6 days early (Betty, 15 Dec 2026) so Google has it indexed before searches peak.
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    goLiveAt: "2026-12-15T17:00:00Z",
     readingMinutes: 5,
     excerpt:
       "The solstice opens the season of the CEO. The dates, the themes, Mars retrograde in Virgo, the journal prompts and the affirmations for building a 2027 that lasts.",
@@ -1276,9 +1278,10 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Aquarius Season 2027 runs 20 January to 18 February. The key dates, the solar eclipse in Aquarius, Mercury retrograde, journal prompts and affirmations for the season.",
     category: "zodiac-signs",
-    publishedAt: "2027-01-20",
-    updatedAt: "2027-01-20",
-    goLiveAt: "2027-01-20T07:29:00Z",
+    // Live 10 days before the ingress so Google has it indexed before searches peak.
+    publishedAt: "2027-01-10",
+    updatedAt: "2027-01-10",
+    goLiveAt: "2027-01-10T14:00:00Z",
     readingMinutes: 5,
     excerpt:
       "A solar eclipse in Aquarius, Pluto and the North Node in the sign, and Uranus turning direct. The dates, the themes, the journal prompts and the affirmations.",

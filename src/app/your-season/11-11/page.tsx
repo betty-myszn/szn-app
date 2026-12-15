@@ -122,7 +122,7 @@ export default function ElevenElevenHome() {
           <section className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
               { href: "/your-season/11-11/know", img: "/coven/baddie-moon-crown.jpg", kicker: "deep dive 01", title: "what you need to know.", line: "The numbers, the signs, how your intuition talks, and the sky that's holding the portal open this week." },
-              { href: "/your-season/11-11/astrology", img: "/cosmic-planet.png", kicker: "deep dive 02", title: "manifest with your astrology.", line: "Your portal house, your two timelines, your Venus, Jupiter and Mercury, and where your chart says YES." },
+              { href: "/your-season/11-11/astrology", img: "/cosmic-planet.webp", kicker: "deep dive 02", title: "manifest with your astrology.", line: "Your portal house, your two timelines, your Venus, Jupiter and Mercury, and where your chart says YES." },
               { href: "/your-season/11-11/exercises", img: "/coven/betty-coven-card.jpg", kicker: "the exercises", title: "walk through the portal.", line: "All 17 workshop exercises, one at a time, from naming your loop to the threshold ritual." },
             ].map((t) => (
               <Link key={t.href} href={t.href} className="no-underline holo-edge" style={card}>

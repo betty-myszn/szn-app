@@ -235,7 +235,7 @@ export default function RichBtchRisingProgrammePage() {
             <span style={{ fontFamily: pp, fontSize: 18, fontWeight: 800 }}>{PRICE} founding price, opening {START}</span>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/cosmic-money.png" alt="" aria-hidden="true" width={700} height={513} style={{ display: "block", width: "min(240px, 60vw)", height: "auto", transform: "rotate(-8deg)" }} />
+          <img src="/cosmic-money.webp" alt="" aria-hidden="true" width={700} height={513} style={{ display: "block", width: "min(240px, 60vw)", height: "auto", transform: "rotate(-8deg)" }} />
         </div>
       </Band>
 

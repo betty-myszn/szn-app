@@ -67,7 +67,7 @@ export default function GiftGuideIndex() {
                 <img
                   key={g.slug}
                   src={g.img}
-                  alt=""
+                  alt={`${g.name} by ${g.brand}, a gift for a ${title(sign)}`}
                   loading="lazy"
                   style={{ left: `${PEEK[i].l}%`, top: `${PEEK[i].t}%`, width: `${PEEK[i].w}%`, transform: `rotate(${PEEK[i].r}deg)` }}
                 />

@@ -550,7 +550,7 @@ export default function RetreatPage() {
       <section className="px-5 md:px-8" style={{ background: "#fff", borderBottom: "var(--border)", paddingTop: 80, paddingBottom: 84 }}>
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] gap-10 items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/betty-founder.png" alt="Betty Andrews, founder of MY SZN" loading="lazy" style={{ width: "100%", maxWidth: 360, borderRadius: 24, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5", transform: "rotate(-2deg)", boxShadow: "10px 12px 0 var(--pink)" }} />
+          <img src="/betty-founder.webp" alt="Betty Andrews, founder of MY SZN" loading="lazy" style={{ width: "100%", maxWidth: 360, borderRadius: 24, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5", transform: "rotate(-2deg)", boxShadow: "10px 12px 0 var(--pink)" }} />
           <div>
             <Heading tag="who's holding the space" title="hi, i'm betty." accent="i'll be with you the whole way." />
             <div className="offer-copy" style={{ marginTop: 20 }}>

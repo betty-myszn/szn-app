@@ -195,7 +195,7 @@ export default function BadBtchReportPage() {
       <section className="px-5 md:px-8" style={{ background: "var(--lav-light)", borderBottom: "var(--border)", paddingTop: 80, paddingBottom: 84 }}>
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-[300px_1fr] gap-10 items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/betty-founder.png" alt="Betty Andrews" style={{ width: "100%", maxWidth: 300, aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "center 20%", border: "var(--border)", borderRadius: 18 }} />
+          <img src="/betty-founder.webp" alt="Betty Andrews" style={{ width: "100%", maxWidth: 300, aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "center 20%", border: "var(--border)", borderRadius: 18 }} />
           <div style={{ color: "var(--dark)" }}>
             <div className="tag mb-5">why i made this</div>
             <h2 className="display" style={{ fontSize: "clamp(30px, 5vw, 54px)", lineHeight: 1 }}>

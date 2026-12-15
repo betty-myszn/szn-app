@@ -104,7 +104,7 @@ export default function SignSessionPage({ s }: { s: SignSession }) {
       <section className="px-5 md:px-8" style={{ background: "#fff", borderBottom: "var(--border)", paddingTop: 64, paddingBottom: 68 }}>
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-[200px_1fr] gap-8 items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/betty-founder.png" alt="Betty Andrews" style={{ width: "100%", maxWidth: 220, borderRadius: 20, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5", transform: "rotate(-2deg)", boxShadow: "8px 10px 0 var(--pink)" }} />
+          <img src="/betty-founder.webp" alt="Betty Andrews" style={{ width: "100%", maxWidth: 220, borderRadius: 20, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5", transform: "rotate(-2deg)", boxShadow: "8px 10px 0 var(--pink)" }} />
           <div>
             <h2 className="display" style={{ fontSize: "clamp(28px, 4.5vw, 46px)", lineHeight: 1 }}>hi, i&apos;m betty. <span className="pk">your baddie coach.</span></h2>
             <p style={{ fontSize: 16, lineHeight: 1.65, margin: "14px 0 0" }}>Astrologer, manifestation coach and shadow work witch, with twenty years as a coach, business consultant and strategist and thousands of women coached around the world. I take your chart and point all of it at the life you want.</p>

@@ -6,7 +6,7 @@ export default function MeetBetty() {
     <section className="px-5 md:px-8" style={{ background: "#fff", borderBottom: "var(--border)", paddingTop: 76, paddingBottom: 80 }}>
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-[0.9fr_1.1fr] gap-10 items-center">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/betty-founder.png" alt="Betty Andrews, founder of MY SZN" style={{ width: "100%", borderRadius: 24, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5" }} />
+        <img src="/betty-founder.webp" alt="Betty Andrews, founder of MY SZN" style={{ width: "100%", borderRadius: 24, border: "var(--border)", objectFit: "cover", aspectRatio: "4 / 5" }} />
         <div>
           <div className="tag mb-5">meet your coach</div>
           <h2 className="display" style={{ fontSize: "clamp(34px, 6vw, 70px)", color: "var(--dark)", lineHeight: 1 }}>

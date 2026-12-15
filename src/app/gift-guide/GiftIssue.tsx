@@ -174,7 +174,7 @@ export default function GiftIssue({ guide, dates }: { guide: GiftGuide; dates: s
                 onClick={() => open(i)}
               >
                 <span className={s.num}>{i + 1}</span>
-                <GiftArt gift={g} />
+                <GiftArt gift={g} sign={guide.sign} />
               </button>
             ))}
 
@@ -230,7 +230,7 @@ export default function GiftIssue({ guide, dates }: { guide: GiftGuide; dates: s
             </div>
             <div className={s.body}>
               <div className={s.thumb}>
-                <GiftArt gift={gift} />
+                <GiftArt gift={gift} sign={guide.sign} />
               </div>
               <div style={{ minWidth: 0 }}>
                 <div className={s.dnum}>no.{current + 1}</div>
@@ -293,10 +293,11 @@ export default function GiftIssue({ guide, dates }: { guide: GiftGuide; dates: s
   );
 }
 
-function GiftArt({ gift }: { gift: Gift }) {
+// Descriptive alt text so the products can show up in Google Images for "gifts for a [sign]".
+function GiftArt({ gift, sign }: { gift: Gift; sign: string }) {
   if (gift.img) {
     // eslint-disable-next-line @next/next/no-img-element
-    return <img src={gift.img} alt="" loading="lazy" decoding="async" />;
+    return <img src={gift.img} alt={`${gift.name} by ${gift.brand}, a gift for a ${title(sign)}`} loading="lazy" decoding="async" />;
   }
   return <ReportArt />;
 }
