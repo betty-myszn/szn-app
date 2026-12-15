@@ -27,7 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/baddie-coven/la`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/baddie-sessions`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     ...SIGN_SESSIONS.map((s) => ({ url: `${SITE_URL}/baddie-sessions/${s.slug}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.7 })),
-    { url: `${SITE_URL}/retreat`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/book`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/seasons`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
