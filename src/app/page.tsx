@@ -296,7 +296,7 @@ export default function Home() {
           <div>
             <div className="tag mb-3">✨ start for free</div>
             <h2 className="display" style={{ fontSize: "clamp(28px, 4.5vw, 48px)", color: "var(--dark)", lineHeight: 1 }}>get your free <span className="pk">birth chart.</span></h2>
-            <p style={{ fontSize: 16, lineHeight: 1.7, marginTop: 12, maxWidth: 520 }}>Your full chart in under a minute, so you can see exactly what you&apos;re working with before you pick a door.</p>
+            <p style={{ fontSize: 16, lineHeight: 1.7, marginTop: 12, maxWidth: 520 }}>Your full chart in under a minute, so you can see exactly what you&apos;re working with before you choose where to start.</p>
           </div>
           <Button href="/chart" tone="pink">get my chart</Button>
         </div>
@@ -315,7 +315,7 @@ export default function Home() {
             <span className="pk">szn, baby.</span>
           </h2>
           <p style={{ fontSize: 17, lineHeight: 1.8, color: "rgba(255,255,255,0.85)", maxWidth: 620, margin: "26px auto 0", fontWeight: 500 }}>
-            Rich, rested, resourced, wildly in love with yourself and extremely difficult to control, that&apos;s the plan, so pick the door that&apos;s calling you loudest and walk straight through it.
+            Rich, rested, resourced, wildly in love with yourself and extremely difficult to control, that&apos;s the plan, so pick whatever&apos;s calling you loudest and go get it, babe.
           </p>
           <div className="flex flex-wrap justify-center gap-3" style={{ marginTop: 34 }}>
             {UNIVERSE.map((o) => (

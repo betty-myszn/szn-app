@@ -120,7 +120,11 @@ export default function WorkshopsClient() {
               lineHeight: 1.05,
             }}
           >
-            {(now === null ? season.sign : seasonOfNextWorkshop(now, season.sign)).toLowerCase()} szn is about to <span className="pk">hit different.</span>
+            {upcoming.length === 0 ? (
+              <>your next live class is <span className="pk">landing soon.</span></>
+            ) : (
+              <>{seasonOfNextWorkshop(now, season.sign).toLowerCase()} szn is about to <span className="pk">hit different.</span></>
+            )}
           </h2>
           {member && (
             <p style={{ fontSize: 14, color: "var(--grey)", lineHeight: 1.8, maxWidth: 540, margin: "16px auto 0" }}>

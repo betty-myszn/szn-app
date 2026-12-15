@@ -1,10 +1,11 @@
 // Promo band for /saturn-neptune-direct, on the homepage and the Coven home.
-// Time-sensitive: hides itself after 31 Jan 2027, when it stops being news.
+// Time-sensitive: the copy is about the weekend of 10 to 12 Dec 2026, so it hides itself from 14 Dec 2026
+// (Betty, 15 Dec 2026). The /saturn-neptune-direct page itself stays up.
 
 import Link from "next/link";
 
 const pp = "var(--font-poppins), Poppins, sans-serif";
-const SHOW_UNTIL = Date.parse("2027-02-01T00:00:00Z");
+const SHOW_UNTIL = Date.parse("2026-12-14T08:00:00Z");
 
 export default function SaturnNeptuneBand({ inCoven = false }: { inCoven?: boolean }) {
   if (Date.now() >= SHOW_UNTIL) return null;

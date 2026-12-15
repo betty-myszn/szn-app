@@ -169,7 +169,6 @@ export default function RootLayout({
               // every page.
               { label: "reports", href: "/reports" },
               { label: "coven", href: "/baddie-coven" },
-              { label: "retreat", href: "/retreat" },
               { label: "podcast", href: "/podcast" },
               { label: "book", href: "/book" },
               { label: "blog", href: "/blog" },

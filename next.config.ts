@@ -39,6 +39,9 @@ const nextConfig: NextConfig = {
       { source: "/club/calendar", destination: "/coven/calendar", permanent: false },
       { source: "/club/diary", destination: "/coven/diary", permanent: false },
       { source: "/money-blueprint", destination: "/reports/rich-btch-rising", permanent: false },
+      // The Tulum retreat (4 to 9 Jan 2027) is cancelled (Betty, 8 Dec 2026). The page code is kept; remove
+      // this line to bring a retreat back.
+      { source: "/retreat", destination: "/baddie-coven", permanent: false },
       // The Baddie Style Report moved from the 1:1 sessions to the reports hub (8 Nov 2026).
       { source: "/baddie-sessions/style", destination: "/reports#style-report", permanent: false },
     ];

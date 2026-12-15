@@ -12,6 +12,7 @@ import { hasActiveAccess } from "@/lib/membership-access";
 import { getSeasonEmbodiment } from "@/lib/season-embodiment";
 import { loadRoomMessages, type ChatMessage } from "@/lib/chat-rooms";
 import { WORKSHOPS } from "@/lib/workshops";
+import { SOLSTICE_AT, SOLSTICE_UNLOCK_AT, SOLSTICE_HREF, SOLSTICE_BANNER_UNTIL } from "@/lib/winter-solstice";
 import { COVEN_CIRCLE, COVEN_MOONS, COVEN_NEXT, COVEN_ROOM_ID, COVEN_THEME, moonVisible } from "@/lib/coven-month";
 import QuantumLeapBand from "@/components/quantum-leap/QuantumLeapBand";
 import AstroMapNudge from "@/components/AstroMapNudge";
@@ -37,6 +38,7 @@ const HERO_ART: Record<string, string> = {
 };
 
 const HUB_LINKS = [
+  ["👑", "winter solstice", "/your-season/winter-solstice"],
   ["🌕", "gemini full moon", "/your-season/gemini-full-moon"],
   ["♀", "the goddess day", "/your-season/friday-13"],
   ["🔮", "11/11 portal + replay", "/your-season/11-11"],
@@ -65,6 +67,7 @@ const CATCH_UP: { at: number; href: string; title: string; line: string; cta: st
   { at: Date.parse("2026-11-13T00:00:00Z"), href: "/your-season/friday-13", title: "♀ friday the 13th: the goddess day portal", line: "Venus and Mercury went direct together. The ritual and spell are still waiting for you.", cta: "open the portal →" },
   { at: Date.parse("2026-11-15T00:00:00Z"), href: "/my-chart/lilith", title: "🖤 lilith: money + power activation", line: "Your guided hypnosis and goddess activation, plus your own Lilith page with your shadow work and Lilith money era.", cta: "meet your lilith →" },
   { at: Date.parse("2026-11-24T14:53:00Z"), href: "/your-season/gemini-full-moon", title: "🌕 the gemini full moon portal", line: "Where it landed in your chart, the old story to rewrite and the twins ritual, still glowing.", cta: "open the portal →" },
+  { at: SOLSTICE_AT, href: SOLSTICE_HREF, title: "👑 the winter solstice portal", line: "Where the light returns in your chart, the longest night ritual, the Capricorn crown spell and your journal questions.", cta: "open the portal →" },
   { at: SAG_NEW_MOON_AT, href: SAG_NEW_MOON_HREF, title: "🌑 the sagittarius new moon", line: "Where the last New Moon of 2026 landed in your chart, plus your affirmations and ritual to plant it.", cta: "read yours →" },
 ];
 
@@ -157,7 +160,7 @@ export default function CovenHomePage() {
   const mainTiles = MAIN_HREFS.map((h) => hubLinks.find(([, , href]) => href === h)).filter((t): t is string[] => !!t);
   const moreTiles = hubLinks.filter(([, , href]) => !MAIN_HREFS.includes(href) && !CATCH_UP.some((c) => c.href === href));
   const missed = now === null ? [] : CATCH_UP
-    .filter((c) => c.at <= now && now - c.at <= 21 * 86400000 && !(geminiLive && c.href === "/your-season/gemini-full-moon") && !(sagMoonLive && (c.href === SAG_NEW_MOON_HREF || c.href === "/your-season/gemini-full-moon")))
+    .filter((c) => c.at <= now && now - c.at <= 21 * 86400000 && !(c.href === SOLSTICE_HREF && now < SOLSTICE_BANNER_UNTIL) && !(geminiLive && c.href === "/your-season/gemini-full-moon") && !(sagMoonLive && (c.href === SAG_NEW_MOON_HREF || c.href === "/your-season/gemini-full-moon")))
     .sort((a, b) => b.at - a.at)
     .slice(0, 2);
 
@@ -274,6 +277,22 @@ export default function CovenHomePage() {
 
         {/* This month's astro map window for her chart */}
         <AstroMapNudge />
+
+        {now !== null && now < SOLSTICE_BANNER_UNTIL && (
+          // Winter Solstice portal (21 Dec 2026): teaser until it opens on 17 Dec, then the live portal.
+          <Link href={SOLSTICE_HREF} className="no-underline holo-edge bg-glitter grid grid-cols-1 md:grid-cols-[1.3fr_0.7fr] items-center" style={{ borderRadius: 26, overflow: "hidden", color: "#fff", padding: "clamp(24px, 3.6vw, 40px)", gap: 18 }}>
+            <div>
+              <span className="holo-sticker" style={{ display: "inline-block", transform: "rotate(-2deg)" }}>{now < SOLSTICE_UNLOCK_AT ? "🔒 opens thursday 17th of december" : "👑 monday 21st of december"}</span>
+              <h2 className="display" style={{ fontSize: "clamp(36px, 5.2vw, 62px)", lineHeight: 0.98, marginTop: 14, color: "#fff" }}>{now < SOLSTICE_UNLOCK_AT ? "THE WINTER SOLSTICE IS COMING, WITCHES. 🌑👑" : "THE WINTER SOLSTICE PORTAL IS OPEN. 🌑👑"}</h2>
+              <p style={{ fontSize: 17, lineHeight: 1.5, fontWeight: 600, margin: "10px 0 0", maxWidth: 520 }}>The longest night of the year and the Sun in Capricorn: your personal solstice guide from YOUR chart, the longest night ritual, the Capricorn crown spell and your journal questions to close out 2026.</p>
+              <span style={{ ...pinkBtn, marginTop: 18, border: "2px solid #fff" }}>{now < SOLSTICE_UNLOCK_AT ? "see what's coming →" : "enter the solstice portal →"}</span>
+            </div>
+            <div className="hd-foil" style={{ justifySelf: "center", border: "var(--border)", borderRadius: 22, padding: "18px 28px", textAlign: "center", color: "var(--dark)", transform: "rotate(3deg)", boxShadow: "6px 6px 0 #fff" }}>
+              <div className="display" style={{ fontSize: "clamp(72px, 10vw, 112px)", lineHeight: 0.9 }}>{"\u2651\uFE0E"}</div>
+              <div style={{ fontFamily: pp, fontSize: 12, fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase", marginTop: 8 }}>0° capricorn · 12:50pm LA</div>
+            </div>
+          </Link>
+        )}
 
         {geminiLive && (
           <>
