@@ -33,7 +33,7 @@ const COPY: Record<OfferSlug, { subject: string; heading: string; body: string[]
     subject: "You're on The Bad B*tch Report list 💜",
     heading: "OMGGGG you're in",
     body: [
-      "You just joined the waitlist for The Bad B*tch Report, your personalised confidence report, which honestly counts as your first act of taking up MORE space.",
+      "You just joined the waitlist for The Bad B*tch Report, your personalised astrology + Human Design guide, which honestly counts as your first act of taking up MORE space.",
       "Every woman has her own flavour of baddie written into her chart, so your report reads yours: your power, your visibility, your boundaries and the exact moments you shrink to keep everyone else comfortable.",
       "The moment it opens you'll hear it from me first, before anybody else gets a look in.",
     ],

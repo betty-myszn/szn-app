@@ -20,7 +20,7 @@ export function signOffers(slug: string, name: string, chiron: string): SignOffe
       emoji: "💜",
       name: "The Bad B*tch Report",
       price: "$111 · in your inbox within 48 hours",
-      body: `Nine chapters on who you are when nobody's shrinking you, written for the sign AND house of alllll fifteen of your placements, so your ${name} energy reads like YOU and absolutely nobody elseee. Your Money Era, your Visibility Power, your Dark Femme, the lot. 💜`,
+      body: `Twenty-eight chapters on money, love, manifestation, magic and your next f*cking level, read from your astrology AND your Human Design, so your ${name} energy reads like YOU and absolutely nobody elseee. Your Millionaire Blueprint, your Lovergirl Blueprint, your Villain Origin Story, the lot. 💜`,
       href: BBR_BUY_URL,
       external: true,
       cta: "get my report",

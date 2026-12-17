@@ -56,7 +56,7 @@ export const OFFERS: Record<OfferSlug, Offer> = {
     emoji: "💜",
     name: "The Bad B*tch Report",
     href: "/reports/bad-btch-report",
-    line: "your personalised astrology blueprint for becoming the main character of your own life",
+    line: "your personalised astrology + Human Design guide to money, love, manifestation, magic and a big f*cking life",
     price: "$111",
     brevoEnv: "BREVO_LIST_BAD_BTCH_REPORT",
     brevoList: 22,

@@ -15,7 +15,7 @@ const pp = "var(--font-poppins), Poppins, sans-serif";
 export const metadata: Metadata = {
   title: "Personalised Astrology Reports for Money + Confidence",
   description:
-    "MY SZN's personalised astrology reports, written by Betty from your exact birth chart: The Bad B*tch Report for confidence, power and visibility ($111, in your inbox within 48 hours), Rich B*tch Rising for money, wealth and self-worth ($111, in your inbox within 48 hours) and The Baddie Style Report for your colours, shapes and key outfits ($111).",
+    "MY SZN's personalised astrology reports, written by Betty from your exact birth chart: The Bad B*tch Report for money, love, manifestation and magic across your astrology and Human Design ($111, in your inbox within 48 hours), Rich B*tch Rising for money, wealth and self-worth ($111, in your inbox within 48 hours) and The Baddie Style Report for your colours, shapes and key outfits ($111).",
   alternates: { canonical: "/reports" },
   openGraph: {
     title: "MY SZN Reports 💸💜",
@@ -36,9 +36,9 @@ const REPORTS = [
     status: "on sale now",
     name: "the bad b*tch report",
     promise: "become the main character of your own damn life.",
-    body: "Nine chapters on the woman you are when nobody's shrinking you, everything that's been keeping you small, and the big, outrageous, slightly unhinged life your chart has been pointing at this WHOLE time, written for the sign AND the house of all fifteen of your placements, so it reads like YOU and absolutely nobody elseee. 💜",
-    inside: ["Your Bad B*tch DNA", "Your Money Era", "Your Visibility Power", "Your Desire + Magnetism", "Your F*ck Around & Find Out Energy", "Your Dark Femme + Power", "The Shadow Keeping You Small", "Your Big Dream Energy", "Become That B*tch"],
-    extras: ["6 affirmations", "6 journal prompts", "5 bad b*tch moves", "two 30-day challenges", "your main character dates", "a letter from her"],
+    body: "Your personalised guide to money, love, manifestation, magic and creating a big f*cking life, with twenty-eight chapters in six parts reading your astrology AND your Human Design, your patterns, your soul purpose and the way YOU are built to manifest, so it reads like you and absolutely nobody elseee. 💜",
+    inside: ["Who the f*ck are you", "Rich b*tch energy", "Love, sex & magnetism", "Meet your dark side", "Your manifestation magic", "Your next f*cking level"],
+    extras: ["28 chapters", "your birth chart + bodygraph", "14 rituals + tools", "your power dates", "two 30-day challenges", "a printable cheat sheet", "a letter from your future self"],
     price: "$111",
     delivery: "in your inbox within 48 hours",
     cta: { label: "get my report", href: BBR_BUY_URL, external: true },
@@ -99,14 +99,14 @@ const CHANGES = [
 
 // Everything inside The Bad B*tch Report, from its own sales page.
 const TAKE_HOME = [
-  ["📕", "A gorgeous PDF, yours foreverrr", "Nine chapters laid out to read in bed, print, highlight and scribble ALLLL over, saved on your phone for the days you need reminding exactly how much of a baddie you are."],
-  ["🔭", "Fifteen placements, each read twice", "Every placement is read by its sign AND its house, so your pages are built from your exact combination, and two women with the same Sun get two completely different reports. Sorry to your horoscope app. 😘"],
-  ["✨", "Six affirmations with instructions", "Two each from your Venus, your Saturn and your North Node, each with a line telling you exactly when to say it (usually right before you discount yourself againnn)."],
-  ["✍️", "Six journal prompts that go deep", "Pulled from your South Node, your Chiron and your North Node, so you're journaling about YOUR patterns, and yesss, it gets juicy."],
-  ["👠", "Five Bad B*tch Moves", "One for your money, two for your power and two for your big dream, each one a real thing to go and DO this month, preferably while everyone else is still talking about it. 🔥"],
-  ["🏃‍♀️", "Two 30-day challenges", "Sixty days of becoming her, week by week, built from your North Node sign and house. Accountability, but make it astrology. 🪐"],
-  ["🎬", "Your main character dates", "The days in the next 90 when the sky is pointing straight at YOU, from your new and full moons to the Sun, Venus, Mars and Jupiter crossing your chart. Diary them, then plan your big moves like the CEO you are."],
-  ["💌", "A letter from her", "Your future self writes the final page from the life your chart says you're building. Keep tissues nearby, she gets emotional."],
+  ["📕", "Twenty-eight chapters in six parts", "Who you are, your money, your love life, your dark side, your manifestation magic and your next level, laid out to read in bed, print, highlight and scribble ALLLL over."],
+  ["🔭", "Astrology AND Human Design", "Your chart, sign AND house, read alongside your Human Design, so two women with the same Sun get two completely different reports. Sorry to your horoscope app. 😘"],
+  ["🪞", "Four parts in every chapter", "Your Blueprint, The Deep Dive, The Mirror and The Bad B*tch Expression, so every chapter goes deep, with a whole part of the report just for your shadow."],
+  ["🔮", "The Bad B*tch Toolkit", "Fourteen rituals and practices for your chart, from money and love rituals to astrotapping™ EFT scripts, shadow work prompts and an emergency guide for when you're losing your sh*t."],
+  ["🗓️", "Your power dates", "The dates to put in your diary immediately, so you plan your big moves like the CEO you are."],
+  ["👠", "Two 30-day challenges", "Sixty days of becoming her, week by week, built from your North Node. Accountability, but make it astrology. 🪐"],
+  ["📌", "Your Bad B*tch Cheat Sheet", "One printable page with your Big Three, Human Design, superpower, soul purpose, money gifts, mantra and next big move."],
+  ["💌", "A letter from your future self", "She writes the final page from the life you're building. Keep tissues nearby, she gets emotional."],
 ] as const;
 
 // Rich B*tch Rising's practical layer, from its own sales page (15 Oct 2026 copy).
@@ -134,7 +134,7 @@ const FAQ = [
   ["If you're new to astrology", "Babe, you don't need to know your rising from your elbow. Every placement is explained in plain bestie language as you read, so you'll finish knowing your chart better than half the astrology accounts on your feed. 😘"],
   ["If you don't know your birth time", "Tick \"I don't know my birth time\" on the page after you pay and we work with what we've got. Your signs stay accurate, and the house sections are where a birth time makes the biggest difference, so if you can sweet-talk it out of a birth certificate or a family member, it's sooo worth the text."],
   ["How you get it", "The Bad B*tch Report and Rich B*tch Rising land in your inbox as a gorgeous PDF within 48 hours of buying, and a confirmation email with your birth details hits the second you pay, so you can double-check we've got them righttt. For The Baddie Style Report I email you first for your sizes, your budget and your style goals, then I go shopping and send it over. 👗"],
-  ["Which one to start with", "If money is the LOUDEST thing in your life right now, start with Rich B*tch Rising. For everything else (confidence, visibility, desire, power and your big, outrageous dream) start with The Bad B*tch Report, which has a whole money chapter of its own anyway, orrr get both and become completely unstoppable. 💸💜"],
+  ["Which one to start with", "If money is the LOUDEST thing in your life right now, start with Rich B*tch Rising. For everything else (who you are, love, magic, your dark side and your big, outrageous dream) start with The Bad B*tch Report, which has a whole money part of its own anyway, orrr get both and become completely unstoppable. 💸💜"],
   ["Who writes it", "Me, Betty, hiii. Every word comes from writing I've done for every sign and every house, matched to your exact chart and put together by hand for every single order, with a LOT of love and a candle lit. 🕯️"],
 ] as const;
 
@@ -319,7 +319,7 @@ export default function ReportsPage() {
               hiii my love, <span className="pk">i&apos;m betty.</span>
             </h2>
             <p style={{ fontSize: 17, lineHeight: 1.75, marginTop: 20, fontWeight: 500 }}>
-              I wrote these reports as the conversation I&apos;d have with you if we sat down with your chart between us, a very large coffee and absolutely zero filterrr, so every word is mine, every sign and every house got its own writing, and the version you get is matched to YOUR exact placements. Some of it will feel like a compliment, some of it will feel like being caught red-handed, and both are EXACTLY the point. 💖
+              I wrote these reports as the conversation I&apos;d have with you if we sat down with your chart between us, a very large coffee and absolutely zero filterrr, so every word is mine, every sign and every house got its own writing, and the version you get is matched to YOUR exact placements. Some of it will feel like a love letter and some of it will feel like your bestie finally saying the thing out loud, and you need BOTH, my love. 💖
             </p>
           </div>
         </div>
