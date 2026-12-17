@@ -135,6 +135,12 @@ const REPORT = [
   "Affirmations written for your chart",
 ];
 
+const ACTIVATION_STAGES = [
+  ["The ancestral release", "Exploring inherited beliefs, generational patterns and unconscious loyalty to struggle."],
+  ["The inner child healing", "Working with the childhood experiences and emotional conditioning that may have taught you to shrink, sacrifice or fear receiving more."],
+  ["The expansion", "Connecting with your future self and expanding your emotional capacity to experience a BIGGGGG life in 2027."],
+] as const;
+
 const JOURNEY = [
   { t: "explore", bg: "#fff", ink: "var(--dark)", items: ["Your mother wound and how to reparent yourself, if that's part of your story", "The roles you were given in your family", "What emotional security means to YOU", "The relationships and family dynamics you wish had been different, and the grief that comes with that"] },
   { t: "release", bg: "var(--dark)", ink: "#fff", items: ["The guilt of having a better life than the one you inherited", "Your loyalty to financial and emotional struggle", "Needing your family's approval", "The belief that suffering makes you more deserving", "Your job as everyone's emotional caretaker", "The identities you took on to feel safe, loved and accepted"] },
@@ -292,6 +298,15 @@ export default function LineagePlotTwistPage() {
             <p style={{ fontSize: 16, lineHeight: 1.6, margin: "0 0 12px", color: "#fff" }}>Through guided ancestral work, inner child healing and manifestation practices, we&apos;re exploring the inherited emotional patterns, scarcity beliefs and unconscious family loyalties that are limiting your capacity to receive MORE.</p>
             <p style={{ fontSize: 16, lineHeight: 1.6, margin: "0 0 12px", color: "#fff" }}>We&apos;re giving the little girl within you permission to dream BIGGGGG, while expanding your capacity as an adult to hold more wealth, love, success, visibility, pleasure and freedom in 2027.</p>
             <p style={{ fontSize: 16, lineHeight: 1.6, margin: "0 0 14px", color: "#fff" }}>You get to honour your ancestors without repeating their struggles, and you get to create a life that goes beyond what previous generations believed was possible.</p>
+            <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.12em", textTransform: "uppercase", margin: "4px 0 10px", color: "var(--pink)" }}>the three stages</p>
+            <div className="grid gap-3" style={{ marginBottom: 16 }}>
+              {ACTIVATION_STAGES.map(([t, b], i) => (
+                <div key={t} style={{ border: "2px solid #fff", borderRadius: 16, padding: "14px 16px" }}>
+                  <div style={{ fontFamily: pp, fontWeight: 800, fontSize: 17, color: "#fff" }}><span style={{ color: "var(--pink)" }}>{String(i + 1).padStart(2, "0")}</span> {t}</div>
+                  <p style={{ fontSize: 15, lineHeight: 1.55, margin: "6px 0 0", color: "#fff" }}>{b}</p>
+                </div>
+              ))}
+            </div>
             <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 18, lineHeight: 1.4, margin: 0, color: "var(--pink)" }}>Because babe, your inheritance doesn&apos;t have to be your destiny.</p>
           </div>
         </div>
