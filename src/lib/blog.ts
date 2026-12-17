@@ -1340,17 +1340,17 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "The Lineage Plot Twist: your Cancer full moon, written for YOUR chart",
+        heading: "Your Cancer Full Moon Report, written for YOUR chart",
         body: [
           "Your sign gives you the headline, and your birth chart gives you the whole story, because this full moon lands in one exact house of your chart and sets off your own planets in a way nobody else's does.",
-          "The Lineage Plot Twist is my end-of-year emotional liberation experience: your personalised Cancer Full Moon report, written by hand from your birth chart, showing exactly where she lands for you, your natal Moon and 4th house, the inherited patterns worth exploring and what you're releasing before 2027, plus my ancestral healing, inner child work and manifestation activation, recorded by me.",
-          "Your lineage can have a plot twist, babe. We're leaving the generational baggage in 2026, because we've got some BIGGGGG lives to live.",
-          "It's $66, there are only 10, and your report arrives within 48 hours of your birth details landing. [Claim your Lineage Plot Twist here](/reports/full-moon-cancer), babe.",
+          "My Cancer Full Moon Report is my end-of-year emotional liberation experience: your personalised Cancer Full Moon report, written by hand from your birth chart, showing exactly where she lands for you, your natal Moon and 4th house, the inherited patterns worth exploring and what you're releasing before 2027, plus my ancestral healing, inner child work and manifestation activation, recorded by me.",
+          "Stop playing small for them in 2026, babe. We're leaving the generational baggage in 2026, because we've got some BIGGGGG lives to live.",
+          "It's $66, there are only 10, and your report arrives within 48 hours of your birth details landing. [Claim your Cancer Full Moon Report here](/reports/full-moon-cancer), babe.",
         ],
       },
     ],
     cta: {
-      heading: "Your lineage can have a plot twist, babe",
+      heading: "Stop playing small for them in 2026, babe",
       body: "Your personalised Cancer Full Moon report written from your birth chart, plus my ancestral healing, inner child work and manifestation activation. $66, only 10.",
       label: "get my report",
       href: "/reports/full-moon-cancer",
@@ -1358,7 +1358,7 @@ export const BLOG_POSTS: BlogPost[] = [
     closing: {
       heading: "walk into 2027 held, rested and",
       pink: "ready",
-      body: "The Lineage Plot Twist: your personalised Cancer Full Moon report plus my ancestral healing, inner child work and manifestation activation. $66, only 10.",
+      body: "Your personalised Cancer Full Moon report plus my ancestral healing, inner child work and manifestation activation. $66, only 10.",
       label: "get my report 🌕",
       href: "/reports/full-moon-cancer",
     },

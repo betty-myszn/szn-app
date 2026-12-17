@@ -4,7 +4,7 @@ import { OfferCards } from "@/components/Offer";
 import { BBR_REVIEWS, RBR_REVIEWS } from "@/lib/report-reviews";
 import { OG_IMAGE } from "@/lib/site";
 
-// THE LINEAGE PLOT TWIST: the Cancer Full Moon report + ancestral healing, inner child + manifestation
+// CANCER FULL MOON REPORT: the Cancer Full Moon report + ancestral healing, inner child + manifestation
 // manifestation activation, sold as one offer (Betty's campaign brief, 17 Dec 2026). $66, only 10.
 // Swiss Ephemeris: full moon exact 24 Dec 2026 01:28 UTC = 23 Dec, 8:28pm New York (2°13' Cancer, Sun 2°13' Capricorn),
 // Neptune 1°39' Aries square both within a degree, Mercury enters Capricorn 25 Dec 1:22pm, Capricorn New Moon
@@ -13,12 +13,12 @@ import { OG_IMAGE } from "@/lib/site";
 // are collected on /order/details straight after payment, and the webhook sends template 97 (src/lib/email/bad-btch-report.ts).
 
 export const metadata: Metadata = {
-  title: "The Lineage Plot Twist: Cancer Full Moon Report + Ancestral Healing, Inner Child + Manifestation Activation",
+  title: "Cancer Full Moon Report + Ancestral Healing, Inner Child + Manifestation Activation",
   description:
     "The last full moon of 2026 is in Cancer. Your personalised Cancer Full Moon report written from your birth chart, plus Betty's ancestral healing, inner child work and manifestation activation. $66, only 10.",
   alternates: { canonical: "/reports/full-moon-cancer" },
   openGraph: {
-    title: "The Lineage Plot Twist: your Cancer Full Moon ♋️🌕",
+    title: "Your Cancer Full Moon Report ♋️🌕",
     description: "Release the emotional inheritance you don't want to carry into 2027. Personalised report + ancestral healing, inner child work and manifestation activation.",
     url: "/reports/full-moon-cancer",
     type: "website",
@@ -180,7 +180,7 @@ const FAQ = [
   ["Is this therapy?", "No. This is astrology, shadow work, inner child work and manifestation, made with love, and it sits beautifully alongside therapy without replacing it. If something heavy comes up, please take it to a professional you trust."],
 ] as const;
 
-export default function LineagePlotTwistPage() {
+export default function CancerFullMoonReportPage() {
   return (
     <>
       {/* 1. Hero */}
@@ -273,7 +273,7 @@ export default function LineagePlotTwistPage() {
 
       {/* 5 + 6. What's inside */}
       <Section bg="var(--pink-light)" tag="what's inside, baddie? ✨">
-        <h2 className="display" style={h2("var(--dark)")}>two parts, <span className="pk">one plot twist.</span></h2>
+        <h2 className="display" style={h2("var(--dark)")}>two parts, <span className="pk">one full moon.</span></h2>
         <div className="grid lg:grid-cols-[1.25fr_1fr] gap-5" style={{ marginTop: 30 }}>
           <div style={{ background: "#fff", border: "var(--border)", borderRadius: 24, padding: "26px 24px", color: "var(--dark)" }}>
             <div className="flex items-baseline gap-3">
@@ -363,7 +363,7 @@ export default function LineagePlotTwistPage() {
       {/* 9. Purchase */}
       <section id="buy" className="px-5 md:px-8 bg-glitter" style={{ paddingTop: 84, paddingBottom: 92, borderBottom: "var(--border)", scrollMarginTop: 80 }}>
         <div className="max-w-3xl mx-auto" style={{ color: "#fff" }}>
-          <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)", margin: 0 }}>the lineage plot twist</p>
+          <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)", margin: 0 }}>your cancer full moon report</p>
           <h2 className="display" style={{ fontSize: "clamp(34px, 6vw, 68px)", color: "#fff", lineHeight: 1, marginTop: 10 }}>
             everything you get <span className="pk">for $66.</span>
           </h2>
@@ -421,7 +421,7 @@ export default function LineagePlotTwistPage() {
       <div className="md:hidden" style={{ height: 76 }} aria-hidden />
       <div className="md:hidden" style={{ position: "fixed", left: 0, right: 0, bottom: 0, zIndex: 40, background: "var(--dark)", borderTop: "2px solid #fff", padding: "10px 14px calc(10px + env(safe-area-inset-bottom))", display: "flex", alignItems: "center", gap: 12 }}>
         <div style={{ color: "#fff", fontFamily: pp, fontWeight: 800, fontSize: 13, lineHeight: 1.25, flex: 1 }}>
-          The Lineage Plot Twist<br /><span style={{ color: "var(--pink)" }}>$66 · {LEFT_LABEL}</span>
+          Cancer Full Moon Report<br /><span style={{ color: "var(--pink)" }}>$66 · {LEFT_LABEL}</span>
         </div>
         <a href={BUY_URL} target="_blank" rel="noopener noreferrer" className="no-underline" style={{ background: "var(--pink)", color: "#fff", fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.06em", textTransform: "uppercase", padding: "14px 18px", border: "2px solid #fff", whiteSpace: "nowrap" }}>
           claim my spot
