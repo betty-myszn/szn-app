@@ -205,7 +205,7 @@ export default function LineagePlotTwistPage() {
             <Buy label="🌕 I'm leaving it in 2026" onDark top={26} />
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/eclipse-moon.png" alt="A silver full moon with a sparkling glitter moon passing across it" className="w-full" style={{ display: "block", maxWidth: 560, height: "auto", justifySelf: "center" }} />
+          <img src="/brand/cancer-full-moon-crab.webp" alt="A hot pink crab outlined in silver glitter over a sparkling full moon" className="w-full" style={{ display: "block", maxWidth: 560, height: "auto", justifySelf: "center" }} />
         </div>
       </section>
 
