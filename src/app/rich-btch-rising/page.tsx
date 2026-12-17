@@ -229,6 +229,7 @@ export default function RichBtchRisingProgrammePage() {
         <div style={{ background: "#fff", color: "var(--dark)", border: "var(--border)", borderRadius: 18, padding: "24px 22px", marginTop: 22 }}>
           <p style={{ margin: 0, fontFamily: pp, fontWeight: 800, fontSize: 20, lineHeight: 1.35 }}>A 1:1 with me is {ONE_TO_ONE} on its own, so your 1:1 alone covers it.</p>
           <p style={{ margin: "10px 0 0", fontSize: 16.5, lineHeight: 1.65, fontWeight: 600 }}>Everything here together is valued at <strong>{VALUE} a month</strong>, and it&apos;s yours for <strong style={{ color: "var(--pink)" }}>{PRICE} at the founding price</strong>. It&apos;s monthly with no minimum, so you can leave whenever you want.</p>
+          <p style={{ margin: "10px 0 0", fontSize: 16.5, lineHeight: 1.65, fontWeight: 800 }}>Waitlist members get first pick of the {SPOTS} spots at {PRICE}.</p>
         </div>
         <div className="flex flex-wrap items-center gap-x-8 gap-y-5" style={{ marginTop: 30 }}>
           <div className="flex flex-wrap items-center gap-5">
@@ -277,6 +278,7 @@ export default function RichBtchRisingProgrammePage() {
             </h2>
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
               <p style={{ margin: "0 0 14px", color: "#fff" }}>We open on {START} with only {SPOTS} spots, the waitlist hears first and gets first pick of them, and the moment you put your name down you&apos;ve told the universe you&apos;re done being underpaid, which, as spells go, is a VERY good start.</p>
+              <p style={{ margin: "0 0 14px", color: "#fff", fontFamily: pp, fontWeight: 800 }}>Waitlist members get first pick of the {SPOTS} spots at {PRICE}.</p>
               <p style={{ margin: 0, color: "#fff", fontFamily: pp, fontWeight: 800 }}>{PRICE} founding price · a 1:1 + a group call with Betty every month · your 2027 Money Calendar · the platform</p>
             </div>
           </div>
