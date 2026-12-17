@@ -27,7 +27,7 @@ const CONFIRM: Record<OfferSlug, { title: string; body: string }> = {
   },
   "rich-btch-rising-programme": {
     title: "YESSSS witch, you're on the list 💸",
-    body: "Your rich b*tch era just got its very first spell. We open on Monday the 11th of January, and first pick of the spots in Rich B*tch Rising lands in your inbox before anybody else hears a whisper, so keep an eye out (and maybe clear a little space on your altar).",
+    body: "Your rich b*tch era just got its very first spell. We open on Monday the 11th of January, and first pick of the 10 spots in Rich B*tch Rising lands in your inbox before anybody else hears a whisper, so keep an eye out (and maybe clear a little space on your altar).",
   },
   "bad-btch-report": {
     title: "OMGGGG you're in 💜",
@@ -77,6 +77,7 @@ export default function WaitlistForm({
   questions,
   submitLabel,
   tone = "light",
+  noBirth = false,
 }: {
   offer: OfferSlug;
   /** Optional extra question, saved alongside the signup. */
@@ -85,6 +86,8 @@ export default function WaitlistForm({
   questions?: ApplicationQuestion[];
   submitLabel?: string;
   tone?: "light" | "dark";
+  /** Skip the birth fields (Rich B*tch Rising: name + email only, birth details come after she joins). */
+  noBirth?: boolean;
 }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -99,7 +102,7 @@ export default function WaitlistForm({
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     // Birth details are required on every waitlist (Betty, 13 Oct 2026).
-    if (!birth.location) {
+    if (!noBirth && !birth.location) {
       setError("Pick your birth place from the list so we can find the exact spot, babe");
       setState("error");
       return;
@@ -117,7 +120,7 @@ export default function WaitlistForm({
           answer: questions
             ? questions.map((q, i) => `${q.label}\n${answers[i].trim() || "(left blank)"}`).join("\n\n")
             : answer,
-          birth,
+          birth: noBirth ? undefined : birth,
         }),
       });
       const data = await res.json().catch(() => ({}));
@@ -161,13 +164,15 @@ export default function WaitlistForm({
         <label htmlFor={`wl-email-${offer}`} style={label}>email</label>
         <input id={`wl-email-${offer}`} style={field} type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" inputMode="email" />
       </div>
-      <BirthDetailsFields
-        value={birth}
-        onChange={(patch) => setBirth((b) => ({ ...b, ...patch }))}
-        labelStyle={label}
-        inputStyle={field}
-        noteColor={dark ? "rgba(255,255,255,0.85)" : "var(--grey)"}
-      />
+      {!noBirth && (
+        <BirthDetailsFields
+          value={birth}
+          onChange={(patch) => setBirth((b) => ({ ...b, ...patch }))}
+          labelStyle={label}
+          inputStyle={field}
+          noteColor={dark ? "rgba(255,255,255,0.85)" : "var(--grey)"}
+        />
+      )}
       {questions?.map((q, i) => {
         const id = `wl-q${i}-${offer}`;
         const set = (v: string) => setAnswers((a) => a.map((x, j) => (j === i ? v : x)));

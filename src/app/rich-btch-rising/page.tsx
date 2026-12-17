@@ -25,10 +25,11 @@ const pp = "var(--font-poppins), Poppins, sans-serif";
 
 const PRICE = "$333 a month";
 const START = "Monday the 11th of January";
+const SPOTS = "10"; // founding spots, capped by Betty's 1:1 time (Betty, 16 Dec 2026)
 const ONE_TO_ONE = "$333"; // matches a single Baddie Session (lib/baddie-sessions.ts)
 const VALUE = "$1,000"; // Betty's total value figure, 9 Dec 2026
 
-const TICKER = ["💸 rich b*tch rising", "the money mastermind", "a 1:1 with betty every month", "your 2027 money calendar", "astrology", "human design", "shadow work", "witchcraft", "$333 a month", "opens 11th january"];
+const TICKER = ["💸 rich b*tch rising", "the money mastermind", "a 1:1 with betty every month", "your 2027 money calendar", "astrology", "human design", "shadow work", "witchcraft", "$333 a month", "only 10 spots", "opens 11th january"];
 
 function Ticker() {
   const row = TICKER.map((t, i) => (
@@ -114,7 +115,7 @@ const NOT_FOR_YOU = [
 ];
 
 const FAQ: [string, string][] = [
-  ["When does it start?", `${START} 2027. The waitlist hears first and gets first pick of the spots, so get your name down now.`],
+  ["When does it start?", `${START} 2027. There are only ${SPOTS} spots, because every one of them comes with a 1:1 with me each month, and the waitlist hears first and gets first pick, so get your name down now.`],
   ["How much is it?", `${PRICE} at the founding price, for everything valued at ${VALUE} a month: your 1:1 with me, your group call, your Money Calendar and the platform. A 1:1 with me is ${ONE_TO_ONE} on its own, so the rest is all extra. Join when we open in January and $333 is yours to keep, because the price goes up after that.`],
   ["Can I leave whenever I want?", "YES, babe. It's monthly with no minimum, so you can cancel whenever you want."],
   ["What's in the Money Calendar?", "It's your 2027 read from your own chart: when Jupiter, Venus and Saturn cross your money houses, where the eclipses land for you and when Mercury goes retrograde, turned into plain advice on when to launch, sell, raise your prices, ask for more and when to rest. You get the whole year at a glance when you join, and each month in detail before your 1:1. It shows you the windows where your chart backs you, and the doing is still yours, babe."],
@@ -153,7 +154,7 @@ export default function RichBtchRisingProgrammePage() {
           <>
             <p style={{ fontFamily: pp, fontWeight: 800, marginBottom: 16 }}>Your birth chart, your Human Design, your money shadows and real witchcraft, all pointed at ONE thing: more money in your actual bank account.</p>
             <p>Rich B*tch Rising is my monthly money mastermind. Every month you get a 1:1 with me on YOUR money, a group call with me and the other rich witches, your personal money calendar telling you when to launch, sell and raise your prices, and the platform working on your chart in between, so we can find out how you&apos;re built to make money, dig up the money rules you inherited and are SO done with, and turn the whole lot into moves that get you PAID.</p>
-            <p style={{ fontFamily: pp, fontWeight: 800, marginTop: 16 }}>Opening {START} 💸</p>
+            <p style={{ fontFamily: pp, fontWeight: 800, marginTop: 16 }}>Only {SPOTS} spots, opening {START} 💸</p>
           </>
         }
       />
@@ -232,7 +233,7 @@ export default function RichBtchRisingProgrammePage() {
         <div className="flex flex-wrap items-center gap-x-8 gap-y-5" style={{ marginTop: 30 }}>
           <div className="flex flex-wrap items-center gap-5">
             <a href="#waitlist" className="no-underline btn-pink" style={ctaStyle}>💸 join the waitlist</a>
-            <span style={{ fontFamily: pp, fontSize: 18, fontWeight: 800 }}>{PRICE} founding price, opening {START}</span>
+            <span style={{ fontFamily: pp, fontSize: 18, fontWeight: 800 }}>{PRICE} founding price, only {SPOTS} spots, opening {START}</span>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/cosmic-money.webp" alt="" aria-hidden="true" width={700} height={513} style={{ display: "block", width: "min(240px, 60vw)", height: "auto", transform: "rotate(-8deg)" }} />
@@ -275,11 +276,11 @@ export default function RichBtchRisingProgrammePage() {
               <span className="pk">rich witch. 💸</span>
             </h2>
             <div style={{ fontSize: 17, lineHeight: 1.75, color: "#fff", marginTop: 22, fontWeight: 500 }}>
-              <p style={{ margin: "0 0 14px", color: "#fff" }}>We open on {START}, the waitlist hears first and gets first pick of the spots, and the moment you put your name down you&apos;ve told the universe you&apos;re done being underpaid, which, as spells go, is a VERY good start.</p>
+              <p style={{ margin: "0 0 14px", color: "#fff" }}>We open on {START} with only {SPOTS} spots, the waitlist hears first and gets first pick of them, and the moment you put your name down you&apos;ve told the universe you&apos;re done being underpaid, which, as spells go, is a VERY good start.</p>
               <p style={{ margin: 0, color: "#fff", fontFamily: pp, fontWeight: 800 }}>{PRICE} founding price · a 1:1 + a group call with Betty every month · your 2027 Money Calendar · the platform</p>
             </div>
           </div>
-          <WaitlistForm offer="rich-btch-rising-programme" question="What's your money goal for 2027?" tone="dark" />
+          <WaitlistForm offer="rich-btch-rising-programme" question="What's your money goal for 2027?" tone="dark" noBirth />
         </div>
       </section>
 

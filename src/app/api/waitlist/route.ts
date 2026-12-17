@@ -60,7 +60,8 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "That email doesn't look quite right, babe" }, { status: 400 });
 
   // Birth details are required on every waitlist: date and place at minimum (time can be unknown).
-  if (!birth || !birth.place) return NextResponse.json({ error: "Pop in your birth date and place, babe" }, { status: 400 });
+  // Except Rich B*tch Rising: name + email only (Betty, 16 Dec 2026), birth details come after she joins.
+  if (offer !== "rich-btch-rising-programme" && (!birth || !birth.place)) return NextResponse.json({ error: "Pop in your birth date and place, babe" }, { status: 400 });
 
   const admin = createAdminClient();
   const { allowed } = await checkAndRecordRate(admin, {
