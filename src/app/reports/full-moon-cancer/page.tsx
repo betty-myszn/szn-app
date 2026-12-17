@@ -68,11 +68,11 @@ function PullQuote({ children, bg = "var(--pink)", ink = "#fff" }: { children: R
 }
 
 function Facts() {
-  const items = ["$66 USD", LEFT_LABEL, "report + healing experience + activation", "report in your inbox within 48 hours"];
+  const items = ["$66 USD", LEFT_LABEL, "report in your inbox within 48 hours", "report + healing experience + activation"];
   return (
     <div className="flex flex-wrap gap-2" style={{ marginTop: 22 }}>
       {items.map((t, i) => (
-        <span key={t} style={{ fontFamily: pp, fontWeight: 800, fontSize: 13, letterSpacing: "0.08em", textTransform: "uppercase", border: "2px solid #fff", borderRadius: 999, padding: "8px 14px", background: i === 0 ? "var(--pink)" : "transparent", color: "#fff" }}>
+        <span key={t} style={{ fontFamily: pp, fontWeight: 800, fontSize: i < 3 ? 15 : 13, letterSpacing: "0.08em", textTransform: "uppercase", border: "2px solid #fff", borderRadius: 999, padding: i < 3 ? "10px 16px" : "8px 14px", background: i === 0 ? "var(--pink)" : "transparent", color: "#fff" }}>
           {t}
         </span>
       ))}
@@ -192,17 +192,19 @@ export default function LineagePlotTwistPage() {
         <div className="max-w-6xl mx-auto grid md:grid-cols-[1.15fr_1fr] gap-10 items-center">
           <div>
             <span className="holo-sticker" style={{ transform: "rotate(-2deg)" }}>♋️🌕 the cancer full moon · 23rd of december</span>
-            <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 14, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--pink)", margin: "24px 0 0" }}>the lineage plot twist</p>
+            <p style={{ fontFamily: pp, fontWeight: 800, fontSize: "clamp(22px, 3vw, 30px)", letterSpacing: "0.06em", textTransform: "uppercase", color: "var(--pink)", lineHeight: 1.15, margin: "26px 0 0" }}>♋️🌕 your cancer full moon report</p>
             <h1 className="display" style={{ fontSize: "clamp(44px, 7.5vw, 96px)", color: "#fff", lineHeight: 0.93, marginTop: 10 }}>
               your lineage can have a <span className="pk">plot twist.</span>
             </h1>
             <div style={{ color: "#fff", fontSize: 17, lineHeight: 1.7, marginTop: 22, maxWidth: 580 }}>
-              <p style={{ color: "#fff", margin: "0 0 14px", fontFamily: pp, fontWeight: 800, fontSize: 19, lineHeight: 1.45 }}>The final full moon of 2026 is your invitation to release the emotional inheritance you don&apos;t want to carry into 2027.</p>
-              <p style={{ color: "#fff", margin: "0 0 14px" }}>Ending 2026 with a Cancer Full Moon, because apparently the universe wants us to unpack our entire childhood before we walk into our RICH B*TCH era. 💅</p>
-              <p style={{ color: "#fff", margin: 0 }}>Your personalised Cancer Full Moon report written from YOUR birth chart, my emotional liberation healing experience and a future-self manifestation activation, all in one, so you can become the wealthy, wildly happy, emotionally liberated woman who changes EVERYTHING. ♋️🌕💸</p>
+              <p style={{ color: "#fff", margin: "0 0 14px", fontFamily: pp, fontWeight: 800, fontSize: 19, lineHeight: 1.45 }}>We&apos;re ending 2026 with a Cancer Full Moon, because apparently the universe wants us to unpack our entire childhood before entering our RICH B*TCH era. 💅</p>
+              <p style={{ color: "#fff", margin: "0 0 14px" }}>It&apos;s time to resign from your unpaid role as the family therapist, release your loyalty to inherited struggle and stop feeling guilty about wanting a BIGGGGG, beautiful, ridiculously abundant life.</p>
+              <p style={{ color: "#fff", margin: "0 0 14px" }}>Get your personalised Cancer Full Moon report, written from YOUR birth chart, alongside my emotional liberation healing experience and manifestation activation to help you release the old emotional programming and feel safe receiving sooooo much MORE.</p>
+              <p style={{ color: "#fff", margin: "0 0 14px" }}>We&apos;re entering 2027 emotionally liberated, financially ambitious, unapologetically powerful and spectacularly unavailable for generational dysfunction.</p>
+              <p style={{ color: "var(--pink)", margin: 0, fontFamily: pp, fontWeight: 800, fontSize: 19 }}>Because babe, you&apos;ve got a whole f*cking life to manifest.</p>
             </div>
             <Facts />
-            <Buy label="🌕 I'm leaving it in 2026" onDark top={26} />
+            <Buy label="🌕 claim my full moon report" onDark top={26} />
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/cancer-full-moon-crab.webp" alt="A hot pink crab outlined in silver glitter over a sparkling full moon" className="w-full" style={{ display: "block", maxWidth: 560, height: "auto", justifySelf: "center" }} />
