@@ -158,6 +158,602 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  // Three long-form SEO posts expanded from Betty's Substack (Dec 2026). Each one upsells Rich B*tch
+  // Rising with the facts from /rich-btch-rising only: opens Monday 11 Jan 2027, $333 a month, a group
+  // call + a private 1:1 with Betty + the full MY SZN platform every month. Post 3 also points to the
+  // 2027 session (/baddie-season-2027, $333 until 31 Dec 2026, normally $555) and the 2027
+  // Manifestation Brunch pages (/baddie-coven/la, /baddie-coven/nyc, $88).
+  {
+    slug: "money-manifestation-7-hills",
+    title: "Money Manifestation: 7 Hills I Will DIE On as a Money Manifestation Coach",
+    metaTitle: "Money Manifestation: 7 Truths From a Money Coach",
+    description:
+      "Money manifestation for women who want to be RICH: 7 hills I will die on, from your 2nd house astrology and money spells to receiving and raising your prices.",
+    category: "career-money",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    readingMinutes: 14,
+    excerpt:
+      "The seven money manifestation hills I will die on in a fur coat with champagne in one hand and an invoice in the other, from your money map of a birth chart to banning “oh you didn't have to”.",
+    heroImage: {
+      src: "/coven/baddie-money-pink.jpg",
+      alt: "A baddie in a pink blazer surrounded by gold glitter dollar signs",
+      width: 744,
+      height: 726,
+    },
+    intro: [
+      "Money manifestation is the practice of getting your beliefs, your energy, your astrology and your real-life money moves all pointing at the SAME big number, sooo that wanting money, charging for your work and receiving it start to feel completely normal in your body. I've spent years teaching women money, manifestation and astrology, and there are seven things I will NEVER stop saying, however many men in my comments tell me to calm down, be realistic or focus on gratitude instead.",
+      "These are my hills, babeeee, and I will happily die on every single one of them in a fur coat, with a glass of champagne in one hand and an invoice in the other. 💸",
+      "Fair warning: some of this might make you squirm. That squirm tends to mark the exact spot where you were taught to stay small, and we're about to go poking at it with a very pink, very sparkllllly stick.",
+    ],
+    sections: [
+      {
+        heading: "Why money manifestation feels sooo hard for women",
+        body: [
+          "Before the hills, let's talk about where your money mindset came from, because it was installed long before you ever saw a bank statement. Little girls get praised for sharing, for being modest, for being easy and for never making a fuss, while little boys get praised for winning. By the time we're grown, plenty of us can negotiate a brilliant deal for a friend and then freeze completely when it's our own rate on the table.",
+          "Add generations of women who couldn't even get a credit card in their own name in the US until 1974, a culture that calls ambitious women cold and a whole beauty industry that profits from you feeling permanently unfinished, and you get a money mindset for women that was built on apology. Undercharging, over-giving, refusing help and feeling weirdly guilty about wanting nice things all grew from that same root.",
+          "Money manifestation goes straight to the root. Your astrology shows how money is built to move through your life, the energy work clears out the guilt and the fear, and the real-life money moves (the price rise, the invoice, the yes to help) give your nervous system proof that MORE is safe. Here are the seven hills that hold the whole thing up, babe.",
+        ],
+      },
+      {
+        heading: "Hill 1: Wanting to be filthy rich is HOLY",
+        body: [
+          "From the moment we were little girls we were handed a very specific script about money. Good girls are modest, good girls are grateful for what they have, good girls don't talk about numbers and they definitely don't admit out loud that they want to be RICH, because that would make them shallow, selfish, unspiritual or, worst of all, “too much”.",
+          "Babe, that script was written for somebody else's benefit. A woman with her own money can leave the relationship, start the business, move countries, fund her healing, look after her mother and say no to anything that feels wrong, which is exactly why the world has worked so hard to make her feel guilty for wanting it.",
+          "Wanting to be rich means wanting freedom, safety, pleasure, beauty and choice. I genuinely can't think of anything more sacred than a fully resourced woman living the life she came here to live, and every dollar she holds gives her one more option and one less person she has to please.",
+          "Your desire for more is written all over your birth chart, too. Venus shows what you find delicious, Jupiter shows where you're built to expand and your 2nd house shows what makes you feel safe and valued. When a Leo Venus wants to live lavishly or a Sagittarius Jupiter wants the first-class seat to Lisbon, that's her chart doing exactly what it was designed to do.",
+          "Your homework: write the number. The real one, the one that makes your stomach flip, written in full with every single zero. Say it to your mirror, then to one friend you trust, then at the next family dinner between the main and the pudding, and if it makes Uncle Gary choke on his mashed potatoes, you're on exactly the right track. 💅",
+        ],
+      },
+      {
+        heading: "Hill 2: Your birth chart is a money map, sooo use it",
+        body: [
+          "The internet is full of money advice, and a huge amount of it was written by men in quarter-zips who think waking up at 4am and cutting out lattes counts as a personality. Their advice might work for them. It was built for their chart, their nervous system and their life, and you've been trying to squeeze yourself into it ever since.",
+          "Your birth chart shows the way money wants to move through YOUR life, which is why astrology for money is one of my favourite things on earth to teach. Four placements do most of the talking.",
+        ],
+        items: [
+          {
+            name: "Venus: what you attract with ease",
+            body: "Venus shows what you value, what you find beautiful and how you magnetise people and opportunities. It's the planet of attraction, so it describes the kind of money that comes to you through pleasure, charm and being exactly yourself.",
+          },
+          {
+            name: "Jupiter: where your luck lives",
+            body: "Jupiter shows where luck, growth and expansion are most eager to find you. Wherever it sits is where life tends to say YES, generously and repeatedly, sooo that's the area you push hardest on.",
+          },
+          {
+            name: "Your 2nd house: how you earn and hold money",
+            body: "Your 2nd house shows how you earn, how you spend and how you hold on to what comes in. The sign on it and any planets inside it describe your relationship with security and self-worth, which is why 2nd house astrology is where I'd start any money reading.",
+          },
+          {
+            name: "Your Midheaven: what you're paid to be known for",
+            body: "Your Midheaven shows the work you're here to be known (and paid) for. It's the public face of your money, the thing people happily hand over their card for once they see you doing it.",
+          },
+        ],
+      },
+      {
+        heading: "How to read your money map (with examples)",
+        body: [
+          "Once you know those four placements, you stop wondering why the “proven system” made you miserable and start building a money life that feels like you. A Taurus Venus needs pleasure and slowness to receive, so the frantic launch model will drain her dry. A Sagittarius Jupiter tends to get richer every time she says yes to adventure, travel or teaching.",
+          "A Scorpio 2nd house makes her money through depth, intimacy and transformation, so she'll feel flat forever if she tries to sell something shallow. A Gemini Midheaven might get paid to talk, write and connect ideas, and a Capricorn Midheaven tends to build slow, serious, long-lasting money with her name on it.",
+          "Pull up [your free birth chart](/chart), find those four placements and write them on a Post-it stuck to your laptop. If you want the whole pattern read for you, the [Money Blueprint](/money-blueprint) goes deep on your money placements, and the [guide to the 12 houses](/blog/12-houses-in-astrology) explains exactly what each house rules. Put his map down, babe, anddddd pick up yours. 🪐",
+        ],
+      },
+      {
+        heading: "Hill 3: Raise your prices BEFORE you're ready",
+        body: [
+          "Babe, you will never feel ready. You'll never wake up one morning glowing with total certainty that you're finally worthy of charging double, so we're doing it before the confidence arrives.",
+          "Women are trained to undercharge from the very first job, the very first babysitting gig, the very first time someone asked how much and we said a number and then immediately apologised for it. We discount before anyone asks. We throw in extras for free, and we explain our prices in three paragraphs as if we're on trial.",
+          "Raising your prices before you feel ready is one of the fastest money manifestation moves there is, because it changes your real numbers and your self-worth in the same moment. You'll type the new number with one eye closed, your heart will pound and you'll be very tempted to add a little “but I can be flexible!!” at the end. Delete it, send the number on its own and let it sit there being gorgeous.",
+          "Astrologically, look at Saturn. Saturn is the planet of self-respect and long-term worth, and wherever it sits in your chart is where you're asked to take yourself seriously. Saturn in or ruling your 2nd house can make pricing feel heavy for years, and the reward for facing it is money that LASTS.",
+          "Pick one offer and add 20%, or double it if your gut just screamed yesss. Change it on your website today, quote it to the next new enquiry and give existing clients a date when the change kicks in. The confidence shows up after the first person says yes, and once you've been paid at your new level even once, your nervous system has proof that's worth more than a hundred affirmations. 🫠",
+        ],
+      },
+      {
+        heading: "Hill 4: “Oh you didn't have to” is BANNED",
+        body: [
+          "Receiving is a skill, and sooo many of us were trained out of it from birth. Someone compliments our dress and we tell them it was on sale. Someone offers to pay and we fight them for the bill like our lives depend on it, and someone offers help and we say “oh no, I'm fine!!” while we're drowning.",
+          "That reflex is people-pleasing wearing a very convincing costume of politeness, and it's blocking your money, my love. Good girls were taught to be the giver, the helper and the one who needs nothing, because a girl with no needs is extremely convenient for everybody around her.",
+          "When he offers to pay, the answer is yes. When a client wants to pay upfront, the answer is yes, and here's my Venmo. When a friend wants to treat you, you say thank you, you mean it and you stop there, with no mini speech about how she shouldn't have.",
+          "Your Moon shows what makes you feel safe enough to receive, and Venus shows how you take in pleasure, love and money. A Virgo Moon might feel she has to earn everything twice before she accepts it, and a Capricorn Venus might only trust money she's worked herself into the ground for. Knowing your placements helps you spot the exact flavour of your refusal so you can catch it mid-sentence.",
+          "Everrrrry time you refuse a gift, the universe takes notes and sends LESS. Practise on the small things for seven days: the coffee, the compliment, the free upgrade, the help with your bags. Say “thank you, I love that” and nothing else, then notice what turns up once you stop pushing it away. 💗",
+        ],
+      },
+      {
+        heading: "Hill 5: Money spells are a business strategy 🔮",
+        body: [
+          "I know, I know. Somewhere a man in a finance subreddit just felt a disturbance in the force.",
+          "Women have been doing money magic for as long as there has been money, and women with rituals have historically made a lot of powerful men very nervous. Let them be nervous. Money spells work as a business strategy because ritual is focus: when you write your number every New Moon you know your number, and when you tend a money altar you look your money in the eye every single day.",
+          "When you whisper your intention into a bay leaf, you've decided what you want so clearly that you'll recognise the opportunity the second it arrives. Here are four of my favourite money spells to start with.",
+        ],
+        items: [
+          {
+            name: "Cinnamon on the 1st of the month",
+            body: "Blow a pinch of ground cinnamon across the threshold of your home on the 1st of every month while you say your monthly number out loud, inviting money to come in and make itself comfortable.",
+          },
+          {
+            name: "A bay leaf in your wallet",
+            body: "Write your monthly number on a dried bay leaf in gold pen and tuck it behind your cards, then swap it for a fresh one each New Moon (and a bigger number when you hit it).",
+          },
+          {
+            name: "New Moon invoices",
+            body: "On every New Moon, script your invoices by hand for the month ahead with the exact amounts you're calling in, the client names you'd love and a big “PAID” written across each one.",
+          },
+          {
+            name: "A money altar",
+            body: "A small space with a citrine, a green aventurine, some real cash and a photo of the life you're building, which you visit for two minutes every morning to check in with your number and your plan.",
+          },
+        ],
+      },
+      {
+        heading: "When to do your money spells",
+        body: [
+          "Time your money magic with the Moon and with Venus. The New Moon is for planting the number, the Full Moon is for gratitude and releasing whatever's in the way, and Friday is Venus's day, the planet of money and pleasure, which makes it a gorgeous day for a weekly money date with yourself.",
+          "Your chart shapes your spells too. Earth placements like a Taurus Venus or a Taurus Jupiter tend to love slow, sensual rituals with oils, flowers and real cash in their hands, air placements often love writing scripts and speaking affirmations out loud, and water placements tend to go deepest with baths, tears and full-body visualisation.",
+          "Every rich witch I know has a money altar AND a Stripe account. The ritual is where she claims the money and the follow-up email is where she collects it, so do both, every single month.",
+        ],
+      },
+      {
+        heading: "Hill 6: Practise being rich RIGHT NOW",
+        body: [
+          "There's a version of you who already has the money. She has a different posture, she answers emails differently, she doesn't flinch when she checks her bank balance and she definitely doesn't save the good perfume for a special occasion that never comes.",
+          "Your job is to rehearse her today, with whatever you already own. Wear the good perfume to the grocery store, drink your sparkling water out of a champagne glass and put on the silk pyjamas for absolutely no reason. Answer your emails like you own the building, and book the table with the view even if all you order is dessert. 🥂",
+          "Spend nothing new, babe. These tiny rehearsals teach your body what the rich version of your life feels like, because your nervous system has to get comfortable with wealth before wealth feels safe enough to move in. If being rich feels foreign, scary or “not for women like me”, your body will find creative ways to keep it out, so make it familiar, make it delicious and make it normal.",
+          "Your Sun and rising show how your rich self moves through a room, and your Venus shows her taste. A Leo rising's rich rehearsal might be a blowout and gold hoops, a Pisces Venus might be a long bath with oils and music, and a Virgo Sun might be a perfectly organised desk with fresh flowers on it. Build your rehearsals from your own placements and they'll feel deliciously like you.",
+          "Pick three rich rituals this week, one for the morning, one for while you work and one for the evening, then repeat them every day for a full Moon cycle. By the end of the month, rich will feel a lot more like home.",
+        ],
+      },
+      {
+        heading: "Hill 7: Another baddie getting rich is YOUR receipt",
+        body: [
+          "We were raised to compete with each other: for the guy, for the job, for the one seat at the table they bothered to leave open for a woman. Patriarchy LOVES a scarcity story, because women who believe there isn't enough to go around are too busy side-eyeing each other to notice who's hoarding the pie.",
+          "So when a woman you know hits six figures, SCREAM for her. Send flowers, share her launch, leave a gushing comment and tell her she deserves every cent, then mean it with your whole chest.",
+          "If jealousy shows up first, that's okay, babe. Jealousy is desire that hasn't been given permission yet, and it points straight at what you want. Write down exactly what you envied (the price, the freedom, the confidence, the trip) and you'll have a crystal-clear list of what to call in next.",
+          "Your 11th house rules friends, networks and the women you rise with, and Jupiter crossing it tends to bring lucky connections and introductions. Women with strong 11th house placements, or an Aquarius Moon or Venus, often make their money through community, so for them celebrating other women is a literal money strategy.",
+          "Her success is proof that it's possible for women like you, right now, in this lifetime. Celebrating her loudly tells the universe you're a match for that level too, and it clears your own runway for take-off. ✈️",
+        ],
+      },
+      {
+        heading: "Money manifestation with me in your corner: Rich B*tch Rising",
+        body: [
+          "If any of these hills made you sit up a little straighter, I want you in Rich B*tch Rising, my money mastermind. It opens on Monday the 11th of January 2027 and it's $333 a month.",
+          "Every month you get a group call with me, a private 1:1 with me and the full MY SZN platform, so your astrology, your manifestation work and your real-life money moves finally live in the same place. Your chart does the heavy lifting, and I'll be right there in your corner while you raise the prices, send the invoices and receive the money.",
+          "[Join the Rich B*tch Rising waitlist](/rich-btch-rising) and I'll make sure you're first in, babe. 💸",
+        ],
+      },
+    ],
+    cta: {
+      heading: "Quantum leap your money in 2027 💸",
+      body: "Rich B*tch Rising is my money mastermind, opening on Monday the 11th of January 2027 at $333 a month: a group call with me, a private 1:1 with me and the full MY SZN platform, every single month.",
+      label: "join the waitlist",
+      href: "/rich-btch-rising",
+    },
+    closing: {
+      heading: "ready to get",
+      pink: "rich, witch.",
+      body: "Rich B*tch Rising opens on Monday the 11th of January 2027. $333 a month for a group call with Betty, a private 1:1 with Betty and the full MY SZN platform. Join the waitlist to be first in.",
+      label: "join the waitlist 💸",
+      href: "/rich-btch-rising",
+    },
+    faqs: [
+      {
+        question: "What is money manifestation?",
+        answer:
+          "Money manifestation is the practice of aligning your beliefs, your energy and your actions with the amount of money you want to receive. It blends energy work like journalling, tapping, rituals and visualisation with practical moves like raising your prices and asking for what you want. Astrology adds timing and shows how money is built to flow in your own life.",
+      },
+      {
+        question: "How do I start manifesting money as a beginner?",
+        answer:
+          "Start by writing down a specific monthly number and looking at it every day. Practise receiving in small ways, like accepting compliments and offers of help without arguing, and make one real money move this week, such as raising a price or sending an overdue invoice. Your free birth chart at itsmyszn.com/chart shows which money placements to work with next.",
+      },
+      {
+        question: "Which house in astrology rules money?",
+        answer:
+          "The 2nd house rules the money you earn, your possessions and your sense of self-worth. The 8th house rules other people's money, such as clients, investments, inheritance and shared resources. Venus and Jupiter add detail about what you attract easily and where your luck tends to expand.",
+      },
+      {
+        question: "Do money spells really work?",
+        answer:
+          "Money spells tend to work best as focus tools. A ritual makes you name your number, look at your money and decide exactly what you want, which makes you more likely to spot opportunities and act on them. Pair every spell with a real action, like an invoice, a pitch or a price rise.",
+      },
+      {
+        question: "Why do I feel guilty about wanting money?",
+        answer:
+          "Many women were raised to see wanting money as shallow, selfish or unfeminine, so the guilt is learned conditioning, and anything learned can be unlearned. Shadow work, tapping and practising receiving in small ways all help your body feel safe with more. Wanting freedom, security and pleasure for yourself is a beautiful thing to want.",
+      },
+    ],
+    related: ["how-to-manifest-a-10k-month", "how-to-make-2027-your-best-year", "12-houses-in-astrology"],
+  },
+  {
+    slug: "how-to-manifest-a-10k-month",
+    title: "How to Manifest a $10K Month: 7 Witchy AF Things I'd Do",
+    metaTitle: "How to Manifest a $10K Month: 7 Witchy AF Steps",
+    description:
+      "How to manifest a $10K month with astrology, Human Design and money magic: your 2nd and 8th houses, your money blocks, Friday rituals and your future self.",
+    category: "career-money",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    readingMinutes: 14,
+    excerpt:
+      "The full playbook for your first $10K month, from where your chart wants you to get PAID to the money thermostat in your nervous system. Save this for your rich baddie era, babeee.",
+    heroImage: {
+      src: "/coven/baddie-money-saturn.jpg",
+      alt: "A baddie in black leather with Saturn and gold dollar signs",
+      width: 682,
+      height: 608,
+    },
+    intro: [
+      "To manifest a $10K month you need three things working together: a chart-led plan for how YOU get paid, a nervous system that feels safe receiving ten thousand dollars, and real-world money moves (offers, prices and sales) that give that money somewhere to land. If a $10K month has been sitting on your vision board for a while now, looking pretty and doing absolutely nothing, this one is for you, babe.",
+      "As girls we were raised on a very specific diet of money messages: be grateful, be modest, don't talk about it, don't ask for too much and let someone else handle the scary numbers. Sooo it makes total sense that the idea of you, personally, receiving $10,000 in a single month can feel slightly illegal. It's unfamiliar, that's all, and unfamiliar is something we can work with.",
+      "Here are the seven witchy AF things I'd do if I were manifesting my first $10K month right now. Some are astrology, some are energy work, some are deeply practical, and every single one makes room in your life for MORE. ✨",
+    ],
+    sections: [
+      {
+        heading: "How to manifest a $10K month: start with the maths",
+        body: [
+          "Ten thousand dollars a month sounds like one giant mountain, and the maths turns it into a few very doable hills. Before any spell or any journal prompt, I'd sit down with a pen and work out exactly what a $10K month looks like in MY business, because your subconscious can't aim at a number it can't picture.",
+          "A $10K month could be ten clients at $1,000, four clients at $2,500, twenty sessions at $500, or a hundred sales of a $100 digital product. It could be two $5,000 brand deals, or one $3,000 offer sold to three women plus a handful of smaller sales. Write out three or four versions, then circle the one that makes your body go “ooooh, yes”.",
+          "That circled version becomes your money manifestation target. Every ritual, every bit of shadow work and every pricing decision in the rest of this post points at it, sooo you're never manifesting a vague cloud of “more”.",
+        ],
+      },
+      {
+        heading: "1. Find out where my chart wants me to get PAID",
+        body: [
+          "I'd get OBSESSED with my 2nd house, my 8th house and wherever Venus and Jupiter are lounging in my birth chart. That's the route money already wants to take to find me, sooo I'm done copying everyone else's.",
+          "The internet is FULL of people selling the one true way to make money online, and half of it was built by people with completely different charts living completely different lives. Your chart shows your own route, and these four placements are where I'd look first.",
+        ],
+        items: [
+          {
+            name: "Your 2nd house: how you earn",
+            body: "Your 2nd house shows how you earn, what you value and what makes you feel safe with money. Its sign describes your natural earning style, and any planets in it are big clues about what you're built to get paid for.",
+          },
+          {
+            name: "Your 8th house: other people's money",
+            body: "The 8th house rules other people's money: clients paying you, investments, shared resources, inheritance and those big transformational money moments. A strong 8th house tends to do well with high-ticket offers, deep 1:1 work, partnerships and anything that involves pooling resources.",
+          },
+          {
+            name: "Venus: what you attract with ease",
+            body: "Venus shows what you find delicious and what you attract with ease. It describes the kind of money that comes through pleasure, beauty, relationships and simply being yourself.",
+          },
+          {
+            name: "Jupiter: where life says YES",
+            body: "Jupiter shows where life tends to say YES to you, generously and repeatedly. Wherever it sits is where expansion comes easiest, sooo that's where you aim your biggest money moves.",
+          },
+        ],
+      },
+      {
+        heading: "Venus in the 2nd house, Jupiter in the 8th and other money placements",
+        body: [
+          "Same goal, wildly different routes. Venus in the 2nd house tends to get paid for beauty, comfort, taste and quality, and with a Taurus Venus there it often thrives selling something slow, sensual and luxurious at a price that matches. A Gemini Jupiter in the 8th house might get rich through words, ideas and other people's platforms, like podcasts, collaborations and affiliate deals.",
+          "A Scorpio 2nd house often makes money through depth, research, healing or transformation, and a Leo 8th house might attract big money through visibility, glamour and being the face of something. A Capricorn Jupiter tends to grow money slowly and seriously through structure, systems and long-term clients, and she gets richer every year she sticks with it.",
+          "If you don't know your placements yet, pull up [your free chart](/chart) and look for those four things first. Write them down, stare at them and let them become your business plan, and if you want the full reading, the [Money Blueprint](/money-blueprint) goes through your money placements in depth. 🪐",
+        ],
+      },
+      {
+        heading: "2. Get realllllly f*cking intimate with my money blocks",
+        body: [
+          "I'd drag every belief I inherited about rich women, success and having MORE than my family out into the light. All of it: the aunt who said rich people are selfish, the ex who got weird when you got a promotion, the teacher who called you “too much” and the cultural script that says a good girl sacrifices and a rich woman must have done something shady to get there.",
+          "Money blocks are sneaky, babe. They show up as you undercharging “just for now”, as you refunding someone who didn't even ask and as you feeling sick about a sale when you should be thrilled. Patriarchy did a very thorough job of teaching us that wanting money makes us less lovable, and plenty of us are still running that old software without realising it.",
+          "Your chart points at the tender spots. Chiron shows your oldest wound, and when it touches your 2nd house, your Venus or your Jupiter, the money wound tends to be loud. Saturn shows where you were taught to feel restricted or not enough, and Pluto shows where money and power got tangled up in your family story.",
+          "Then I'd do EFT tapping, hypnosis and shadow work until those beliefs pack their bags and leave. Tap on the guilt. Hypnotise the scarcity right out of your nervous system, and journal on who you'd disappoint if you got rich, then give yourself full permission to disappoint them. Byeeee. 👋",
+          "Three prompts to start with: “What did the women in my family believe about money?”, “Who would be uncomfortable if I made $10K this month?” and “What would I have to stop pretending if I got rich?” Write until you surprise yourself, then tap on whatever made your chest tighten.",
+        ],
+      },
+      {
+        heading: "3. Run my business by my Human Design",
+        body: [
+          "I'd learn exactly how I'm designed to attract opportunities, sell my offers and use my energy. Your Human Design type shows how energy moves through you: whether you're built to respond, to initiate, to be invited or to take your time and sample the room before you decide.",
+          "Sooo much of the hustle advice we've been fed was designed for one type of energy and then sold to all of us as the only way to succeed. If it's been draining you, there's a very good chance it was never your strategy to begin with, and you have full permission to stop forcing it, babe. Here's how Human Design money strategy tends to look for each type.",
+        ],
+        items: [
+          {
+            name: "Generators",
+            body: "A Generator needs to feel that gut YES before she commits. Her money comes fastest when she responds to opportunities that light her up and lets go of the offers she only says yes to out of guilt.",
+          },
+          {
+            name: "Manifesting Generators",
+            body: "A Manifesting Generator is fast, multi-passionate and built to skip steps. She often makes money from several streams at once, and she gets to change her mind without apologising for it.",
+          },
+          {
+            name: "Projectors",
+            body: "A Projector thrives on recognition and invitation, on being the wise guide everyone wants to ask. Copying a Manifesting Generator's pace will have her burnt out before payday, so she sells best through deep expertise, high-value 1:1 work and being seen.",
+          },
+          {
+            name: "Manifestors",
+            body: "A Manifestor needs to inform people and then GO. She makes money by starting things, so she does well launching in bursts and resting hard in between.",
+          },
+          {
+            name: "Reflectors",
+            body: "A Reflector needs time, sometimes a whole Moon cycle, before the big decisions. Her money grows when she's in the right environment with the right people, so where she works matters as much as what she sells.",
+          },
+        ],
+      },
+      {
+        heading: "Building your $10K month around your design",
+        body: [
+          "Look up your type, your strategy and your authority, then build your launches, your sales calls and your weekly schedule around them. Money tends to flow sooo much easier when you stop fighting your own wiring.",
+          "A Projector might fill a $10K month with four high-ticket clients who came through referrals and invitations. A Generator might fill hers with a group programme she's genuinely obsessed with, and a Manifestor might do it in one fast, loud launch week followed by a very long lunch. Same number, three completely different months. ✨",
+        ],
+      },
+      {
+        heading: "4. Work with money magic every Friday",
+        body: [
+          "Friday belongs to Venus, the planet of money, pleasure and looking f*cking GOOD, sooo every Friday I'd turn my money practice into a little ritual date with myself.",
+          "Money bowl refreshed with coins, a piece of citrine and a bay leaf with my monthly number written on it, or whatever feels juicy to you. Abundance oil on my wrists, good music, a good outfit and nothing practical on the agenda for at least twenty minutes.",
+          "Then a long, deliciousss daydream about my obscenely rich future. Where I wake up, what I'm wearing, what the inbox looks like, the sales notifications stacking up and the flight I book without checking the price. Feel it in your body like it's already happened.",
+          "Magic is focused intention with a little glamour added, and we were taught to call it silly because women with rituals have historically made a lot of people very nervous. Let them be nervous, babe. You're busy being magnetic. 💚",
+          "To make your money magic ritual personal, look at your Venus sign. A fire Venus (Aries, Leo or Sagittarius) might want a dance party and a gold outfit, an earth Venus (Taurus, Virgo or Capricorn) might want real cash, flowers and a tidy money bowl, an air Venus (Gemini, Libra or Aquarius) might want to write and read her number out loud, and a water Venus (Cancer, Scorpio or Pisces) might want a bath and a full-body visualisation.",
+        ],
+      },
+      {
+        heading: "5. Find out how much money I feel safe receiving",
+        body: [
+          "I'd picture waking up to $10,000 in sales and clock everything my body does about it. Close your eyes and really see it: the notifications, the number in your account and the moment it sinks in.",
+          "The thrill. The guilt. The fear of losing it. The pressure to do it againnnn.",
+          "Your nervous system has a money thermostat, and it was set years ago by whatever felt normal in your house growing up. If your body reads $10K as dangerous, it'll find creative ways to keep you below it: the client who ghosts, the surprise bill, the sudden urge to give a friends and family discount to everyone you've ever met.",
+          "Your Moon describes your emotional safety, and your 4th house describes the home you grew up in, so both are worth looking at here. A Capricorn Moon might have learned that money only comes through hard graft, and a Cancer Moon might feel she has to look after everyone else's needs before she's allowed to receive.",
+          "THAT'S where the real work starts, babe. Breathe into the discomfort, tap on it and practise receiving in small ways every single day. Let someone buy you a coffee, take the compliment without arguing and accept the help, sooo your body learns that MORE is safe. 💸",
+        ],
+      },
+      {
+        heading: "6. Take business advice from my rich AF future self",
+        body: [
+          "Every morning I'd check in with the version of me who's already making $10K monthsss. She exists, babe. She's just a few decisions ahead of you.",
+          "I'd journal what she sells, what she charges, who she hangs out with and what she's DONE putting up with. How her mornings look, what time she logs off, which DMs she doesn't bother answering and which clients she lovingly releases.",
+          "Then I'd make her decisions TODAY. If she charges $2,000 for that offer, so do you. If she doesn't take calls at 9pm, neither do you, and if she takes Friday afternoons off for a long lunch and a massage, book it in right now.",
+          "We were raised to wait until we'd earned it, until we were qualified enough, thin enough, ready enough. Your future self got rich by deciding, and you can start borrowing her confidence this morning. 👑",
+          "For extra magic, use your astrology here too. Look at your Midheaven for how she's known and your North Node for where she's growing, then read the [Midheaven guide](/blog/midheaven-and-career) and write her a job description based on your own chart.",
+        ],
+      },
+      {
+        heading: "7. Hire a mentor who's already done it",
+        body: [
+          "I'd stop trying to DIY my way to $10K and get someone in my corner to spot my blind spots, hand me the strategy and call me higher every single month.",
+          "Women are SO conditioned to do everything alone, to be the capable one, to never ask for help in case it looks like we can't cope. Meanwhile men in finance have had mentors, golf buddies and old boys' networks handing them shortcuts for centuries. You're allowed a shortcut too.",
+          "Everything moves sooo much faster when someone else is holding the map. Someone who can see the money block you've been calling “being sensible”, who knows your chart and who can tell you this month is for launching and next month is for resting and plotting.",
+          "When you choose a mentor, look for three things. She's done the thing you want to do, she can see your blind spots without making you feel small, and she gives you a rhythm (calls, check-ins, deadlines) so the plan turns into real life and real invoices.",
+          "Your chart has a say here too. Your 9th house rules teachers and mentors, and Jupiter crossing it tends to bring the right guide at the right moment, while a strong Saturn often learns fastest with structure and accountability. Investing in support can feel terrifying for a woman raised to never spend on herself, which is exactly why it's such a powerful money manifestation move: it tells your nervous system you're worth backing.",
+          "Hint: I know a girl. It's meeee. 💸",
+        ],
+      },
+      {
+        heading: "Ready to get rich, witch: Rich B*tch Rising",
+        body: [
+          "Rich B*tch Rising is my money mastermind for ambitious AF baddies who want to use astrology, Human Design, manifestation and reeeal strategy to get PAID. It opens on Monday the 11th of January 2027 and it's $333 a month.",
+          "Every month you get a group call with me and a room full of ambitious baddies, a private 1:1 with me where we go deep on YOUR chart, YOUR numbers and YOUR next move, plus the full MY SZN platform, so your astrology is right there whenever you need it.",
+          "If your first $10K month is on the list for 2027, I want to be in your corner for it, babe. [Join the Rich B*tch Rising waitlist](/rich-btch-rising) and I'll make sure you're first in. 💗",
+        ],
+      },
+    ],
+    cta: {
+      heading: "Want me in your corner for your first $10K month 💸",
+      body: "Rich B*tch Rising, my money mastermind, opens on Monday the 11th of January 2027 at $333 a month, with a group call, a private 1:1 with me and the full MY SZN platform every month.",
+      label: "join the waitlist",
+      href: "/rich-btch-rising",
+    },
+    closing: {
+      heading: "your $10K month,",
+      pink: "with me.",
+      body: "Rich B*tch Rising opens on Monday the 11th of January 2027. $333 a month for a group call with Betty, a private 1:1 with Betty and the full MY SZN platform. Join the waitlist to be first in.",
+      label: "join the waitlist 💸",
+      href: "/rich-btch-rising",
+    },
+    faqs: [
+      {
+        question: "How do I manifest a $10K month?",
+        answer:
+          "Start by working out what $10K looks like in your business, for example ten clients at $1,000 or four at $2,500. Use your birth chart to see how you're built to earn, clear the money blocks that make big numbers feel unsafe and practise receiving every day. Then back it with real moves like raising your prices and making offers.",
+      },
+      {
+        question: "What does the 8th house mean for money?",
+        answer:
+          "The 8th house rules other people's money, including client payments, investments, inheritance, debt and shared resources. A strong 8th house often does well with high-ticket offers, partnerships and deep transformational work. It also shows how comfortable you are with merging money and power with someone else.",
+      },
+      {
+        question: "What does Venus in the 2nd house mean?",
+        answer:
+          "Venus in the 2nd house tends to attract money through beauty, pleasure, relationships, taste and quality. It often brings a natural ease with earning, alongside a love of nice things. The sign Venus is in shows the exact style, for example a Taurus Venus there often thrives selling luxury or comfort.",
+      },
+      {
+        question: "How does Human Design help with making money?",
+        answer:
+          "Your Human Design type shows how your energy is built to work, so it helps you choose a way of making money that doesn't burn you out. Generators do best responding to what lights them up, Projectors do best through invitation and recognition, Manifestors do best initiating, and Reflectors need time before big decisions. Matching your launches and schedule to your type tends to make money feel easier.",
+      },
+      {
+        question: "Why do I keep self-sabotaging when money comes in?",
+        answer:
+          "Your nervous system has a money comfort zone, set by what felt normal growing up, and it tends to pull you back to it when you earn more. That can look like ghosting clients, sudden bills or over-discounting. Tapping, shadow work and practising receiving in small ways help your body get used to bigger numbers.",
+      },
+    ],
+    related: ["money-manifestation-7-hills", "how-to-make-2027-your-best-year", "midheaven-and-career"],
+  },
+  {
+    slug: "how-to-make-2027-your-best-year",
+    title: "How to Make 2027 Your Best Year Yet: More Money, Freedom and Joy",
+    metaTitle: "How to Make 2027 Your Best Year Yet: Money + Astrology",
+    description:
+      "How to make 2027 your best year yet: a money number, a price rise, a freedom calendar, a pleasure list and the 2027 astrology to plan your big moves around.",
+    category: "career-money",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    readingMinutes: 14,
+    excerpt:
+      "More money, more freedom, more joy. Six moves to make before the first week of January is out, plus the 2027 astrology to time your big plans around.",
+    heroImage: {
+      src: "/coven/baddie-2027-email-hero.jpg",
+      alt: "Your 2027 starts now: Betty in pink sequins beside May and August 2027 calendars with the big dates circled",
+      width: 1112,
+      height: 1000,
+    },
+    intro: [
+      "How to make 2027 your best year yet comes down to wanting MORE and then planning for it on purpose: more money, more freedom and more joy, each with one or two real moves you make before the first week of January is out, timed around your own astrology. That's the whole plan, babe, and by the end of this post you'll have a number, a price, a calendar, a clear-out, a pleasure list and a plan for your chart.",
+      "The end of the year does something funny to us. Half the internet is selling you a brand new personality for January, the other half is telling you resolutions are pointless, and you're sitting there with a glass of something sparkly trying to work out what you actually want.",
+      "Grab your planner, your favourite pen and something delicious to sip, because that's a whole year's worth of momentum before the leftovers are even finished. 🪩",
+    ],
+    sections: [
+      {
+        heading: "How to make 2027 your best year: start by wanting MORE",
+        body: [
+          "My answer for 2027 is MORE. More money, more freedom and more joy, in that order of planning and in whatever order they decide to arrive.",
+          "Girls are raised to want a reasonable amount, to be grateful for what we've got and to never, ever look like we're asking for too much. We learn to shrink our wishlists before anyone else gets the chance to, sooo a lot of us step into a new year asking for a slightly better version of the last one.",
+          "Consider this your official permission slip to want the lot, babe. Write three words at the top of a fresh page in your planner (money, freedom, joy) and underneath each one write the most outrageous version of what you'd love from 2027, without editing it down for anyone.",
+          "The six moves below take those three words and turn them into decisions. Two for money, two for freedom and two for joy, with the astrology of 2027 woven through so the planets are on your side from the very first week.",
+        ],
+      },
+      {
+        heading: "More money: pick one 2027 money goal and make it real",
+        body: [
+          "Choose the exact amount you want to earn in 2027, divide it by twelve and put that monthly number somewhere you'll see it every single day. Lock screen, bathroom mirror, the top of your planner, or written in lipstick on the wardrobe if that's your vibe.",
+          "Your bank account can't hit a target you've never named, babeeee. We were taught it's crass to talk numbers, that “comfortable” is a goal and that saying the big figure out loud is showing off, and that vagueness keeps you small.",
+          "“More money” could mean an extra $200, and your subconscious will happily settle for exactly that. “$12,500 a month” gives it something real to aim for.",
+          "Once you've got your monthly number, break it down: how many clients, how many sales, which offers and which months. Suddenly the dream has maths, and maths is very sexy. 💸",
+          "Look at your 2nd house as you do it. The sign on your 2nd house and any planets inside it describe how you're built to earn, so a Leo 2nd house might plan her money goal around visibility and big moments, while a Virgo 2nd house might plan hers around systems and services that run like clockwork. Find yours on [your free birth chart](/chart) before you lock the number in.",
+        ],
+      },
+      {
+        heading: "More money: raise your prices before you feel ready",
+        body: [
+          "If you've been undercharging since 2023, January is your moment. Add 20%, send the invoice and let your nervous system catch up later, because ready is a feeling that shows up AFTER you do it.",
+          "Undercharging is one of the most socially rewarded habits women have. We get praised for being “so reasonable”, “so generous” and “so easy to work with”, while the rent keeps going up and so does everyone else's rate. Your prices have been sitting there being polite for long enough.",
+          "Send the new rates to new clients first if that feels easier, then give your existing clients a date when the change kicks in. The people who are meant to be with you will stay, and the ones who leave make room for the ones who pay properly. 🔥",
+          "If your voice shakes when you say the new number, say it anyway. If you feel the urge to add a discount, a bonus or a long apologetic explanation, close the laptop, step outside for ten minutes and come back when the urge has passed. Your price is a full sentence, babe.",
+          "Saturn spends the whole of 2027 in Aries, the sign of courage, independence and going first, which makes it a brilliant year for backing yourself and charging like you mean it. Saturn rewards the boundaries you hold for the long haul, so a price rise you stick to this year tends to keep paying you back.",
+        ],
+      },
+      {
+        heading: "More freedom: design the week you actually want",
+        body: [
+          "Which days you work, which days you don't, when the phone goes off and when the long lunches happen. Put it in your calendar first and fit everything else around it, because your calendar is your life, written down in advance.",
+          "Sooo many of us build our weeks around everyone else's needs and then wonder why there's nothing left for us. That's the people-pleaser's calendar: back-to-back availability, no boundaries and rest only once you've collapsed. You're allowed to be unavailable, and you're allowed a Friday that belongs entirely to you.",
+          "Sit down this week with a blank calendar and design your ideal seven days from scratch. Block the rest first, the pleasure second and the work third. It feels backwards for about five minutes, and then it feels like freedom. 🕊️",
+          "Your Human Design and your Moon sign both have opinions here. A Projector usually needs far more rest than the hustle crowd will tell her, a Manifestor works in bursts and needs real recovery between them, and a Sagittarius or Aquarius Moon tends to feel trapped by a rigid nine-to-five, so build those needs in from the start.",
+        ],
+      },
+      {
+        heading: "More freedom: let go of one thing that's keeping you small",
+        body: [
+          "The client who drains you, the job you've outgrown, the habit of saying yes when you mean HELL no. Pick one and end it before the 31st of January 2027, because freedom LOVES a clear-out, bb.",
+          "Women are taught that loyalty means staying, even when staying is costing us everything. Staying in the friendship that makes you feel small, with the client who pays late every single time, inside the commitment you made in 2021 when you were a completely different person.",
+          "If you can't tell which one to pick, journal on three prompts: “What do I dread every single week?”, “What would I stop doing tomorrow if I knew nobody would be disappointed?” and “What am I keeping out of guilt?” The answer that makes your stomach drop is usually the one, babe.",
+          "Your chart can help here too. Pluto, the planet of endings and rebirth, shows where you're built to let things die so something bigger can grow, and Saturn shows where you've been carrying responsibilities that were never yours to hold. Wherever they sit in your chart is a strong clue about what's ready to go.",
+          "Pick one. Just one. Write the email, have the conversation, cancel the subscription or hand back the role you never wanted, then notice how much lighter you feel within a week and how quickly something better tends to arrive to fill the space. ✨",
+          "Capricorn season, which runs until the 20th of January 2027, is made for this kind of clear-out. Capricorn is the sign of structure and long-term goals, and it's brilliant at deciding what stays and what goes, so read the [Capricorn season guide](/blog/capricorn-season-2026) and use these weeks to prune.",
+        ],
+      },
+      {
+        heading: "More joy: put pleasure on the to-do list",
+        body: [
+          "Book the trip, buy the flowers, take the 2pm bath and wear the good perfume for absolutely no reason at all. Joy gets scheduled with the same energy as your meetings, because happy baddies are magnetic and I don't make the rules.",
+          "Pleasure has been sold to women as something we earn: after the house is clean, after everyone's fed, after the work is done, after we've lost the weight. The work is never done, babe, so if you wait until you've earned it you'll be waiting forever.",
+          "Joy also happens to be wildly productive. You make better decisions when you're lit up, you sell better when you're glowing and you dream bigger when you remember how good life can feel. A joyful baddie is a dangerous baddie, in the very best way.",
+          "Put three pleasures in your calendar every week, the same way you'd book a client call. Venus rules both money and pleasure for a reason, and the more you let yourself enjoy your life, the more good things tend to find you. 🪩",
+          "Your Venus sign is your pleasure menu. A Taurus Venus might need a long dinner and fresh sheets, a Gemini Venus might need a new book and a gossip date, a Scorpio Venus might need something intense and private, and a Sagittarius Venus might need a plane ticket. The [Venus sign guide](/blog/venus-sign-and-how-you-love) goes through every sign, so build your list from yours.",
+        ],
+      },
+      {
+        heading: "More joy: get 2027 astrology for money on your side",
+        body: [
+          "Your 2027 has its own dates for money, love, travel and big moves. Once you know which months the big planets are crossing your chart, you can plan the launches, the trips and the price rises for the dates that back you, which is sooo much easier and sooo much more fun.",
+          "Planning with the planets means you stop forcing things in the months that want you to rest, and you go all in on the months that are begging you to be seen. Here are the headline transits I'd have on my radar for 2027.",
+        ],
+        items: [
+          {
+            name: "Jupiter in Leo, then Virgo",
+            body: "Jupiter, the planet of luck, growth and wealth, spends the first part of 2027 in Leo before moving into Virgo in late July. Leo Jupiter loves visibility, glamour and being seen, and Virgo Jupiter rewards skill, systems and services done beautifully, so the year tends to move from getting noticed to getting organised. Wherever Leo and Virgo fall in your chart is where that Jupiter wealth astrology lands for you.",
+          },
+          {
+            name: "Saturn in Aries all year",
+            body: "Saturn stays in Aries for the whole of 2027, asking you to back yourself, go first and build something that lasts on your own terms. It's a year for courage with a plan, and for the boundaries that protect your energy and your prices.",
+          },
+          {
+            name: "The Leo eclipse in August",
+            body: "The total solar eclipse in Leo on the 2nd of August 2027 is one of the big plot-twist moments of the year. Eclipses tend to speed things up and bring sudden openings, so it's worth knowing which house of your chart it lands in before you plan your summer.",
+          },
+        ],
+      },
+      {
+        heading: "Plan your 2027 with your own chart",
+        body: [
+          "Your chart is yours alone, so your best months will look different from your best friend's. A Jupiter transit through your 2nd house might be your big money year while the same Jupiter is crossing her 7th house and bringing a business partner, so I'd look at yours personally before you lock in the big plans.",
+          "Start with [your free birth chart](/chart) and note which houses Leo, Virgo and Aries fall in. Those are the areas of your life 2027 is turning the volume up on, and they're where to aim your launches, your price rises and your boldest asks.",
+        ],
+      },
+      {
+        heading: "A New Moon money ritual to open 2027",
+        body: [
+          "The New Moon in Capricorn on the 7th of January 2027 is the first New Moon of the year, and Capricorn is the sign of goals, money, status and building things that LAST. That makes it one of my favourite moments of the whole year to plant your 2027 money goal.",
+          "Here's the ritual I'd do. Sit somewhere beautiful with your planner and your favourite drink, write your 2027 money number in full at the top of a fresh page, then underneath it write the monthly number, your new prices and the three pleasures you've booked for the month.",
+          "Read it out loud like it's already true. Then fold the page, tuck a bay leaf inside it and keep it in your planner, opening it at every New Moon of the year to check in, celebrate what's landed and raise the number when you hit it. ✨",
+          "Your Capricorn house matters here. Wherever Capricorn falls in your chart is where this New Moon plants its seeds, so a Capricorn 2nd house gets a money-heavy New Moon, a Capricorn 10th house gets a public, visible one and a Capricorn 5th house might be planting a creative project that pays.",
+        ],
+      },
+      {
+        heading: "Your 2027 best year checklist",
+        body: [
+          "Before the first week of January is out, here's what I'd want ticked off. Your yearly money number is written down and divided by twelve, and your monthly number is somewhere you'll see it every single day.",
+          "One price has gone up, at least on your website and in your head. Your ideal week is blocked into your calendar with rest first, pleasure second and work third, and you've chosen the one thing you're letting go of before the 31st of January 2027.",
+          "Three pleasures are booked for this week. You've pulled up your chart, noted where Leo, Virgo, Aries and Capricorn fall and circled the months you want to make your biggest moves.",
+          "That's six decisions, babe, and every one of them makes the next eleven months easier. Screenshot this list, stick it inside your planner and tick it off out loud. 🪩",
+        ],
+      },
+      {
+        heading: "Your 2027, mapped out with me 🔮",
+        body: [
+          "If you want your 2027 planned around your actual chart, [Your Baddie Season: 2027](/baddie-season-2027) is for you. It's a private 90-minute session with me where we go through your personal year: what your astrology is lining up month by month, the dates for your big moves and exactly what you're manifesting next.",
+          "You get your personalised 2027 report too, and we finish with a hypnosis activation to lock it alllll in. It's $333 until the 31st of December 2026, and normally $555.",
+          "I'm also back IRL in LA and NYC for the 2027 Manifestation Brunch, babeeee: brunch, manifesting, your printed 2027 astrology guide made from YOUR chart and a table full of new baddie besties. [LA is on Sunday the 10th of January 2027](/baddie-coven/la) and [NYC is on Saturday the 16th of January 2027](/baddie-coven/nyc), at $88 a seat, with only a handful of seats in each city.",
+        ],
+      },
+      {
+        heading: "Make 2027 your best money year with Rich B*tch Rising",
+        body: [
+          "If 2027 is the year you want your money to quantum leap, I want you in Rich B*tch Rising, my money mastermind. It opens on Monday the 11th of January 2027 and it's $333 a month.",
+          "Every month you get a group call with me, a private 1:1 with me and the full MY SZN platform, so your money number, your prices and your 2027 astrology all have somewhere to live and someone holding you to them.",
+          "[Join the Rich B*tch Rising waitlist](/rich-btch-rising) and I'll make sure you're first in, babe. Here's to more money, more freedom and more joy. 💸",
+        ],
+      },
+    ],
+    cta: {
+      heading: "Make 2027 your richest year yet 💸",
+      body: "Rich B*tch Rising, my money mastermind, opens on Monday the 11th of January 2027 at $333 a month: a group call with me, a private 1:1 with me and the full MY SZN platform, every month.",
+      label: "join the waitlist",
+      href: "/rich-btch-rising",
+    },
+    closing: {
+      heading: "more money, more freedom,",
+      pink: "more joy.",
+      body: "Rich B*tch Rising opens on Monday the 11th of January 2027. $333 a month for a group call with Betty, a private 1:1 with Betty and the full MY SZN platform. Join the waitlist to be first in.",
+      label: "join the waitlist 💸",
+      href: "/rich-btch-rising",
+    },
+    faqs: [
+      {
+        question: "How do I make 2027 my best year yet?",
+        answer:
+          "Pick one specific money number and break it into monthly targets, raise your prices in January and design a weekly calendar that protects your rest and pleasure. Let go of one thing that's keeping you small before the end of January. Then plan your big moves around your own 2027 astrology so you're working with your best months.",
+      },
+      {
+        question: "What does 2027 astrology mean for money?",
+        answer:
+          "Jupiter, the planet of wealth and growth, is in Leo for the first part of 2027 and moves into Virgo in late July, while Saturn stays in Aries all year. That tends to favour visibility and confidence early on, then skill and systems later. Where those signs fall in your own chart shows which areas of your money life they touch.",
+      },
+      {
+        question: "How do I set a money goal for 2027?",
+        answer:
+          "Choose the exact yearly amount you want to earn, divide it by twelve and keep that monthly number somewhere you'll see it every day. Then break it down into clients, sales and offers so the goal has real maths behind it. A specific number gives your plans and your subconscious something clear to aim for.",
+      },
+      {
+        question: "When should I raise my prices in 2027?",
+        answer:
+          "January is a natural moment, because clients expect change at the start of a year. Apply the new price to new clients straight away and give existing clients a clear date when it kicks in. Saturn in Aries all year supports backing yourself and holding the price once it's set.",
+      },
+      {
+        question: "Can astrology help me plan my year?",
+        answer:
+          "Yes. Transits show when the planets are crossing key parts of your chart, so you can time launches, price rises, trips and rest around the months that support them. Start with your free birth chart, then look at where Jupiter, Saturn and the year's eclipses land for you.",
+      },
+    ],
+    related: ["money-manifestation-7-hills", "how-to-manifest-a-10k-month", "capricorn-season-2026"],
+  },
   // The Bad B*tch Coven launch post. Facts match /baddie-coven: opens 9 Nov for 4 days, $44 a month
   // founding price, the 11/11 workshop with the future-self dress code. Backdated to 26 Oct on purpose.
   {
