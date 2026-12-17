@@ -648,6 +648,158 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     related: ["scorpio-season-2026", "full-moon-in-taurus-2026", "the-baddie-coven"],
   },
+  // Cancer full moon, the last full moon of 2026, written 17 Dec 2026 to sell the Cancer Full Moon report
+  // (/reports/full-moon-cancer). Swiss Ephemeris: Moon 2°13' Cancer, exact 01:28 UTC 24 Dec = 8:28pm 23 Dec New York,
+  // Neptune 1°39' Aries square the Moon and Sun (orb 0°34'), Saturn 8° Aries, Capricorn New Moon 7 Jan 2027 3:00pm New York.
+  {
+    slug: "full-moon-in-cancer-2026",
+    title: "Full Moon in Cancer 2026: The Last Full Moon of the Year Brings You Home",
+    metaTitle: "Full Moon in Cancer December 2026: Meaning, Date, Ritual + Every Sign",
+    description:
+      "The Cancer full moon on 23 December 2026 lands at 2°13' Cancer, exactly square Neptune, two days after the solstice. The meaning, the Cold Moon, a release ritual, journal prompts and what it means for every sign.",
+    category: "moon-transits",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    readingMinutes: 8,
+    excerpt:
+      "The last full moon of 2026 lands in Cancer, the sign of home, family and feeling safe, two days after the solstice. The meaning, the ritual and what it means for your sign.",
+    intro: [
+      "The full moon in Cancer lands at 2°13' Cancer on Wednesday 23 December 2026, exact at 8:28pm New York time (5:28pm in Los Angeles and 1:28am on Thursday 24 December in the UK), with the Sun sitting opposite at 2°13' Capricorn. It's the last full moon of 2026, the December Cold Moon, arriving two days after the winter solstice, and it shines a big, glowing spotlight on home, family, your body and what you need to feel safe enough to receive.",
+      "Cancer rules where you come from and Capricorn rules what you're building, so this moon stretches right across the axis of your private life and your public ambitions, and with Neptune squaring it almost to the minute, it's asking you to put down everything you've been carrying for other people before you walk into 2027, babe.",
+    ],
+    sections: [
+      {
+        heading: "Why the Cancer full moon matters so much this year",
+        body: [
+          "Every full moon puts the Sun and Moon in opposite signs, and Capricorn season always opens with a full moon in Cancer, so the year ends in a tender tug of war between home and career, between being held and holding it all together.",
+          "Cancer is the cardinal water sign ruled by the Moon herself, so this is the Moon in her own home, at her most emotional, most intuitive and most protective. Feelings run deep this week, memories come up out of nowhere and your body tells you very clearly what (and who) feels safe.",
+          "Capricorn, on the Sun's side, wants structure, results and a five-year plan, and it arrives right as everyone is trying to wrap up the year, finish the work and get home for the holidays. This full moon is the reminder that your success means nothing if you're running on empty, so it asks you to look after yourself as well as you look after everyone else.",
+        ],
+      },
+      {
+        heading: "The themes of the Cancer full moon",
+        body: ["Whatever has been growing in these five areas of your life since the Cancer new moon in July reaches its fullest point this week, so notice where each one shows up for you."],
+        items: [
+          { name: "Home and family", body: "Cancer is the sign of your home, your roots and the family you were born into (and the one you chose), so family patterns, holiday dynamics and where you live all come into sharp focus right when you're spending more time with them." },
+          { name: "Emotional safety", body: "This moon shows you exactly where you feel safe and where you've been bracing, so notice who you relax around and who leaves you exhausted, because your nervous system is giving you the answer." },
+          { name: "Mothering and caretaking", body: "The caretaker story gets LOUD under a Cancer moon. If you're the one who remembers every birthday, holds everyone's feelings and never asks for help, this is the moment to give some of that care back to yourself." },
+          { name: "Receiving", body: "Cancer is a sign that receives, so this moon shows you where you've been blocking love, help and money by doing it all yourself, and where you're ready to let it land." },
+          { name: "Letting go", body: "Full moons are for releasing, and crabs famously hold on, so this is the moment to loosen your grip on the guilt, the old family rules and the version of you who had to earn her rest." },
+        ],
+      },
+      {
+        heading: "What you need to know about this full moon",
+        body: ["Every time here is New York time, from the same Swiss Ephemeris that powers every chart inside MY SZN."],
+        items: [
+          { name: "It's exactly square Neptune", body: "Neptune sits at 1°39' Aries, square both the Moon and the Sun within a degree, forming a cardinal T-square across Cancer, Capricorn and Aries. Neptune is the planet of dreams, intuition and dissolving, so boundaries may feel blurry and emotions extra big this week, and it's a beautiful moon for letting old stories dissolve, as long as you check the facts before making any big decisions." },
+          { name: "It's two days after the solstice", body: "The Sun moved into Capricorn on 21 December, the darkest point of the year in the northern hemisphere, so this full moon lights up the first days of the light coming back. It's perfect for closing 2026 properly before you start planning the next year." },
+          { name: "Mercury moves into Capricorn on Christmas Day", body: "Mercury enters Capricorn at 1:22pm on 25 December, so once the feelings have landed, your mind gets practical and strategic. Feel it on the 23rd, then make the plan after Christmas." },
+          { name: "Mars stations retrograde on 10 January", body: "Mars turns retrograde in Virgo on 10 January, so use the window between this full moon and the Capricorn new moon on 7 January to rest, review and choose your 2027 goals, then build them slowly once Mars slows down." },
+        ],
+      },
+      {
+        heading: "A Cancer full moon release ritual",
+        body: [
+          "Make it soft and make it cosy. Run a bath with salts, put on your softest pyjamas and get comfortable somewhere you feel completely safe, because Cancer energy loves a ritual done at home, close to the water.",
+          "Write down everything you're done carrying into 2027: the guilt, the family expectations, the people you mother who never mother you back and every rule about having to earn your rest. Read it out loud, then tear it up and wash your hands, letting the water take it all away.",
+          "Then write a second list of what you want to receive in 2027, from love and help to money and rest, and read it out loud like it's already yours. Keep it in [your MY SZN journal](/journal) so it sits right next to your chart.",
+        ],
+      },
+      {
+        heading: "Journal prompts for the Cancer full moon",
+        body: ["Write fast, write honestly and don't edit a single word until you've finished."],
+        items: [
+          { name: "What I'm done carrying", body: "List every responsibility, feeling or expectation you've picked up for someone else this year, and circle the ones you're giving back." },
+          { name: "Where I feel safe", body: "Write about the people, places and moments where your body fully relaxes, then write down how to have more of them in 2027." },
+          { name: "How I'll mother myself", body: "Write the care you give everyone else, then write how you'll give that same care to yourself before the Capricorn new moon on 7 January." },
+        ],
+      },
+      {
+        heading: "Cancer full moon affirmations",
+        body: ["Say them out loud, write them on your mirror or keep them in [your affirmations deck](/affirmations)."],
+        items: [
+          { name: "I am safe to receive love, help and money.", body: "For every time you've done it all yourself." },
+          { name: "I give myself the care I give everyone else.", body: "For the caretaker who never gets looked after." },
+          { name: "I release what was never mine to carry.", body: "For the family stories and guilt you're done with." },
+        ],
+      },
+      {
+        heading: "What the Cancer full moon means for every sign",
+        body: [
+          "Read for your rising sign first, because it tells you which house this full moon lands in, then read for your sun sign as a second layer.",
+        ],
+        items: [
+          { name: "Aries", body: "This lands at the base of your chart in your house of home, family and roots, with Neptune in your own sign squaring it, so something about where you live or a family pattern comes to a head. Your career has had a lot of you this year, and home wants you back." },
+          { name: "Taurus", body: "This lands in your house of voice, siblings and your everyday world, so the conversation you've been avoiding is ready to happen. Say the true thing kindly, and say it before the new year." },
+          { name: "Gemini", body: "This lands in your house of money, income and self-worth, so your earnings and what you think you deserve come into focus. Notice where you've been giving discounts on yourself, and stop." },
+          { name: "Cancer", body: "This is YOUR full moon, landing in your own sign and your house of self, so you see yourself clearly, body, needs and all. A chapter of looking after everyone else is complete, and it's your turn to be looked after." },
+          { name: "Leo", body: "This lands in your most private house of rest, endings and the subconscious, so dreams get vivid and old feelings rise up to be released. Rest is the assignment over the holidays, and your intuition is LOUD." },
+          { name: "Virgo", body: "This lands in your house of friends, community and big dreams, so a group or a wish you've held for years reaches a point of clarity. Look closely at which friends feel like home and which ones drain you." },
+          { name: "Libra", body: "This lands at the top of your chart in your house of career and reputation, so something professional peaks, finishes or finally gets seen. Celebrate how far you've come before you set the next goal." },
+          { name: "Scorpio", body: "This lands in your house of travel, study, beliefs and big adventures, so a belief you were raised with is ready for an upgrade. A trip, a course or a whole new philosophy for 2027 comes into focus." },
+          { name: "Sagittarius", body: "This lands in your house of shared money, intimacy and other people's resources, so debts, joint finances or an emotional truth inside a close bond come to the surface. Going deep pays off for you this week." },
+          { name: "Capricorn", body: "With the Sun in your own sign and this moon in your house of partnership, a relationship, a client or a business partner reaches a moment of truth. The balance between what you give and what you get back becomes impossible to ignore." },
+          { name: "Aquarius", body: "This lands in your house of work, routines and health, so your daily life gets an audit. Your workload, your body and your habits reach a point where something shifts towards more rest and more care." },
+          { name: "Pisces", body: "This lands in your house of creativity, romance and joy, so a creative project, a love affair or your relationship with fun comes into full bloom. Let yourself enjoy what you've made, babe." },
+        ],
+      },
+      {
+        heading: "Get your Cancer full moon written for YOUR chart",
+        body: [
+          "Your sign gives you the headline, and your birth chart gives you the whole story, because this full moon lands in one exact house of your chart and sets off your own planets in a way nobody else's does.",
+          "My Cancer Full Moon report is written by hand from your birth chart and shows exactly where she lands for you, what's ripening, the caretaker story you're ready to put down, where your own Moon says you feel safe to receive, a release ritual written for your placement and what to do in the first two weeks of 2027. You also get my recorded Full Moon activation, straight to your inbox.",
+          "It's $66, there are only 10, and your report arrives within 48 hours of your birth details landing. [Get your Cancer Full Moon report here](/reports/full-moon-cancer), babe.",
+        ],
+      },
+    ],
+    cta: {
+      heading: "Your Cancer full moon, written for YOUR chart",
+      body: "Your personalised Cancer Full Moon report, written by hand from your birth chart, plus my recorded Full Moon activation. $66, only 10, in your inbox within 48 hours.",
+      label: "get my report",
+      href: "/reports/full-moon-cancer",
+    },
+    closing: {
+      heading: "walk into 2027 held, rested and",
+      pink: "ready",
+      body: "Your personalised Cancer Full Moon report plus my recorded Full Moon activation, written by hand from your birth chart. $66, only 10.",
+      label: "get my report 🌕",
+      href: "/reports/full-moon-cancer",
+    },
+    faqs: [
+      {
+        question: "When is the full moon in Cancer 2026?",
+        answer:
+          "It's exact at 2°13' Cancer on 23 December 2026 at 8:28pm New York time, which is 5:28pm in Los Angeles and 1:28am on 24 December in the UK. Its energy is felt across the couple of days either side.",
+      },
+      {
+        question: "What does the Cancer full moon mean?",
+        answer:
+          "It highlights home, family, emotional safety, caretaking and receiving, set against Capricorn's themes of career, structure and ambition. It's a moment to release what you've been carrying for other people and give yourself the care you give everyone else.",
+      },
+      {
+        question: "Is the December 2026 full moon the Cold Moon?",
+        answer:
+          "Yes. The December full moon is traditionally called the Cold Moon, and in 2026 it falls in Cancer two days after the winter solstice, making it the last full moon of the year.",
+      },
+      {
+        question: "What should I do on the Cancer full moon?",
+        answer:
+          "Rest, do a soft release ritual at home, journal about what you're done carrying and write down what you want to receive in 2027. With Neptune squaring this moon, check the facts before any big decisions and make your plans after Mercury enters Capricorn on 25 December.",
+      },
+      {
+        question: "Should I read for my sun sign or rising sign?",
+        answer:
+          "Rising sign first, because it determines which house of your chart the full moon falls in. Your sun sign works as a second read, or as your main one if you don't know your birth time. For the exact house and planets in your own chart, get the personalised Cancer Full Moon report.",
+      },
+    ],
+    related: ["capricorn-season-2026", "new-moon-vs-full-moon", "full-moon-in-taurus-2026"],
+    heroImage: {
+      src: "/signs/cancer.jpg",
+      alt: "Cancer artwork: a woman in profile with a gold crab in her hair, a gold moon behind her and the word Cancer across a shell",
+      width: 1200,
+      height: 604,
+    },
+  },
   // Taurus full moon, the first lunation of Scorpio season. Degrees and times from the same Swiss
   // Ephemeris (Moon 2°45' Taurus, exact 04:11 UTC 26 Oct, Pluto 3°06' Aquarius square to the minute).
   {
@@ -1189,7 +1341,7 @@ export const BLOG_POSTS: BlogPost[] = [
         items: [
           {
             name: "23 and 25 December: the Cancer full moon, then Mercury enters Capricorn",
-            body: "The full moon lands at 2°13' Cancer at 8:28pm on 23 December, right before the holidays, lighting up the axis between home and career, where you come from and what you are building. Mercury moves into Capricorn at 1:22pm on 25 December, and your end-of-year review gets beautifully strategic.",
+            body: "The [full moon](/blog/full-moon-in-cancer-2026) lands at 2°13' Cancer at 8:28pm on 23 December, right before the holidays, lighting up the axis between home and career, where you come from and what you are building. Mercury moves into Capricorn at 1:22pm on 25 December, and your end-of-year review gets beautifully strategic.",
           },
           {
             name: "6 and 7 January: Chiron direct, Venus into Sagittarius and the Capricorn new moon",

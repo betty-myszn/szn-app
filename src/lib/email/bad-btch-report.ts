@@ -61,6 +61,14 @@ const REPORTS: PaidReport[] = [
     templateId: Number(process.env.BREVO_TEMPLATE_NEW_MOON_SAGITTARIUS_PAID?.trim() || 96),
     buyerKind: "new_moon_sagittarius_paid", adminKind: "admin_new_moon_sagittarius_order",
   },
+  {
+    // The Cancer Full Moon report + Betty's recorded activation, $66, 10 spots (Stripe caps the link at 10), 17 Dec 2026.
+    // plink_1UnjqGJ6s9fRhiJoqB1Vgiqo. Full moon exact 23 Dec 2026, 20:28 Eastern (2° Cancer).
+    name: "The Cancer Full Moon report", emoji: "🌕",
+    priceIds: ids(process.env.STRIPE_PRICE_FULL_MOON_CANCER, "price_1UnjqFJ6s9fRhiJonQLlcqTf"),
+    templateId: Number(process.env.BREVO_TEMPLATE_FULL_MOON_CANCER_PAID?.trim() || 97),
+    buyerKind: "full_moon_cancer_paid", adminKind: "admin_full_moon_cancer_order",
+  },
 ];
 
 export const paidReportForPrice = (priceId: string | null | undefined) => (priceId ? REPORTS.find((r) => r.priceIds.includes(priceId.trim())) ?? null : null);

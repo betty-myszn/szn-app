@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/rich-btch-rising`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/chiron-clinic`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/moon-report`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/reports/full-moon-cancer`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/saturn-neptune-direct`, lastModified: now, changeFrequency: "yearly", priority: 0.5 },
     { url: `${SITE_URL}/baddie-sessions`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     ...SIGN_SESSIONS.map((s) => ({ url: `${SITE_URL}/baddie-sessions/${s.slug}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.7 })),
