@@ -193,8 +193,8 @@ export default function LineagePlotTwistPage() {
           <div>
             <span className="holo-sticker" style={{ transform: "rotate(-2deg)" }}>♋️🌕 the cancer full moon · 23rd of december</span>
             <p style={{ fontFamily: pp, fontWeight: 800, fontSize: "clamp(22px, 3vw, 30px)", letterSpacing: "0.06em", textTransform: "uppercase", color: "var(--pink)", lineHeight: 1.15, margin: "26px 0 0" }}>♋️🌕 your cancer full moon report</p>
-            <h1 className="display" style={{ fontSize: "clamp(44px, 7.5vw, 96px)", color: "#fff", lineHeight: 0.93, marginTop: 10 }}>
-              your lineage can have a <span className="pk">plot twist.</span>
+            <h1 className="display" style={{ fontSize: "clamp(38px, 5.6vw, 76px)", color: "#fff", lineHeight: 0.95, marginTop: 10 }}>
+              Cancer Full Moon: stop playing small for them in 2026. <span className="pk">You&apos;re here to play <span style={{ textTransform: "uppercase" }}>BIGGGGG</span> in 2027.</span>
             </h1>
             <div style={{ color: "#fff", fontSize: 17, lineHeight: 1.7, marginTop: 22, maxWidth: 580 }}>
               <p style={{ color: "#fff", margin: "0 0 14px", fontFamily: pp, fontWeight: 800, fontSize: 19, lineHeight: 1.45 }}>We&apos;re ending 2026 with a Cancer Full Moon, because apparently the universe wants us to unpack our entire childhood before entering our RICH B*TCH era. 💅</p>
