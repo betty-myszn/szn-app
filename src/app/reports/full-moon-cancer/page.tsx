@@ -4,7 +4,7 @@ import { OfferCards } from "@/components/Offer";
 import { BBR_REVIEWS, RBR_REVIEWS } from "@/lib/report-reviews";
 import { OG_IMAGE } from "@/lib/site";
 
-// THE LINEAGE PLOT TWIST: the Cancer Full Moon report + emotional liberation healing experience + future-self
+// THE LINEAGE PLOT TWIST: the Cancer Full Moon report + ancestral healing, inner child + manifestation
 // manifestation activation, sold as one offer (Betty's campaign brief, 17 Dec 2026). $66, only 10.
 // Swiss Ephemeris: full moon exact 24 Dec 2026 01:28 UTC = 23 Dec, 8:28pm New York (2°13' Cancer, Sun 2°13' Capricorn),
 // Neptune 1°39' Aries square both within a degree, Mercury enters Capricorn 25 Dec 1:22pm, Capricorn New Moon
@@ -13,13 +13,13 @@ import { OG_IMAGE } from "@/lib/site";
 // are collected on /order/details straight after payment, and the webhook sends template 97 (src/lib/email/bad-btch-report.ts).
 
 export const metadata: Metadata = {
-  title: "The Lineage Plot Twist: Cancer Full Moon Report, Healing Experience + Manifestation Activation",
+  title: "The Lineage Plot Twist: Cancer Full Moon Report + Ancestral Healing, Inner Child + Manifestation Activation",
   description:
-    "The last full moon of 2026 is in Cancer. Your personalised Cancer Full Moon report written from your birth chart, plus Betty's emotional liberation healing experience and future-self activation. $66, only 10.",
+    "The last full moon of 2026 is in Cancer. Your personalised Cancer Full Moon report written from your birth chart, plus Betty's ancestral healing, inner child work and manifestation activation. $66, only 10.",
   alternates: { canonical: "/reports/full-moon-cancer" },
   openGraph: {
     title: "The Lineage Plot Twist: your Cancer Full Moon ♋️🌕",
-    description: "Release the emotional inheritance you don't want to carry into 2027. Personalised report + healing experience + manifestation activation.",
+    description: "Release the emotional inheritance you don't want to carry into 2027. Personalised report + ancestral healing, inner child work and manifestation activation.",
     url: "/reports/full-moon-cancer",
     type: "website",
     images: [OG_IMAGE],
@@ -68,7 +68,7 @@ function PullQuote({ children, bg = "var(--pink)", ink = "#fff" }: { children: R
 }
 
 function Facts() {
-  const items = ["$66 USD", LEFT_LABEL, "report in your inbox within 48 hours", "report + healing experience + activation"];
+  const items = ["$66 USD", LEFT_LABEL, "report in your inbox within 48 hours", "report + inner child activation"];
   return (
     <div className="flex flex-wrap gap-2" style={{ marginTop: 22 }}>
       {items.map((t, i) => (
@@ -135,16 +135,6 @@ const REPORT = [
   "Affirmations written for your chart",
 ];
 
-const HEALING = [
-  "Unconscious family contracts",
-  "The identities we adopt to get love and approval",
-  "The guilt of outgrowing where you came from",
-  "Emotional safety + receiving",
-  "Releasing inherited scarcity beliefs",
-  "Emotional boundaries",
-  "EFT tapping + guided emotional release",
-];
-
 const JOURNEY = [
   { t: "explore", bg: "#fff", ink: "var(--dark)", items: ["Your mother wound and how to reparent yourself, if that's part of your story", "The roles you were given in your family", "What emotional security means to YOU", "The relationships and family dynamics you wish had been different, and the grief that comes with that"] },
   { t: "release", bg: "var(--dark)", ink: "#fff", items: ["The guilt of having a better life than the one you inherited", "Your loyalty to financial and emotional struggle", "Needing your family's approval", "The belief that suffering makes you more deserving", "Your job as everyone's emotional caretaker", "The identities you took on to feel safe, loved and accepted"] },
@@ -179,9 +169,9 @@ const FAQ = [
   ["Is my report really personalised?", "Every single one is written by hand from YOUR birth chart: the exact house this full moon lands in for you, the aspects she makes to your planets, your own natal Moon and your 4th house. Two Cancers get two completely different reports."],
   ["What do I need to give you?", "Your date, time and place of birth. You add them on the page straight after paying, and there's a box to tick if you don't know your birth time, in which case your signs stay accurate and I work with everything else."],
   ["When does my report arrive?", "Your personalised PDF lands in your inbox within 48 hours of your birth details arriving, and a confirmation email hits the second you pay."],
-  ["How do I get the healing experience and the activation?", "Both are recorded by me and sent to your inbox, so you can press play on the night of the full moon or whenever you have space to drop in, and they're yours to keep."],
+  ["How do I get the activation?", "It's recorded by me and sent to your inbox, so you can press play on the night of the full moon or whenever you have space to drop in, and it's yours to keep."],
   ["Do I need a difficult family history for this to work?", "Not at all, babe. Mother wounds, family roles and inherited money stories are offered as places to explore, and plenty of women with lovely families still carry a few rules that were never theirs. Take what fits and leave the rest."],
-  ["Is this therapy?", "No. This is astrology, shadow work, EFT tapping and manifestation, made with love, and it sits beautifully alongside therapy without replacing it. If something heavy comes up, please take it to a professional you trust."],
+  ["Is this therapy?", "No. This is astrology, shadow work, inner child work and manifestation, made with love, and it sits beautifully alongside therapy without replacing it. If something heavy comes up, please take it to a professional you trust."],
 ] as const;
 
 export default function LineagePlotTwistPage() {
@@ -202,7 +192,7 @@ export default function LineagePlotTwistPage() {
               <p style={{ color: "#fff", margin: "0 0 14px", fontFamily: pp, fontWeight: 800, fontSize: 19, lineHeight: 1.45 }}>We&apos;re ending 2026 with a Cancer Full Moon, because apparently the universe wants us to unpack our entire childhood before entering our RICH B*TCH era. 💅</p>
               <p style={{ color: "#fff", margin: "0 0 14px" }}>It&apos;s time to resign from your unpaid role as the family therapist, release your loyalty to inherited struggle and stop feeling guilty about wanting a BIGGGGG, beautiful, ridiculously abundant life.</p>
               <p style={{ color: "#fff", margin: "0 0 14px" }}>The final Cancer Full Moon of 2026 is your invitation to release that sh*t and become the woman who feels safe receiving EVERYTHING she desires.</p>
-              <p style={{ color: "#fff", margin: "0 0 14px" }}>Get your personalised Cancer Full Moon report, written from YOUR birth chart, alongside my emotional liberation healing experience and manifestation activation to help you release the old emotional programming and feel safe receiving sooooo much MORE.</p>
+              <p style={{ color: "#fff", margin: "0 0 14px" }}>Get your personalised Cancer Full Moon report, written from YOUR birth chart, alongside my ancestral healing, inner child work and manifestation activation to help you release the old emotional programming and feel safe receiving sooooo much MORE.</p>
               <p style={{ color: "#fff", margin: "0 0 14px" }}>We&apos;re entering 2027 emotionally liberated, financially ambitious, unapologetically powerful and spectacularly unavailable for generational dysfunction.</p>
               <p style={{ color: "var(--pink)", margin: 0, fontFamily: pp, fontWeight: 800, fontSize: 19 }}>Because babe, you&apos;ve got a whole f*cking life to manifest.</p>
             </div>
@@ -277,7 +267,7 @@ export default function LineagePlotTwistPage() {
 
       {/* 5 + 6. What's inside */}
       <Section bg="var(--pink-light)" tag="what's inside, baddie? ✨">
-        <h2 className="display" style={h2("var(--dark)")}>three parts, <span className="pk">one plot twist.</span></h2>
+        <h2 className="display" style={h2("var(--dark)")}>two parts, <span className="pk">one plot twist.</span></h2>
         <div className="grid lg:grid-cols-[1.25fr_1fr] gap-5" style={{ marginTop: 30 }}>
           <div style={{ background: "#fff", border: "var(--border)", borderRadius: 24, padding: "26px 24px", color: "var(--dark)" }}>
             <div className="flex items-baseline gap-3">
@@ -293,25 +283,16 @@ export default function LineagePlotTwistPage() {
               ))}
             </div>
           </div>
-          <div className="grid gap-5">
-            <div style={{ background: "var(--dark)", border: "var(--border)", borderRadius: 24, padding: "26px 24px", color: "#fff" }}>
-              <div className="flex items-baseline gap-3">
-                <span className="display" style={{ fontSize: 48, lineHeight: 0.9, color: "var(--pink)" }}>02</span>
-                <span style={{ fontFamily: pp, fontSize: 22, fontWeight: 800, lineHeight: 1.2, color: "#fff" }}>🌊 The emotional liberation healing experience</span>
-              </div>
-              <p style={{ fontSize: 16, lineHeight: 1.6, margin: "12px 0 12px", color: "#fff" }}>A guided experience, recorded by me, exploring how emotional conditioning and inherited beliefs shape what you let yourself manifest:</p>
-              <ul style={{ margin: 0, paddingLeft: 18, fontSize: 15, lineHeight: 1.7, color: "#fff" }}>
-                {HEALING.map((h) => <li key={h}>{h}</li>)}
-              </ul>
+          <div style={{ background: "var(--dark)", border: "var(--border)", borderRadius: 24, padding: "26px 24px", color: "#fff" }}>
+            <div className="flex items-baseline gap-3">
+              <span className="display" style={{ fontSize: 48, lineHeight: 0.9, color: "var(--pink)" }}>02</span>
+              <span style={{ fontFamily: pp, fontSize: 22, fontWeight: 800, lineHeight: 1.2, color: "#fff" }}>🪩 Ancestral healing, inner child work + manifestation activation</span>
             </div>
-            <div className="holo-edge" style={{ background: "#fff", borderRadius: 24, padding: "26px 24px", color: "var(--dark)" }}>
-              <div className="flex items-baseline gap-3">
-                <span className="display" style={{ fontSize: 48, lineHeight: 0.9, color: "var(--pink)" }}>03</span>
-                <span style={{ fontFamily: pp, fontSize: 22, fontWeight: 800, lineHeight: 1.2 }}>🪩 The manifestation activation</span>
-              </div>
-              <p style={{ fontSize: 16, lineHeight: 1.6, margin: "12px 0 10px", color: "var(--dark)" }}>A guided future-self activation to meet the version of you who feels completely safe receiving more, so you walk into 2027 as her, with no emotional obligation to recreate the past.</p>
-              <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 17, lineHeight: 1.45, margin: 0, color: "var(--dark)" }}>More money. More love. More pleasure. More freedom. More visibility. <span className="pk">More support.</span></p>
-            </div>
+            <p style={{ fontSize: 16, lineHeight: 1.6, margin: "12px 0 12px", color: "#fff" }}>Generations of women were taught to sacrifice, survive, stay small and put everybody else&apos;s needs before their own, and so much of the life you&apos;re living now was shaped by them.</p>
+            <p style={{ fontSize: 16, lineHeight: 1.6, margin: "0 0 12px", color: "#fff" }}>Through guided ancestral work, inner child healing and manifestation practices, we&apos;re exploring the inherited emotional patterns, scarcity beliefs and unconscious family loyalties that are limiting your capacity to receive MORE.</p>
+            <p style={{ fontSize: 16, lineHeight: 1.6, margin: "0 0 12px", color: "#fff" }}>We&apos;re giving the little girl within you permission to dream BIGGGGG, while expanding your capacity as an adult to hold more wealth, love, success, visibility, pleasure and freedom in 2027.</p>
+            <p style={{ fontSize: 16, lineHeight: 1.6, margin: "0 0 14px", color: "#fff" }}>You get to honour your ancestors without repeating their struggles, and you get to create a life that goes beyond what previous generations believed was possible.</p>
+            <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 18, lineHeight: 1.4, margin: 0, color: "var(--pink)" }}>Because babe, your inheritance doesn&apos;t have to be your destiny.</p>
           </div>
         </div>
         <Buy label="🌕 claim my full moon report" />
@@ -374,8 +355,7 @@ export default function LineagePlotTwistPage() {
           <ul style={{ margin: "24px 0 0", padding: 0, listStyle: "none", fontSize: 18, lineHeight: 1.6 }}>
             {[
               "Your personalised Cancer Full Moon report, written by hand from your birth chart (13 sections, in your inbox within 48 hours)",
-              "The emotional liberation healing experience, with EFT tapping and guided release, recorded by me",
-              "The future-self manifestation activation, recorded by me",
+              "The ancestral healing, inner child work + manifestation activation, recorded by me",
               "Your personalised shadow work, journal prompts, release ritual and affirmations",
             ].map((t) => (
               <li key={t} style={{ display: "flex", gap: 12, marginBottom: 10, color: "#fff" }}><span style={{ color: "var(--pink)", fontWeight: 800 }}>✦</span><span>{t}</span></li>
@@ -417,7 +397,7 @@ export default function LineagePlotTwistPage() {
             <p style={{ margin: 0, color: "#fff", fontWeight: 800 }}>Let this final full moon be the moment you give yourself permission to create something entirely different. 🌕</p>
           </div>
           <Buy label="🌕 I'm leaving it in 2026" onDark top={30} />
-          <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, color: "#fff", marginTop: 16 }}>$66 USD · {LEFT_LABEL} · report + healing experience + activation</p>
+          <p style={{ fontFamily: pp, fontWeight: 800, fontSize: 15, color: "#fff", marginTop: 16 }}>$66 USD · {LEFT_LABEL} · report + inner child activation</p>
         </div>
       </section>
 
