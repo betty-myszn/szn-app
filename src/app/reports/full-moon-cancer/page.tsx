@@ -197,6 +197,8 @@ export default function LineagePlotTwistPage() {
               <span style={{ textTransform: "none" }}>Cancer Full Moon:</span> stop playing small for them in 2026. <span className="pk">You&apos;re here to play <span style={{ textTransform: "uppercase" }}>BIGGGGG</span> in 2027.</span>
             </h1>
             <div style={{ color: "#fff", fontSize: 17, lineHeight: 1.7, marginTop: 22, maxWidth: 580 }}>
+              <p style={{ color: "#fff", margin: "0 0 8px", fontFamily: pp, fontWeight: 800, fontSize: 22, lineHeight: 1.35 }}>You&apos;ve played small for long enough, babe.</p>
+              <p style={{ color: "#fff", margin: "0 0 14px" }}>Leave the inherited limitations, emotional guilt and need for approval in 2026. We&apos;re entering 2027 ready to play BIGGER, hold MORE and manifest the extraordinary lives we actually f*cking want.</p>
               <p style={{ color: "#fff", margin: "0 0 14px", fontFamily: pp, fontWeight: 800, fontSize: 19, lineHeight: 1.45 }}>We&apos;re ending 2026 with a Cancer Full Moon, because apparently the universe wants us to unpack our entire childhood before entering our RICH B*TCH era. 💅</p>
               <p style={{ color: "#fff", margin: "0 0 14px" }}>It&apos;s time to resign from your unpaid role as the family therapist, release your loyalty to inherited struggle and stop feeling guilty about wanting a BIGGGGG, beautiful, ridiculously abundant life.</p>
               <p style={{ color: "#fff", margin: "0 0 14px" }}>The final Cancer Full Moon of 2026 is your invitation to release that sh*t and become the woman who feels safe receiving EVERYTHING she desires.</p>
